@@ -5,3 +5,11 @@
 # checks it out next with autocrlf=true (Windows' common default, and this
 # repo's own local setting).
 *.sh text eol=lf
+
+# Preserve the exact bytes used by the research input hashes on Windows.
+/v[0-9]*/** -text
+/docs/v[0-9]*-protocol.md -text
+/data/v[0-9]*/** -text
+/data/research_reviews/** -text
+/research/2026-12-22/*.csv -text
+/research/2026-12-22/details/*.7z.* binary

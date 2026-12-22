@@ -1,0 +1,54 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V8.8 | ארבעה שינויים מול בסיס 70/30</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#1c344a;font:17px/1.52 Arial,sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 16px}
+header,section{background:#fff;padding:24px 30px;margin-bottom:17px;border-radius:16px}
+header{background:#152f45;color:#fff}h1{font-size:clamp(23px,3vw,35px);margin:8px 0}h2{font-size:23px;margin:0 0 6px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:8px 0}small{color:#51687e}header small{color:#a4e2d3}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stats div{border-top:1px solid #54778c;padding-top:10px;color:#ccdde4;font-size:15px}
+b{display:block;font:700 27px Arial;color:white;direction:ltr;text-align:right;margin-top:4px}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:16px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1eaed;font-variant-numeric:tabular-nums}
+th{background:#e0f1ec}td{direction:ltr;unicode-bidi:isolate}td:first-child{font-weight:bold;unicode-bidi:plaintext}
+tr:hover{background:#f2f7f9}a{color:#006c68}button{border:1px solid #bcd0d8;background:white;color:#1c344a;padding:8px 16px;border-radius:8px;font:inherit;cursor:pointer;direction:ltr}button[aria-pressed=true]{color:white;background:#006d63;border-color:#006d63}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel>p:first-child{color:#126657;font-weight:bold}
+@media(max-width:730px){main{padding:8px}section,header{padding:15px 12px}th,td{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}button{padding:5px 9px}}
+details{border-top:1px solid #dfebef;padding:12px 0}summary{color:#00675e;cursor:pointer;font-weight:bold}.panel>small{display:block;margin:10px 0}</style><main>
+<header><small>V8.8 &nbsp; / &nbsp; סימולציה מקומית בעלויות כפולות &nbsp; / &nbsp; 3 בינואר 2000 עד 30 בנובמבר 2026</small>
+<h1>הבסיס הקדים את כל 15 החלופות</h1>
+<p>התשואה הנדרשת הייתה @@target@@ לשנה, נקודת אחוז מעל המדד. השילוב המלא עמד בתקרת הירידה של 40% ופיגר אחרי המדד ב־1.16 נקודות אחוז לשנה.</p>
+<div class="stats">@@stats@@</div></header>
+<section><h2>שווי השקעה של 10,000 דולר וירידה מהשיא</h2>
+<small>השווי בסולם לוגריתמי. לחיצה על שם במקרא תציג או תסתיר את הקו. בחירת תקופה בגרף משפיעה רק עליו.</small>
+<div dir="ltr">@@chart@@</div>
+<small><a href="equity-2000.csv">סדרות השווי</a> · <a href="all-results.csv">תוצאות כל 156 ההרצות ומדדי הייחוס</a></small></section>
+<section><h2>מה הוסיף כל שינוי לבסיס 70/30?</h2>
+<p>יעד הבסיס הוא 70% ב־SPY ו־30% במניות מתוך תקציב השקעה של 98%. בדקנו השקעה ב־SHY בזמן הגנה, התאמת ההגנה לתנודתיות, שימור מניות מרוויחות וסינון פעולות קטנות במדד.</p>
+<nav aria-label="בחירת תקופה לטבלאות">
+<button data-year="2000" aria-pressed="true">2000–2026</button>
+<button data-year="2015" aria-pressed="false">2015–2026</button>
+<button data-year="2024" aria-pressed="false">2024–2026</button>
+<button data-year="1996" aria-pressed="false">1996–1999</button></nav>
+<p id="early" hidden>בחלון המוקדם חסרים קרנות האג״ח, נתוני סקטורים ודוחות. התוצאות משקפות גרסה חלקית בלבד.</p>
+@@windows@@
+</section>
+<section><h2>תקופות נפרדות בתוך התיק הרציף</h2><p>תשואה מצטברת באחוזים. התיק המשיך להחזיק בנכסים בין התקופות. הטבלאות שלמעלה מתחילות כל תקופה בתיק חדש במזומן.</p>
+@@periods@@
+<small><a href="annual.csv">כל שנה בנפרד</a> · <a href="periods.csv">כל התרחישים לפי תקופה</a></small></section>
+<section><h2>מגבלות הבדיקה</h2>
+<p>החלונות חופפים ומוכרים מהפיתוח. מתחילת 2015 הניב השילוב המלא 9.28% בשנה מול 13.10% במדד. בחלון שמתחיל ב־2024 הוא הניב 14.38% מול 17.56%. רק בחלון המוקדם והחלקי עבר השילוב המלא את שני התנאים.</p>
+<p>הוראות בוצעו בסגירה הבאה. העלות הרגילה היא כ־0.15% לכל צד כולל החלקה, ובכפולה כ־0.30%. אין מינוף, מס או ריבית על מזומן. SPY מוחזק ללא עלויות מסחר. לקרנות האג״ח נדרשו מחירים זמינים. חלק מתמורות המיזוגים משוערות, וכיסוי הדוחות חלקי. הירידה נמדדת לפי סגירות יומיות. 2026 מסתיימת ב־30 בנובמבר.</p>
+<p>זו סימולציה היסטורית. הביצועים בפועל עלולים להיות שונים.</p>
+<small><a href="../../../docs/v88-protocol.md">תוכנית הבדיקה</a> · <a href="../manifest.json">נתוני השוק</a> · <a href="actions-2000.csv">תמורות מיזוגים</a> · <a href="inputs.txt">קובצי הקלט</a></small></section></main>
+<script>
+const buttons=document.querySelectorAll("button[data-year]")
+for(const b of buttons) b.onclick=()=>{
+ for(const t of buttons) t.setAttribute("aria-pressed",String(t===b))
+ for(const p of document.querySelectorAll(".panel")) p.hidden=p.id!=="y"+b.dataset.year
+ document.querySelector("#early").hidden=b.dataset.year!=="1996"
+}
+</script></html>
+
+

@@ -1,0 +1,53 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V8.7 | בחירת מניות וחלוקת הון</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#1c344a;font:17px/1.52 Arial,sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 16px}
+header,section{background:#fff;padding:24px 30px;margin-bottom:17px;border-radius:16px}
+header{background:#152f45;color:#fff}h1{font-size:clamp(23px,3vw,35px);margin:8px 0}h2{font-size:23px;margin:0 0 6px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:8px 0}small{color:#51687e}header small{color:#a4e2d3}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stats div{border-top:1px solid #54778c;padding-top:10px;color:#ccdde4;font-size:15px}
+b{display:block;font:700 27px Arial;color:white;direction:ltr;text-align:right;margin-top:4px}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:16px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1eaed;font-variant-numeric:tabular-nums}
+th{background:#e0f1ec}td{direction:ltr;unicode-bidi:isolate}td:first-child{font-weight:bold;unicode-bidi:plaintext}
+tr:hover{background:#f2f7f9}a{color:#006c68}button{border:1px solid #bcd0d8;background:white;color:#1c344a;padding:8px 16px;border-radius:8px;font:inherit;cursor:pointer;direction:ltr}button[aria-pressed=true]{color:white;background:#006d63;border-color:#006d63}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel>p:first-child{color:#126657;font-weight:bold}
+@media(max-width:730px){main{padding:8px}section,header{padding:15px 12px}th,td{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}button{padding:5px 9px}}
+</style><main>
+<header><small>V8.7 &nbsp; / &nbsp; סימולציה מקומית &nbsp; / &nbsp; 3 בינואר 2000 עד 30 בנובמבר 2026</small>
+<h1>שלוש החלוקות עמדו בתקרת הירידה והחמיצו את יעד התשואה</h1>
+<p>היעד היה תשואה שנתית של 9.07% לפחות, עם ירידה מרבית מתחת ל־40%. בגרסה המלאה בעלויות כפולות, 70/30 ו־60/40 סיימו בהפרש של כ־36 דולר על השקעה של 10,000 דולר.</p>
+<div class="stats"><div>תשואה שנתית של SPY<b>8.07%</b></div><div>70/30 &nbsp; · &nbsp; שנתי<b>7.98%</b></div><div>60/40 &nbsp; · &nbsp; שנתי<b>7.98%</b></div><div>50/50 &nbsp; · &nbsp; שנתי<b>7.58%</b></div></div></header>
+<section><h2>שווי התיק וירידה מהשיא</h2>
+<small>השווי בדולרים בסולם לוגריתמי. לחיצה על המקרא מסתירה קו. בחירת השנה בגרף משפיעה על הגרף בלבד.</small>
+<div dir="ltr">@@chart@@</div>
+<p>הקו המקווקו מייצג את בקרת 70/30 עם הליבה של V8.4, דירוג V8.5 וההגנה המדורגת של V8.6 בלבד. הבקרה הניבה 8.51% לשנה בטווח הארוך עם ירידה מרבית של 38.27%.</p>
+<small><a href="equity-2000.csv">סדרות השווי</a> · <a href="all-results.csv">כל תוצאות הבדיקה</a></small></section>
+<section><h2>חלוקות הון, תרומת המניות ועלויות</h2>
+<p>המספר הראשון הוא יעד ההשקעה ב־SPY והשני הוא החלק הפעיל, מתוך תקציב השקעה של 98%. עד רבע מהחלק הפעיל מיועד לשתי קרנות סקטור. יתרת מזומן, הגנה וסטיות בין איזונים משנות את המשקל בפועל.</p>
+<nav aria-label="בחירת תקופה לטבלאות">
+<button data-year="2000" aria-pressed="true">2000–2026</button>
+<button data-year="2015" aria-pressed="false">2015–2026</button>
+<button data-year="2024" aria-pressed="false">2024–2026</button>
+<button data-year="1996" aria-pressed="false">1996–1999</button></nav>
+<p id="early" hidden>בחלון המוקדם חסרים נתוני סקטורים ודוחות. התוצאות משקפות גרסה חלקית בלבד.</p>
+@@windows@@
+</section>
+<section><h2>תקופות נפרדות בתוך התיק הרציף</h2><p>תשואה מצטברת באחוזים. התיק המשיך להחזיק בנכסים בין התקופות. הטבלאות שלמעלה מתחילות כל תקופה בתיק חדש במזומן.</p>
+@@periods@@
+<small><a href="annual.csv">כל שנה בנפרד</a> · <a href="periods.csv">כל התרחישים לפי תקופה</a></small></section>
+<section><h2>עד כמה המסקנות יציבות?</h2>
+<p>בחלון שמתחיל ב־2015 כל שלוש החלוקות המלאות פיגרו אחרי המדד. בחלון שמתחיל ב־2024 רק תצורות הבסיס הקבועות מבין גרסאות הניסוי החדשות עברו את שני התנאים. החלונות חופפים ונבדקו בפיתוח קודם.</p>
+<p>ציון האיכות השנתי הנוסף היה זמין ב־31.44% מימי המניה הכשירים מ־2000. יתר הדירוג מבוסס על נתוני V8.5. שיוך המניות לסקטורים מבוסס על מתאם נגרר. חלק מתמורות המיזוגים הן אומדנים.</p>
+<p>הנחת הביצוע היא בסגירה הבאה. עלות רגילה של כ־0.15% לכל צד כוללת עמלה והחלקה. בכפולה כ־0.30% לכל צד. אין מינוף, מס או ריבית למזומן. SPY מוחזק ללא עלויות מסחר. 2026 מסתיימת ב־30 בנובמבר. התוצאות אינן מדידה של כסף אמיתי או הבטחה לתשואה עתידית.</p>
+<small><a href="../../../docs/v87-protocol.md">תוכנית הבדיקה</a> · <a href="../manifest.json">מקור נתוני השוק</a> · <a href="actions-2000.csv">תמורות מיזוגים</a> · <a href="inputs.txt">קובצי הקלט</a></small></section></main>
+<script>
+const buttons=document.querySelectorAll("button[data-year]")
+for(const b of buttons) b.onclick=()=>{
+ for(const t of buttons) t.setAttribute("aria-pressed",String(t===b))
+ for(const p of document.querySelectorAll(".panel")) p.hidden=p.id!=="y"+b.dataset.year
+ document.querySelector("#early").hidden=b.dataset.year!=="1996"
+}
+</script></html>

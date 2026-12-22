@@ -1,0 +1,294 @@
+"""Frozen 70/30 factorial and independent all-index control."""
+
+from hashlib import sha256
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+from v8 import ROOT
+from v8.adaptive.model import levels, transition
+from v8.adaptive.replay import merger_estimates
+from v8.dynamic.model import FULL, leaders, setup
+from v8.engine import book
+from v8.extension import OUT as ARCHIVE
+from v8.extension.settlement import Ledger
+from v8.leadership import OUT
+from v8.leadership.model import IndexOnly, business, changes, combine, leadership
+from v8.panel import read
+from v8.patient import OUT as HISTORY
+from v8.patient.model import Policy
+from v8.research import stats
+from v8.resilient.model import selection
+from v8.resilient.replay import additional_terms, spread_interval
+from v8.treasury import OUT as PREV
+
+MODELS = ("base", "guard", "business", "sectors", "full")
+SCENARIOS = {
+    "1x": (1, 1, False),
+    "2x": (2, 1, False),
+    "late": (2, 2, False),
+    "stress": (2, 1, True),
+}
+WINDOWS = (2000, 2015, 2024, 1996, 1994, "dec")
+
+
+def early_terms():
+    # First post-merger close, in contemporaneous units. BNI from CRSP,
+    # KMB from the contemporaneous tape (the archived splice is rescaled).
+    items = [
+        (
+            "SFX-199509",
+            "1995-09-21",
+            "1995-09-22",
+            29.125,
+            71.50,
+            0.41143945,
+            "https://www.bnsf.com/about-bnsf/financial-information/cost-basis-information/pdf/SF_history.pdf",
+        ),
+        (
+            "SPP-199512",
+            "1995-12-12",
+            "1995-12-13",
+            61.125,
+            79.875,
+            0.78,
+            "https://www.latimes.com/archives/la-xpm-1995-12-13-fi-13466-story.html",
+        ),
+    ]
+    return {
+        firm: {
+            "last": last,
+            "last_date": pd.Timestamp(day),
+            "mark_date": pd.Timestamp(mark),
+            "method": "stock",
+            "value": price * ratio,
+            "usable": True,
+            "source": source,
+        }
+        for firm, day, mark, last, price, ratio, source in items
+    }
+
+
+def prepare(p):
+    reports = pd.read_parquet(HISTORY / "quarterly.parquet")
+    base, _, _ = selection(p, reports)
+    events = changes(reports)
+    f = business(p, events)
+    s = leadership(p)
+    return (
+        {
+            "base": base,
+            "guard": base,
+            "business": combine(base, f, None),
+            "sectors": combine(base, None, s),
+            "full": combine(base, f, s),
+        },
+        levels(p, False),
+        leaders(p),
+        np.isfinite(f),
+        np.isfinite(s),
+    )
+
+
+def simulate(panel, idx, rank, stage, mask, terms, model, spec, spy):
+    cost, delay, stress = spec
+    p, r = setup(panel, FULL, mask, cost, delay, 0 if stress else 0.9)
+    p.patient_policy = IndexOnly() if model == "guard" else Policy(0.7)
+    p.extension_score = rank
+    ledger = Ledger(terms, haircut=0.05 if stress else 0)
+    state = book()
+    trades = []
+    rows = []
+    for i in idx:
+        fills = transition(p, i, state, r, ledger, int(stage[i]))
+        if spy.index[0] == pd.Timestamp("2026-11-30") and any(
+            p.names[j] in ("AES", "TECH", "SNDK")
+            for batch in state["queue"]
+            for j in batch
+        ):
+            raise ValueError("missing December execution quote")
+        trades.extend(fills)
+        core = stocks = 0.0
+        for j, h in state["held"].items():
+            if j == p.spy:
+                core += h["qty"] * h["mark"]
+            else:
+                stocks += h["qty"] * h["mark"]
+        costs = sum(t["fee"] + t["slippage"] for t in fills)
+        rows.append((state["equity"], state["cash"], core, stocks, costs, stage[i]))
+    d = pd.DataFrame(
+        rows,
+        index=spy.index,
+        columns=["equity", "cash", "spy", "stocks", "costs", "stage"],
+    )
+    pnl = sum(t["pnl"] for t in trades) + sum(
+        h["qty"] * (h["mark"] - h["entry"]) for h in state["held"].values()
+    )
+    np.testing.assert_allclose(10000 + pnl, d.equity.iloc[-1], rtol=0, atol=1e-5)
+    if d.cash.min() < -1e-5 or not np.isfinite(d.values).all():
+        raise ValueError("invalid book")
+    prior = d.equity.shift().fillna(10000)
+    exposure = (d.spy + d.stocks).shift().fillna(0)
+    d["matched"] = (
+        10000
+        * (1 + (exposure * spy.pct_change().fillna(0) - d.costs) / prior).cumprod()
+    )
+    if model == "guard":
+        np.testing.assert_allclose(d.matched, d.equity, rtol=1e-9)
+        if any(t["ticker"] != "SPY" for t in trades):
+            raise ValueError("control contains stocks")
+    return d, trades, ledger.rows
+
+
+def run(tag, starts, terms):
+    panel = read(tag)
+    scores, stage, mask, fin, sector = prepare(panel)
+    for start in starts:
+        short = start == "dec"
+        day = (
+            "2026-11-30"
+            if short
+            else "1994-03-01"
+            if start == 1994
+            else f"{start}-01-01"
+        )
+        idx = np.flatnonzero(panel.dates >= day)
+        spy = pd.Series(panel.c[idx, panel.spy].astype(float), index=panel.dates[idx])
+        spy = spy / spy.iloc[0] * 10000
+        prior = None
+        if start in (2000, 2015, 2024, 1996):
+            prior = pd.read_csv(
+                PREV / f"equity-{start}.csv", index_col=0, parse_dates=True
+            )
+            pd.testing.assert_index_equal(spy.index, prior.index, check_names=False)
+            np.testing.assert_allclose(spy, prior.SPY, rtol=1e-10)
+        curves = {"SPY": spy}
+        metrics = {"SPY": stats(spy, spy)}
+        events = []
+        coverage = (
+            100 * np.array([fin[idx].sum(), sector[idx].sum()]) / panel.valid[idx].sum()
+        )
+        print(start, "coverage", coverage, flush=True)
+        for model in MODELS:
+            for scenario, spec in SCENARIOS.items():
+                name = f"{model}_{scenario}"
+                d, trades, actions = simulate(
+                    panel, idx, scores[model], stage, mask, terms, model, spec, spy
+                )
+                if prior is not None and model == "base" and scenario in ("1x", "2x"):
+                    np.testing.assert_allclose(
+                        d.equity, prior["00_" + scenario], rtol=1e-10
+                    )
+                s = stats(d.equity, spy, trades, d)
+                matched = stats(d.matched, spy)
+                target = "net" if short else "cagr"
+                s.update(
+                    costs=d.costs.sum(),
+                    orders=len(trades),
+                    unpriced=sum(x["method"] == "fallback" for x in actions),
+                    matched=matched[target],
+                    selection=s[target] - matched[target],
+                    stock_avg=100 * (d.stocks / d.equity).mean(),
+                    valuation_days=len(d),
+                    finance_coverage=coverage[0],
+                    sector_coverage=coverage[1],
+                )
+                if not short and scenario == "2x":
+                    s["lo"], s["median"], s["hi"] = spread_interval(d.equity, spy)
+                d.to_parquet(OUT / f"daily-{start}-{name}.parquet")
+                pd.DataFrame(trades).to_csv(
+                    OUT / f"trades-{start}-{name}.csv", index=False
+                )
+                events.extend({"model": name, **x} for x in actions)
+                metrics[name] = s
+                curves[name] = d.equity
+                print(
+                    start,
+                    name,
+                    *(
+                        round(s[k], 4)
+                        for k in (target, "drawdown", "selection", "unpriced")
+                    ),
+                    flush=True,
+                )
+        m = pd.DataFrame(metrics).T
+        e = pd.DataFrame(curves)
+        m["final"] = e.iloc[-1]
+        m["edge"] = m[target] - m.loc["SPY", target]
+        if short:
+            m = m.drop(columns=["cagr", "alpha", "sharpe", "sortino", "turnover"])
+        else:
+            m["win252"] = (
+                100
+                * e.pct_change(252)
+                .dropna()
+                .gt(spy.pct_change(252).dropna(), axis=0)
+                .mean()
+            )
+            m["passed"] = (m.edge >= 1) & (m.drawdown > -40)
+        m.to_csv(OUT / f"metrics-{start}.csv", index_label="model")
+        e.to_csv(OUT / f"equity-{start}.csv", index_label="date")
+        pd.DataFrame(
+            events,
+            columns=["model", "ticker", "date", "mark", "price", "method", "source"],
+        ).to_csv(OUT / f"actions-{start}.csv", index=False)
+
+
+def snapshot():
+    code = Path(__file__).parent.parent
+    paths = [
+        HISTORY / "quarterly.parquet",
+        ARCHIVE / "reconciliation.csv",
+        ROOT / "prices.parquet",
+        ROOT / "membership_intervals.parquet",
+        OUT / "SPY-early.parquet",
+        OUT / "december.parquet",
+        code.parent / "docs" / "v89-protocol.md",
+        *sorted(PREV.glob("equity-*.csv")),
+        *(
+            code / s
+            for s in [
+                "leadership/model.py",
+                "leadership/replay.py",
+                "leadership/windows.py",
+                "panel.py",
+                "engine.py",
+                "dynamic/model.py",
+                "adaptive/model.py",
+                "resilient/model.py",
+                "patient/model.py",
+                "extension/rank.py",
+                "extension/settlement.py",
+                "extension/replay.py",
+                "resilient/replay.py",
+                "adaptive/replay.py",
+                "research.py",
+                "../v7/research.py",
+            ]
+        ),
+    ]
+    for path in [OUT / "early", OUT / "dec", ROOT / "continuous", ROOT / "holdout"]:
+        paths.extend(sorted(path.glob("*.npy")))
+    return "".join(
+        f"{sha256(path.read_bytes()).hexdigest()} {path.resolve().relative_to(ROOT.parents[1])}\n"
+        for path in paths
+    )
+
+
+if __name__ == "__main__":
+    (OUT / "inputs.txt").write_text(snapshot(), encoding="utf8")
+    terms = (
+        pd.read_csv(
+            ARCHIVE / "reconciliation.csv", parse_dates=["mark_date", "last_date"]
+        )
+        .set_index("ticker")
+        .to_dict("index")
+    )
+    terms.update(additional_terms())
+    terms.update(merger_estimates())
+    terms.update(early_terms())
+    run("continuous", [2000, 2015, 2024], terms)
+    run("holdout", [1996], terms)
+    run(OUT.relative_to(ROOT) / "early", [1994], terms)
+    run(OUT.relative_to(ROOT) / "dec", ["dec"], terms)

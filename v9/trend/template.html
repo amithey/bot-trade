@@ -1,0 +1,124 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V9.4 | חשיפה, עלויות והתאוששות</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#1c344a;font:17px/1.52 Arial,sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 16px}
+header,section{background:#fff;padding:24px 30px;margin-bottom:17px;border-radius:16px}
+header{background:#152f45;color:#fff}h1{font-size:clamp(23px,3vw,35px);margin:8px 0}h2{font-size:23px;margin:0 0 6px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:8px 0}small{color:#51687e}header small{color:#a4e2d3}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stats div{border-top:1px solid #54778c;padding-top:10px;color:#ccdde4;font-size:15px}
+b{display:block;font:700 27px Arial;color:white;direction:ltr;text-align:right;margin-top:4px}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:16px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1eaed;font-variant-numeric:tabular-nums}
+th{background:#e0f1ec}td{direction:ltr;unicode-bidi:isolate}td:first-child{font-weight:bold;unicode-bidi:plaintext}
+tr:hover{background:#f2f7f9}a{color:#006c68}button{border:1px solid #bcd0d8;background:white;color:#1c344a;padding:8px 16px;border-radius:8px;font:inherit;cursor:pointer;direction:ltr}button[aria-pressed=true]{color:white;background:#006d63;border-color:#006d63}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel>p:first-child{color:#126657;font-weight:bold}
+@media(max-width:730px){main{padding:8px}section,header{padding:15px 12px}th,td{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}button{padding:5px 9px}}
+details{border-top:1px solid #dfebef;padding:12px 0}summary{color:#00675e;cursor:pointer;font-weight:bold}.panel>small{display:block;margin:10px 0}tbody tr.selected{background:#effaf7}strong{color:#006d63}select{font:inherit;padding:8px;border-radius:7px;color:#163954;background:white;max-width:100%;border:1px solid #cbdbdf}
+label{font-size:15px;display:grid;gap:3px;color:#52657a}
+nav{align-items:end}tr.selected td:first-child{color:#007360}td:first-child{direction:rtl}tbody tr[data-k]{cursor:pointer}
+#lines{height:485px}a{display:inline-block;padding:4px}
+@media(max-width:630px){#lines{height:390px}nav label{max-width:100%}}
+</style><main>
+
+<header><small>מחקר מקומי &nbsp; / &nbsp; V9.4 &nbsp; / &nbsp; תיק התחלתי של 10,000 דולר</small>
+<h1>תשואה וסיכון כשהביצוע מתעכב ביום</h1>
+<p>בכל אחת משתי התקופות נדרש יתרון שנתי של נקודת אחוז לפחות מעל SPY וירידה מרבית של פחות מ־40% בכפל עלויות. תקרת הירידה חלה גם באיחור של יום. שני התיקים נפתחו בנפרד ומסתיימים ב־30 בנובמבר 2026.</p>
+<div class="stats" id="summary"></div>
+</header>
+<section><h2>מבחן משותף בכפל עלויות</h2>
+<p id="conclusion"></p><div id="joint" class="scroll"></div>
+<small>הפערים הם בנקודות אחוז לשנה. עמודות האיחור מציגות ירידה מרבית בביצוע יום מאוחר יותר. ערכים מעוגלים לתצוגה בלבד. שתי התקופות חופפות. הטבלה כוללת את ארבעת השינויים בנפרד, את השילוב המלא ואת הגרסה המובילה בכל תקופה. כל 16 הגרסאות מופיעות בטבלה מתחת לגרף.</small></section>
+<section>
+<h2>השוואה מול SPY ומול איזון והתאוששות של V9.3</h2>
+<nav>
+<label>תיק חדש לפי תקופה<select id="period" dir="ltr"><option value="2000">2000–2026</option><option value="2015">2015–2026</option><option value="2024">2024–2026</option><option value="1996">1996–1999</option><option value="1994">1994–1995</option><option value="1990">1990–1993</option><option value="dec">דצמבר 2026</option></select></label>
+<label>עלויות וביצוע<select id="scenario"><option value="2x">כפולות</option><option value="1x">רגילות</option><option value="late">כפולות ועיכוב יום</option><option value="stress">כפולות ומיזוגים במחיר מופחת</option></select></label>
+<label>גרסה להשוואה<select id="variant"></select></label>
+</nav>
+<p id="intro"></p><p id="delay" style="color:#185e61"></p>
+<div id="lines" dir="ltr"></div>
+<small>למעלה שווי התיק בדולרים בסולם לוגריתמי. למטה ירידה מהשיא באחוזים. בחירה בשורה בטבלה מעדכנת את הגרף.</small>
+<div class="scroll" id="results"></div>
+<p id="files"></p></section>
+<section><h2>מה השתנה בתיק שנבחר?</h2><p id="details"></p><p id="attrib"></p>
+<small>הקלת ההגנה מוגבלת למדרגה אחת בכל יום ביחס להגנה המקורית. משקל המניות הבודדות הוא ממוצע יומי. העלויות כוללות עמלות והחלקה.</small></section>
+<section><h2>יציבות בכפל עלויות לאורך התקופה המלאה</h2>
+<p>נדרשו לפחות שלוש הצלחות בחמש תקופות נפרדות, ובהן אחת לפחות מ־2010. כל חלון נמשך חמש שנים.</p>
+<p id="stable"></p><h3>מה קרה כשהוספנו כל שינוי לשמונה צירופים שונים?</h3>
+<div id="pairs" class="scroll"></div>
+<small>בכל זוג משווים שתי גרסאות השונות ברכיב אחד בלבד. הממוצע הוא ההפרש בתשואה השנתית בנקודות אחוז. הצירופים חולקים את אותם נתוני השוק.</small>
+</section>
+<section><h2>שלושת רכיבי הדירוג על בסיס V9.3</h2><p>תשואה שנתית בכפל עלויות לכל צירוף דירוג. השינוי בנקודות אחוז לעומת הבסיס באותה תקופה.</p><div class="scroll" id="factors"></div></section>
+<section><h2>איך לקרוא את התוצאות</h2>
+<p>הבסיס הוא איזון והתאוששות של V9.3. מגמה ממושכת מאפשרת להשקיע במדד מתוך המזומן הפנוי. דירוג הצמיחה משלב עקביות רווחים, חוזק יחסי ותזרים. אישור ההתאוששות מוסיף תנאי רוחב שוק, תנודתיות ועוצמת עלייה. רכיב העלות מעלה את סף הקנייה השגרתית של המדד ל־4% ומקטין מכירות באיזון.</p>
+<p>מחיר הביצוע הוא הסגירה הבאה. עמלה והחלקה לכל צד מסתכמות בכ־0.15% או כ־0.30% בכפולה. בבסיס, סף הקנייה השגרתית של המדד עולה מ־1.5% ל־3% מהתיק בכפל עלויות, ולכן גם העסקאות עשויות להשתנות. המדד ללא עלויות. הסימולציה אינה כוללת מס או ריבית על מזומן. השילוב המלא נקבע מראש. בחירת החלופה המובילה נעשתה בדיעבד, ורוב התקופות כבר נבדקו במהלך הפיתוח.</p>
+<p>בשנות התשעים חסרים דוחות ונתוני ענף. בשנים 1990–1993 השתמשנו במדד תשואה כוללת גם בליבת התיק. דצמבר הוא מדגם של 13 ימי מסחר בלבד.</p>
+<a href="2015-2019.csv">שנים 2015–2019</a> · <a href="criteria.csv">סיכון באיחור</a> · <a href="joint.csv">המבחן המשותף</a> · <a href="recovery-2015.csv">איתותי בסיס</a> · <a href="recovery-2015-confirmed.csv">איתותים עם אישור</a> · <a href="all-results.csv">כל התוצאות</a> · <a href="five-year.csv">חלונות היציבות</a> · <a href="pairs.csv">השוואות בזוגות</a> · <a href="attribution.csv">פירוק הפער</a> · <a href="inputs.txt">קלטים</a>
+</section></main>
+<script>@@PLOTLY@@</script>
+<script>
+const {paths,labels,stable,paired,attr,factors}=@@DATA@@;
+const el=id=>document.getElementById(id),fmt=(n,k=2)=>n==null?"—":n.toLocaleString("en-US",{minimumFractionDigits:k,maximumFractionDigits:k}),
+ pct=n=>'<bdi>'+fmt(n)+'%</bdi>',usd=n=>'<bdi>$'+fmt(n,0)+'</bdi>';
+const keys=["base","full",...Object.keys(labels).filter(k=>!["base","full"].includes(k))];
+const table=(headers,rows)=>'<table><thead><tr>'+headers.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+const cells=arr=>arr.map(v=>'<td>'+v+'</td>').join('');
+for(const k of keys) el('variant').add(new Option(labels[k],k));
+el('variant').value='trend';
+el('period').value='2015';
+const read=(y,k)=>paths[y].stats[k==='SPY'?k:k+'_2x'];
+const late=(y,k)=>paths[y].stats[k+'_late'];
+const wins=keys.filter(k=>[2000,2015].every(y=>read(y,k).passed&&late(y,k).drawdown>-40));
+el('summary').innerHTML=[2000,2015].flatMap(y=>['SPY','full'].map(k=>'<div>'+(k==='SPY'?'SPY':labels[k])+' מ־'+y+'<b>'+fmt(read(y,k).cagr)+'%</b></div>')).join('');
+el('conclusion').textContent=wins.length?wins.length+' מתוך 16 גרסאות עברו בשתי התקופות.':'אף גרסה לא עמדה בכל התנאים בשתי התקופות.';
+const best=[2000,2015].map(y=>keys.reduce((a,b)=>read(y,a).cagr>read(y,b).cagr?a:b));
+el('joint').innerHTML=table(['גרסה','פער מ־2000','ירידה','באיחור','פער מ־2015','ירידה','באיחור','עברה בשתיהן'],keys.filter(k=>['base','full','trend','growth','confirm','cost',...best].includes(k)||wins.includes(k)).map(k=>{
+ const a=read(2000,k),b=read(2015,k);
+ return '<tr>'+cells([labels[k],fmt(a.edge,3),pct(a.drawdown),pct(late(2000,k).drawdown),fmt(b.edge,3),pct(b.drawdown),pct(late(2015,k).drawdown),wins.includes(k)?'כן':'לא'])+'</tr>';
+}));
+function draw(){
+ const year=el('period').value, mode=el('scenario').value, chosen=el('variant').value;
+ const {dates,lines,stats}=paths[year], short=year==='dec', field=short?'net':'cagr', key=k=>k==='SPY'?k:k+'_'+mode;
+ const ref=year==='1990'?'S&P 500 TR':'SPY', caption=k=>k==='SPY'?ref:labels[k];
+ const data=stats[key(chosen)],traces=[];
+ const baseline=stats[chosen+'_2x'],delayed=stats[chosen+'_late'];
+ el('delay').innerHTML=short||!['2x','late'].includes(mode)?'':'בכפל עלויות, עיכוב של יום משנה את התשואה מ־'+pct(baseline.cagr)+' ל־'+pct(delayed.cagr)+' ואת הירידה המרבית מ־'+pct(baseline.drawdown)+' ל־<bdi>'+fmt(delayed.drawdown,3)+'%</bdi>.';
+ el('intro').innerHTML='<bdi>'+dates[0]+' – '+dates.at(-1)+'</bdi> · '+(short?'תשואה מצטברת':'תשואה שנתית מורכבת')+' · '+caption(chosen)+' '+pct(data[field])+' מול <bdi>'+ref+'</bdi> '+pct(stats.SPY[field]);
+ [...new Set(['SPY','base','full',chosen])].forEach((k,i)=>{
+   const line=lines[key(k)],color=['#273e5e','#92773a','#008270','#9258d6'][i];let peak=0;
+   [line,line.map(v=>{peak=Math.max(v,peak);return (v/peak-1)*100})].forEach((y,j)=>{
+     traces.push({x:dates,y,mode:'lines',name:caption(k),legendgroup:k,showlegend:!j,yaxis:j?'y2':'y',line:{color,width:1.8,dash:k==='base'?'dot':'solid'},hovertemplate:(j?'%{y:.2f}%':'$%{y:,.0f}')+'<extra></extra>'});
+   });
+ });
+ Plotly.react('lines',traces,{margin:{t:15,b:30,l:66,r:12},legend:{orientation:'h',x:0,y:1.01,yanchor:'bottom'},font:{family:'Arial',color:'#354961'},hovermode:'x unified',xaxis:{showgrid:false,anchor:'y2'},yaxis:{type:'log',tickvals:short?undefined:[5000,7000,10000,13000,16000,20000,25000,35000,50000,70000,100000,140000],domain:[.41,1],tickformat:',.0f',gridcolor:'#e1e9ed'},yaxis2:{domain:[0,.31],ticksuffix:'%',gridcolor:'#e1e9ed'}},{displayModeBar:false,responsive:true});
+ el("results").innerHTML=table(["גרסה",short?"מצטברת":"שנתית","פער בנק׳ אחוז","ירידה מרבית","שווי סופי","עמדה ביעדים"],['SPY',...keys].map(k=>{
+ const a=stats[key(k)];
+ return '<tr '+(k==='SPY'?'':'data-k="'+k+'"')+' class="'+(chosen===k?'selected':'')+'">'+cells([caption(k),pct(a[field]),fmt(a.edge,3),pct(a.drawdown),usd(a.final),short||k==='SPY'?'—':a.passed?'כן':'לא'])+'</tr>';
+ }));
+ el('results').querySelectorAll('[data-k]').forEach(r=>r.onclick=()=>{el('variant').value=r.dataset.k;draw()});
+ el('files').innerHTML='<a href="trades-'+year+'-'+key(chosen)+'.csv">יומן פעולות לגרסה שנבחרה</a> · <a href="equity-'+year+'.csv">שווי יומי</a> · <a href="metrics-'+year+'.csv">מדדי התקופה</a>';
+ el('details').innerHTML=caption(chosen)+' · '+fmt(data.orders,0)+' פעולות · עלויות '+usd(data.costs)+' · משקל מניות '+pct(data.stock_avg)+' · חשיפה כוללת '+pct(data.exposure)+' · '+data.core_actions+' פעולות במדד · '+data.cash_fills+' רכישות במגמה ממושכת · '+data.relief_days+' ימי הקלה בהגנה';
+ const exposure=attr.find(a=>a.year===Number(year)&&a.model===chosen);
+ el('attrib').innerHTML=mode!=='2x'||short?'':'תרומת החשיפה ביחס למדד <bdi>'+fmt(exposure.exposure_pp)+'</bdi> · עלויות <bdi>'+fmt(exposure.costs_pp)+'</bdi> · בחירת מניות <bdi>'+fmt(exposure.selection_pp)+'</bdi><br><small>בנקודות אחוז לשנה. החישוב משווה להחזקה במדד באותו משקל יומי, תחילה ללא עלויות ואחר כך בניכוי העלויות היחסיות של התיק.</small>';
+ const st=stable[chosen];
+ el("stable").innerHTML=caption(chosen)+' עברה ב־'+st.passed_5+' מתוך 5 חלונות נפרדים וב־'+st.passed_22+' מתוך 22 חלונות חופפים. חציון הפער השנתי בחלונות החופפים היה <bdi>'+fmt(st.median_edge)+'</bdi> נקודות אחוז.';
+}
+el('pairs').innerHTML=table(['רכיב','שיפורים מ־2000','ממוצע מ־2000','שיפורים מ־2015','ממוצע מ־2015'],['trend','growth','confirm','cost'].map(k=>{
+ const get=y=>paired.filter(a=>a.year===y&&a.change===k).map(a=>a.delta_pp);
+ return '<tr>'+cells([labels[k],...[2000,2015].flatMap(y=>[get(y).filter(n=>n>0).length+' / 8',fmt(get(y).reduce((a,b)=>a+b,0)/8,3)])])+'</tr>';
+}));
+const components=['רווחים','חוזק יחסי','תזרים'];
+el('factors').innerHTML=table(['רכיבים','מ־2000','שינוי','מ־2015','שינוי'],factors[2000].map((r,i)=>{
+ const label=i?components.filter((v,j)=>i&(1<<j)).join(' + '):labels.base;
+ return '<tr>'+cells([label,...[2000,2015].flatMap(y=>[pct(factors[y][i].cagr),fmt(factors[y][i].cagr-factors[y][0].cagr,3)])])+'</tr>';
+}));
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw();
+</script></html>
+
+
+
+
+
+

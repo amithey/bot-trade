@@ -1,0 +1,90 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V12.1 | ליבה ומניות מובילות</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eff3f4;color:#1c344a;font:17px/1.52 Arial,sans-serif}
+main{max-width:1160px;margin:auto;padding:24px 16px}
+header,section{background:#fff;padding:24px 30px;margin-bottom:17px;border-radius:16px}
+header{background:linear-gradient(118deg,#13445a,#16233e);color:#fff}#diag{overflow:auto}#joint td{font-size:15px}h1{font-size:clamp(23px,3vw,35px);margin:8px 0}h2{font-size:23px;margin:0 0 6px}h3{font-size:19px;margin:24px 0 4px}
+p{margin:8px 0}small{color:#51687e}header small{color:#a4e2d3}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stats div{border-top:1px solid #54778c;padding-top:10px;color:#ccdde4;font-size:15px}
+b{display:block;font:700 27px Arial;color:white;direction:ltr;text-align:right;margin-top:4px}
+.scroll{overflow:auto;margin:12px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:16px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1eaed;font-variant-numeric:tabular-nums}
+th{background:#e0f1ec}td{direction:ltr;unicode-bidi:isolate}td:first-child{font-weight:bold;unicode-bidi:plaintext}
+tr:hover{background:#f2f7f9}a{color:#006c68}button{border:1px solid #bcd0d8;background:white;color:#1c344a;padding:8px 16px;border-radius:8px;font:inherit;cursor:pointer;direction:ltr}button[aria-pressed=true]{color:white;background:#006d63;border-color:#006d63}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
+.panel>p:first-child{color:#126657;font-weight:bold}
+@media(max-width:730px){main{padding:8px}section,header{padding:15px 12px}th,td{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}button{padding:5px 9px}}
+details{border-top:1px solid #dfebef;padding:12px 0}summary{color:#00675e;cursor:pointer;font-weight:bold}.panel>small{display:block;margin:10px 0}tbody tr.selected{background:#effaf7}strong{color:#006d63}select{font:inherit;padding:8px;border-radius:7px;color:#163954;background:white;max-width:100%;border:1px solid #cbdbdf}
+label{font-size:15px;display:grid;gap:3px;color:#52657a}
+nav{align-items:end}tr.selected td:first-child{color:#007360}td:first-child{direction:rtl}tbody tr[data-k]{cursor:pointer}
+#lines{height:485px}a{display:inline-block;padding:4px}
+@media(max-width:630px){#lines{height:390px}nav label{max-width:100%}}
+#joint td:first-child{white-space:normal;min-width:145px}#joint tr:nth-child(6){background:#e1f5ef}
+#details{line-height:1.8}#outcome{color:#b8ebe0;font-weight:bold}input{accent-color:#006d63}select{max-width:min(420px,85vw)}</style><main>
+
+<header><small>V12.1 &nbsp; / &nbsp; מחקר מקומי &nbsp; / &nbsp; 10,000 דולר לכל תיק</small>
+<h1>האם השיפורים עברו את מבחן התשואה והסיכון?</h1><p id="outcome"></p>
+<p>בכל אחד משני התיקים נדרשו יתרון של נקודת אחוז לפחות לשנה מול SPY וירידה מרבית קטנה מ־40%, גם בעיכוב של יום מסחר. שתי התקופות מסתיימות ב־30 בנובמבר 2026.</p>
+<div class="stats" id="summary"></div></header>
+<section><h2>השינויים בנפרד וביחד בכפל עלויות</h2>
+<p>הטבלה מציגה פער שנתי מול המדד בנקודות אחוז וירידה מרבית מהשיא. בכל תא מופיעים הביצוע הרגיל ואחריו הביצוע בעיכוב יום.</p>
+<div class="scroll" id="joint"></div><small>הגרסה המשלבת את כל ארבעת השיפורים נבחרה מראש. יתר החלופות נועדו להשוואה. השורה האחרונה מציגה שילוב שנבחן בדיעבד. כל 16 התצורות זמינות בהמשך.</small></section>
+<section><h2>שווי התיק מול SPY ומול גרסת הליבה ומשקל היתר של הבסיס</h2>
+<nav><label>פתיחת תיק<select id="period"><option>2015</option><option>2000</option></select></label>
+<label>עלויות וביצוע<select id="scenario"><option value="2x">כפולות</option><option value="late">כפולות ועיכוב יום</option><option value="1x">רגילות</option><option value="stress">כפולות ולחץ במיזוגים</option></select></label>
+<label>תצורה<select id="variant"></select></label></nav>
+<strong id="balance"></strong><p id="intro"></p>
+<div id="lines" dir="ltr"></div>
+<small>למעלה שווי התיק בדולרים בסולם לוגריתמי. למטה ירידה מהשיא באחוזים. גרף הסימולציה מציג שווי בסגירת המסחר בכל יום.</small>
+<h3>מה מסביר את הפער?</h3><p id="details"></p><p id="audit"></p><p id="rolling"></p><p id="files"></p>
+<details><summary>השוואת כל התצורות בתרחיש הנבחר לפי תשואה שנתית</summary><div class="scroll" id="results"></div></details></section>
+<section><h2>מה כל שינוי הוסיף לתשואה?</h2><p>ממוצע ההפרשים בנקודות אחוז לשנה בין תיקים זהים מלבד השינוי שנבדק. לצידו מוצג מספר השיפורים מתוך כלל הזוגות. הטבלה מתעדכנת לפי תרחיש העלויות והביצוע שבחרת.</p>
+<div id="pairs" class="scroll"></div><p id="cov"></p>
+<small>כל שינוי נבדק מול שמונה גרסאות זהות בשאר הכללים. גרסאות עם תוצאה זהה אינן נספרות כשיפור.</small></section>
+<section><h2>הנחות ונתונים</h2><p>הבסיס הוא גרסת V12 עם ליבה רציפה, משקל יתר ועד שמונה מניות. הכניסה המדורגת מפצלת את הכמות המתוכננת לחצי ושני רבעים. יציבות ההובלה בוחנת ארבעה ציונים לאורך 63 ימי מסחר. המימוש המדורג מוכר חלק ממניה רווחית שנחלשה. משקלי IVV מחושבים מהחזקות קרן iShares בפיגור של 30 עד 100 יום. במקום שחסר מידע נשמר אומדן V12. אין כאן סדרה רשמית של משקלי SPY.</p>
+<p>הביצוע בסגירה הבאה או השנייה אחרי האות. בכפל עלויות משולמות עמלה של 0.20% והחלקה של 0.10% לכל צד. בתרחיש הלחץ מופחתים 5% מתמורות מיזוג שאינן מזומן בלבד. SPY ללא עלות. אין מס או ריבית על מזומן. התקופות חופפות ומוכרות מהפיתוח. התוצאות היסטוריות ואין ודאות שיחזרו.</p>
+<a href="sources.csv">מקורות IVV</a> · <a href="criteria.csv">עמידה ביעדים</a> · <a href="models.csv">מפתח תצורות</a> · <a href="all-results.csv">כל התוצאות</a> · <a href="pairs.csv">זוגות</a> · <a href="five-year.csv">חלונות חמש שנים</a> · <a href="inputs.txt">חתימות קלט</a></section></main>
+<script>@@PLOTLY@@</script><script>
+const {paths,labels,brief,base,full,rolling,effects}=@@DATA@@;
+const el=id=>document.getElementById(id),fmt=(n,k=2)=>n==null?"—":n.toLocaleString("en-US",{minimumFractionDigits:k,maximumFractionDigits:k}),
+ pct=n=>'<bdi>'+fmt(n)+'%</bdi>',usd=n=>'<bdi>'+(n<0?'−':'')+'$'+fmt(Math.abs(n),0)+'</bdi>';
+const table=(headers,rows)=>'<table><thead><tr>'+headers.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.join('')+'</tbody></table>';
+const cells=arr=>arr.map(v=>'<td>'+v+'</td>').join('');
+
+const keys=Object.keys(labels), read=(y,k,s='2x')=>paths[y].stats[k==='SPY'?k:k+'_'+s];
+for(const k of keys)el('variant').add(new Option(labels[k],k));
+el('variant').value=full;
+const passed=k=>[2000,2015].every(y=>['2x','late'].every(s=>read(y,k,s).passed));
+el('outcome').textContent=keys.filter(passed).length+' מתוך 16 תצורות עמדו בכל התנאים בשתי התקופות.';
+el('summary').innerHTML=[2000,2015].flatMap(y=>['SPY',full].map(k=>'<div>'+(k==='SPY'?'SPY':'V12.1 מלאה')+' מ־'+y+'<b>'+fmt(read(y,k).cagr)+'%</b></div>')).join('');
+el('joint').innerHTML=table(['תצורה','פער מ־2000','ירידה מ־2000','פער מ־2015','ירידה מ־2015','עמדה ביעד'],brief.map(k=>'<tr>'+cells([labels[k],...[2000,2015].flatMap(y=>[fmt(read(y,k).edge,3)+' / '+fmt(read(y,k,'late').edge,3),fmt(-read(y,k).drawdown)+'% / '+fmt(-read(y,k,'late').drawdown)+'%']),passed(k)?'כן':'לא'])+'</tr>'));
+function draw(){
+ const year=el('period').value,mode=el('scenario').value,chosen=el('variant').value;
+ const {dates,lines,stats}=paths[year],key=k=>k==='SPY'?k:k+'_'+mode,caption=k=>labels[k]||k,data=stats[key(chosen)],traces=[];
+ el('balance').innerHTML='שווי סופי '+usd(data.final)+' · רווח או הפסד '+usd(data.final-10000)+' · פער מול המדד '+usd(data.final-stats.SPY.final);
+ el('intro').innerHTML=caption(chosen)+' · תשואה שנתית '+pct(data.cagr)+' מול '+pct(stats.SPY.cagr)+' במדד · ירידה מרבית '+pct(-data.drawdown);
+ [...new Set(['SPY',base,chosen])].forEach((k,i)=>{
+   const line=lines[key(k)],color=['#273e5e','#92773a','#008270','#9258d6'][i];let peak=0;
+   [line,line.map(v=>{peak=Math.max(v,peak);return (v/peak-1)*100})].forEach((y,j)=>{
+     traces.push({x:dates,y,mode:'lines',name:caption(k),legendgroup:k,showlegend:!j,yaxis:j?'y2':'y',line:{color,width:1.8,dash:k===base?'dot':'solid'},hovertemplate:(j?'%{y:.2f}%':'$%{y:,.0f}')+'<extra></extra>'});
+   });
+ });
+ Plotly.react('lines',traces,{margin:{t:15,b:30,l:66,r:12},legend:{orientation:'h',x:0,y:1.01,yanchor:'bottom'},font:{family:'Arial',color:'#354961'},hovermode:'x unified',xaxis:{showgrid:false,anchor:'y2'},yaxis:{type:'log',tickvals:[5000,7000,10000,13000,16000,20000,25000,35000,50000,70000,100000,140000],domain:[.41,1],tickformat:',.0f',gridcolor:'#e1e9ed'},yaxis2:{domain:[0,.31],ticksuffix:'%',gridcolor:'#e1e9ed'}},{displayModeBar:false,responsive:true});
+
+ const ordered=[...keys].sort((a,b)=>stats[key(b)].cagr-stats[key(a)].cagr);
+ el('results').innerHTML=table(['תצורה','שנתית','פער','ירידה','שווי סופי','עבר בתרחיש'],['SPY',...ordered].map(k=>{
+ const a=stats[key(k)];return '<tr '+(k==='SPY'?'':'data-k="'+k+'"')+' class="'+(chosen===k?'selected':'')+'">'+cells([caption(k),pct(a.cagr),fmt(a.edge,3),pct(-a.drawdown),usd(a.final),k==='SPY'?'—':a.passed?'כן':'לא'])+'</tr>';
+ }));
+ el('results').querySelectorAll('[data-k]').forEach(r=>r.onclick=()=>{el('variant').value=r.dataset.k;draw()});
+ el('details').innerHTML='בנקודות אחוז לשנה, השפעת החשיפה למניות ולמדד הייתה <bdi>'+fmt(data.exposure_pp,3)+'</bdi>, השפעת העלויות <bdi>'+fmt(data.costs_pp,3)+'</bdi> ותרומת בחירת המניות ותזמון ההחזקה <bdi>'+fmt(data.selection,3)+'</bdi>. הפער הכולל היה <bdi>'+fmt(data.edge,3)+'</bdi>.';
+ el('audit').innerHTML=fmt(data.orders,0)+' פעולות · עלויות '+usd(data.costs)+' · בממוצע '+fmt(data.positions)+' מניות בודדות · משקל SPY ממוצע '+pct(data.core_avg)+' · חשיפה ממוצעת למניות ולמדד '+pct(data.exposure)+' · '+data.reviews+' איזונים · '+data.raised+' הגדלות יעד · '+data.refills+' קניות ליבה נוספות · '+data.defensive+' ימי הגנה.';
+ const z=rolling.find(r=>r.model===chosen&&r.scenario===mode);
+ el('rolling').textContent='במסלול משנת 2000 התצורה עמדה ביעד ב־'+z.passed_5+' מתוך 5 חלונות נפרדים וב־'+z.passed_22+' מתוך 22 חלונות חופפים של חמש שנים.';
+ el('files').innerHTML='<a href="trades-'+year+'-'+key(chosen)+'.csv">יומן עסקאות</a> · <a href="equity-'+year+'.csv">שווי יומי</a> · <a href="reviews-'+year+'.csv">החלטות איזון בכל התצורות</a>';
+ const changes={split:'כניסה מדורגת',stable:'יציבות ההובלה',history:'משקלי IVV',trim:'מימוש מדורג'};
+ el('pairs').innerHTML=table(['שינוי','ממוצע מ־2000','שיפורים','ממוצע מ־2015','שיפורים'],Object.entries(changes).map(([k,n])=>'<tr>'+cells([n,...[2000,2015].flatMap(y=>{const r=effects.find(x=>x.scenario===mode&&x.year===y&&x.change===k);return [fmt(r.mean,3),r.better+' / '+r.n]})])+'</tr>'));
+ el('cov').textContent='במסלול הנבחר בוצעו '+data.entries+' כניסות, '+data.slices+' מנות המשך ו־'+data.trims+' מימושים מדורגים. '+(chosen.includes("history")||chosen===full?'משקלי IVV היו זמינים ב־'+data.covered+' כניסות ושינו '+data.adjusted+' יעדי הקצאה בהשוואה לאומדן המקורי באותם מועדי החלטה.':'במסלול זה נעשה שימוש באומדן המשקלים המקורי של V12.');
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=draw);draw();
+</script></html>

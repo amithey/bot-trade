@@ -1,0 +1,53 @@
+<!doctype html><html lang="he" dir="rtl"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>V8.6 | בחירת מניות והגנה מדורגת</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#eef2f5;color:#183044;font:17px/1.55 Arial,sans-serif}
+main{max-width:1190px;margin:auto;padding:24px 16px}
+header,section{background:white;padding:22px 28px;margin-bottom:16px;border-radius:15px}
+header{background:#122d40;color:white}h1{font-size:clamp(23px,3vw,35px);margin:8px 0}h2{font-size:23px;margin:0 0 6px}
+p{margin:8px 0}small{color:#536a7e}header small{color:#9ce0d6}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:18px}
+.stats div{border-top:1px solid #597184;padding-top:10px;color:#c6d6dc;font-size:15px}
+b{display:block;font:700 28px Arial;color:white;direction:ltr;text-align:right;margin-top:4px}
+.scroll{overflow:auto;margin:14px 0}table{border-collapse:collapse;width:100%;white-space:nowrap;font-size:16px}
+th,td{padding:9px 10px;text-align:right;border-bottom:1px solid #e1eaed;font-variant-numeric:tabular-nums}
+th{background:#def0ec}td{direction:ltr;unicode-bidi:isolate}td:first-child{font-weight:bold;unicode-bidi:plaintext}
+tr:hover{background:#f2f7f9}a{color:#006c68}summary{font-weight:bold;cursor:pointer;padding:8px 0}
+#variants tbody tr:nth-child(7){background:#e7f2f7;font-weight:bold}
+@media(max-width:720px){main{padding:8px}section,header{padding:15px 12px}th,td{font-size:14px}.stats{grid-template-columns:repeat(2,1fr)}}
+</style><main>
+<header><small>V8.6 &nbsp; / &nbsp; מחקר מקומי &nbsp; / &nbsp; 3 בינואר 2000 עד 30 בנובמבר 2026</small>
+<h1>הירידה הצטמצמה מול V8.4, יעד התשואה לא הושג</h1>
+<p>היעד היה @@target@@ לשנה. SPY הניב 8.07% לשנה. השילוב המלא הניב @@regular@@ בעלויות רגילות, והכפלת העלויות מחקה את היתרון.</p>
+<div class="stats"><div>תשואה שנתית בעלות כפולה<b>@@rate@@</b></div><div>פער מהמדד בנקודות אחוז<b>@@edge@@</b></div><div>ירידה מרבית<b>@@drop@@</b></div><div>שווי סופי מ־10,000 דולר<b>@@value@@</b></div></div></header>
+<section><h2>שווי התיק וירידה מהשיא</h2>
+<small>הגרף העליון בדולרים בסולם לוגריתמי. בחירת שנה משנה את הגרפים בלבד. לחיצה על שם מסתירה סדרה. כל האסטרטגיות בעלויות כפולות.</small>
+<div dir="ltr">@@chart@@</div>
+<p>״דירוג בלבד״ הוא בסיס הניסוי, V8.4 עם דירוג V8.5. הסדרה הכחולה Stages מוסיפה לבסיס רק את ההגנה המדורגת.</p>
+<small><a href="equity-2000.csv">שווי יומי</a> · <a href="daily-2000-2x.csv">חשיפה ומדרגות הגנה</a> · <a href="trades-2000-2x.csv">עסקאות מדומות</a></small></section>
+<section><h2>מה משתנה כשמתחילים בתאריך אחר?</h2>
+<p>תשואה שנתית מורכבת באחוזים. הפער מול SPY בנקודות אחוז והירידה המרבית באחוזים מתייחסים לגרסה המלאה. כל חלון מתחיל מחדש במזומן.</p>
+@@windows@@
+<p>החלונות חופפים ומוכרים מהפיתוח הקודם. בשנים 1996–1999 לא הופעלו ההגנה והלמידה, ולא היו נתוני דוחות וסקטורים. זהו מבחן חלקי בלבד.</p>
+<small>נתוני סימולציה לפי שנת התחלה &nbsp; @@links@@</small></section>
+<section id="variants"><h2>התרומה של כל שינוי מ־2000</h2>
+<p>השורות הראשונות מציגות תוספות לבסיס. אחרי השילוב המלא מוצגות הסרות ממנו ובדיקות רגישות. העלויות כפולות. בקרת המדד משקיעה לפי חשיפת התיק ביום הקודם ללא הוצאות.</p>
+@@cases@@
+<p>ההגנה המדורגת לבדה שמרה על תשואה קרובה ל־V8.4 והקטינה את הירידה המרבית. מ־2015 היא פיגרה אחרי המדד. הלמידה הורידה את התשואה בחלון הארוך לעומת השילוב בלעדיה.</p>
+<small><a href="metrics-2000.csv">השוואה מלאה</a> · <a href="tilts-2000-2x.csv">שינויי משקל מתוכננים</a></small></section>
+<section><h2>הירידה וההתאוששות באותם תאריכים</h2>
+<p>בכל ירידה של 15% לפחות ב־SPY נמדדה התשואה מהשיא לשפל של המדד וב־63 ימי המסחר שאחריו. השפל מזוהה בדיעבד לצורך המדידה בלבד. הנתונים באחוזים.</p>
+@@crises@@
+<p>בכל שש ההתאוששויות V8.6 עלתה יותר מ־V8.5 ופחות מ־SPY. ההגנה שלה הייתה חלשה יותר מזו של V8.5 במשברים הממושכים של תחילת שנות האלפיים ושל 2008.</p>
+<small><a href="crises.csv">כל הגרסאות והמשברים</a></small></section>
+<section><h2>למידה ובדיקה לאורך זמן</h2>
+<p>מ־@@first@@ המודל לומד מדי שנה על עד חמש שנים קודמות. נספרות רק תוצאות שהבשילו לפני תחילת השנה. בתיק הרציף מתקבלות מאז תשואות שנתיות של @@post@@ בשילוב המלא, @@poststatic@@ בשילוב ללא למידה ו־@@postspy@@ במדד.</p>
+<p>התשואות בטבלה מצטברות באחוזים בתיק רציף. 2026 מסתיימת בנובמבר.</p>
+@@periods@@
+<details><summary>תוצאות לכל שנה</summary>@@yearly@@</details>
+<small><a href="training-continuous-extended.csv">תאריכי אימון ומקדמים</a> · <a href="annual.csv">תשואה שנתית</a> · <a href="periods.csv">תקופות רציפות</a></small></section>
+<section><h2>הנחות ומגבלות</h2>
+<p>כיסוי הדוחות גדל מ־@@before@@ ל־@@coverage@@ מימי המניה הכשירים. בהיעדר דוחות נעשה שימוש בתכונות מחיר ובערך ניטרלי לרכיב הדוח במודל הלמידה. כיסוי החברות אינו אחיד לאורך השנים.</p>
+<p>הסימולציה מבוססת על הרכב היסטורי, כולל חברות שנמחקו. חלק מתמורות המיזוגים הן אומדנים. ההוראות מבוצעות בסגירה הבאה, עם עמלה והחלקה של כ־0.30% לכל צד בעלויות כפולות. אין ריבית על מזומן, מינוף או מס. הביצוע בפועל עשוי להיות שונה.</p>
+<p>התיק ניצח ב־35.79% מחלונות 252 הימים החופפים. טווח אחוזוני 5–95 של הפער השנתי בדגימת בלוקים היה בין מינוס 2.37 לפלוס 1.89 נקודות אחוז. המדגם אינו מספק ראיה ליתרון עקבי.</p>
+<small><a href="../manifest.json">מקור נתוני השוק</a> · <a href="actions-2000.csv">תמורות מיזוגים</a> · <a href="inputs.txt">זיהוי קובצי המקור</a> · <a href="../../../docs/v86-protocol.md">תוכנית הבדיקה</a></small>
+</section></main></html>

@@ -50,6 +50,22 @@ data/yfinance_cache/
 data/research_reviews/committee_20260918/
 data/research_reviews/committee_20260919/
 data/trend_scanner_paper/
+data/v7/
+data/v8/
+data/v9/
+data/v10/
+data/v11/
+data/v111/
+data/v112/
+data/v12/
+data/v121/
+data/v122/
+data/v123/
+data/v13/
+data/v14/
+data/v15/
+data/v16/
+data/v17/
 data/committee_observations.sqlite3*
 data/ml_models/*.joblib
 # Sidecar written by TradeJournalML.save() alongside the .joblib blob —
