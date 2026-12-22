@@ -1,5 +1,7 @@
 # BotTrade
 
+[מעקב ניסויים ותוצאות V7–V17](research/2026-12-22/README.md) · [דוח V17](docs/v17-results-2026-12-22.md) · [מבחני הסף](data/v17/criteria.csv)
+
 An AI trading bot with a RAG-backed knowledge base, four selectable strategy
 modes, a live Streamlit dashboard, and a multi-tenant layer that lets other
 people run it on their own Anthropic key.
