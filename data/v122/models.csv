@@ -1,0 +1,9 @@
+﻿model,label,business,event,excess
+base,בסיס V12 · ליבה ומשקל יתר,False,False,False
+business,מומנטום עסקי,True,False,False
+event,הפתעות ותחזיות,False,True,False
+excess,חוזק מותאם לסיכון,False,False,True
+business_event,מומנטום עסקי + הפתעות ותחזיות,True,True,False
+business_excess,מומנטום עסקי + חוזק מותאם לסיכון,True,False,True
+event_excess,הפתעות ותחזיות + חוזק מותאם לסיכון,False,True,True
+full,V12.2 מלאה,True,True,True

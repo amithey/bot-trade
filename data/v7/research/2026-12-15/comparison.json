@@ -1,0 +1,55 @@
+{
+  "start": "2026-07-10",
+  "end": "2026-09-17",
+  "committee_spy": {
+    "trades": 4,
+    "return_pct": -0.6134098278816613,
+    "max_drawdown_pct": -0.6134098278816613,
+    "fees": 18.13112625977943
+  },
+  "spy": {
+    "net": 1.01331,
+    "cagr": 5.48193,
+    "drawdown": -3.37638,
+    "beta": 1.0,
+    "alpha": 0.0,
+    "sharpe": 0.5194,
+    "sortino": 0.83047
+  },
+  "V7 price": {
+    "net": -1.69052,
+    "cagr": -8.62992,
+    "drawdown": -2.87165,
+    "beta": 0.07558,
+    "alpha": -9.08226,
+    "sharpe": -1.07597,
+    "sortino": -1.43303,
+    "trades": 26.0,
+    "win_rate": 23.07692,
+    "average_win": 60.43332,
+    "average_loss": -26.58257,
+    "profit_factor": 0.68203,
+    "expectancy": -6.50198,
+    "fees": 32.44736,
+    "slippage": 16.22365,
+    "turnover": 17.22895
+  },
+  "leaders": {
+    "net": -1.18735,
+    "cagr": -6.12709,
+    "drawdown": -2.98878,
+    "beta": 0.3876,
+    "alpha": -8.33629,
+    "sharpe": -0.87593,
+    "sortino": -1.24237,
+    "trades": 3.0,
+    "win_rate": 0.0,
+    "average_win": null,
+    "average_loss": -36.65046,
+    "profit_factor": -0.0,
+    "expectancy": -36.65046,
+    "fees": 5.29696,
+    "slippage": 2.64753,
+    "turnover": 2.8435
+  }
+}

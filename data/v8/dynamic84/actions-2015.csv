@@ -1,0 +1,190 @@
+model,ticker,date,mark,price,method,source
+Dynamic price,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Dynamic price,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Dynamic price,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Dynamic price,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Dynamic price,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Dynamic price,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Dynamic price,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Dynamic price,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Dynamic price,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Dynamic price,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Dynamic price,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Dynamic price,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Dynamic price 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Dynamic price 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Dynamic price 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Dynamic price 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Dynamic price 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Dynamic price 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Dynamic price 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Dynamic price 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Dynamic price 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Dynamic price 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Dynamic price 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Dynamic price 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Pyramid,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Pyramid,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+Pyramid 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Pyramid 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Pyramid 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + pyramid,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + pyramid,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + pyramid,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + pyramid,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + pyramid,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + pyramid,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors + pyramid,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + pyramid 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + pyramid 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + pyramid 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + pyramid 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + pyramid 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + pyramid 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors + pyramid 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sweep,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Sweep,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Sweep,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sweep,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sweep,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sweep 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Sweep 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Sweep 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sweep 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sweep 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + sweep,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors + sweep,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors + sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + sweep 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors + sweep 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors + sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid + sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid + sweep,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid + sweep,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid + sweep,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Pyramid + sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid + sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid + sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid + sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid + sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid + sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid + sweep 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid + sweep 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid + sweep 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Pyramid + sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid + sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid + sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid + sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid + sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 late,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 late,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 late,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 late,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 late,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 late,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 late,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 late,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 late 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 late 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 late 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 late 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 late 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 late 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 late 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 late 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 free,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 free,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 free,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 free,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 free,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 free,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 free,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 free,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 zero,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 zero,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 zero,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 zero,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 zero,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 zero,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 zero,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 zero,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 mark,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 mark,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 mark,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 mark,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 mark,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 mark,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 mark,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 mark,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm

@@ -1,0 +1,224 @@
+model,ticker,date,mark,price,method,source
+V8.4,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Selection,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Selection,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Selection,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Selection,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Selection,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Selection,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Selection,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Selection,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Selection,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Selection,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Selection,GAS-201112,2011-12-16,54.84000015258789,54.526832,mixed,https://www.sec.gov/Archives/edgar/data/1004155/000100415512000017/form_10-k.htm
+Selection,CEG-201203,2012-03-19,37.22999954223633,36.82799930820465,stock,https://www.sec.gov/Archives/edgar/data/1168165/000119312512249454/d356614dex992.htm
+Selection,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Selection,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Selection,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Selection,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Selection,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Selection,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Selection,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Protection,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Protection,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Protection,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Protection,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Protection,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Protection,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Protection,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Protection,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Protection,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Protection,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Protection,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Protection,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Protection,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Protection,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Protection,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Protection,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Protection,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.5,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.5,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+V8.5,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.5,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.5,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.5,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.5,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.5,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Selection 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Selection 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Selection 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Selection 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Selection 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Selection 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Selection 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Selection 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Selection 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Selection 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Selection 2x,GAS-201112,2011-12-16,54.84000015258789,54.526832,mixed,https://www.sec.gov/Archives/edgar/data/1004155/000100415512000017/form_10-k.htm
+Selection 2x,CEG-201203,2012-03-19,37.22999954223633,36.82799930820465,stock,https://www.sec.gov/Archives/edgar/data/1168165/000119312512249454/d356614dex992.htm
+Selection 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Selection 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Selection 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Selection 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Selection 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Selection 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Selection 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Protection 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Protection 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Protection 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Protection 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Protection 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Protection 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Protection 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Protection 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Protection 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Protection 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Protection 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Protection 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Protection 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Protection 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Protection 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Protection 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Protection 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.5 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.5 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+V8.5 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.5 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.5 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.5 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.5 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.5 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+No reports 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+No reports 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+No reports 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+No reports 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+No reports 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+No reports 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+No reports 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+No reports 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Delayed 2x,BFO-200010,2000-10-11,72.9375,73.0,cash,https://www.upi.com/Archives/2000/06/06/Unilever-buys-Bestfoods/9516960264000/
+Delayed 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Delayed 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Delayed 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Delayed 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Delayed 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Delayed 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Delayed 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Delayed 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Delayed 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Haircut 2x,CGP-200101,2001-02-05,79.5,73.49864999999998,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Haircut 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Haircut 2x,BR-200603,2006-04-07,91.91000366210938,88.31710664913102,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Haircut 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Haircut 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Haircut 2x,EP-201205,2012-06-01,28.75,26.81304057167053,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Haircut 2x,SE-201702,2017-03-03,40.68000030517578,38.644631999999994,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Haircut 2x,TSS,2019-09-24,133.27000427246094,126.4829429472351,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Half 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Half 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Half 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Half 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Half 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Half 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Half 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Half 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Simple 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Simple 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Simple 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Simple 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Simple 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Simple 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Simple 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Simple 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Exploratory 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Exploratory 2x,PHA-200304,2003-04-23,45.060001373291016,43.904000016021726,stock,https://www.sec.gov/Archives/edgar/data/78003/000095012303011348/y90438e8vk.txt
+Exploratory 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Exploratory 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Exploratory 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Exploratory 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Exploratory 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Exploratory 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Exploratory 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Exploratory 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Exploratory delayed 2x,BFO-200010,2000-10-11,72.9375,73.0,cash,https://www.upi.com/Archives/2000/06/06/Unilever-buys-Bestfoods/9516960264000/
+Exploratory delayed 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Exploratory delayed 2x,PHA-200304,2003-04-23,45.060001373291016,43.904000016021726,stock,https://www.sec.gov/Archives/edgar/data/78003/000095012303011348/y90438e8vk.txt
+Exploratory delayed 2x,TOY-200507,2005-07-28,26.739999771118164,26.75,cash,https://www.sec.gov/Archives/edgar/data/1005414/000119312505185177/d10q.htm
+Exploratory delayed 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Exploratory delayed 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Exploratory delayed 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Exploratory delayed 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Exploratory delayed 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+Exploratory delayed 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Exploratory delayed 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Exploratory delayed 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Exploratory old rank 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Exploratory old rank 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Exploratory old rank 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Exploratory old rank 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Exploratory old rank 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Exploratory old rank 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Exploratory old rank 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Exploratory old rank 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Exploratory old rank 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Exploratory old rank 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Exploratory old rank 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Exploratory old rank 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Exploratory old rank 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Exploratory old rank 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Exploratory old rank 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Exploratory old rank 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Exploratory old rank 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Exploratory old rank 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Exploratory old rank 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm

@@ -1,0 +1,17 @@
+﻿model,label,dynamic,weight,guard,data
+base,בסיס V11 · 8 מניות,False,False,False,False
+dynamic,ריכוז דינמי,True,False,False,False
+weight,משקל לפי איכות,False,True,False,False
+guard,הגנת מתאם,False,False,True,False
+data,השלמת דוחות,False,False,False,True
+dynamic_weight,ריכוז דינמי + משקל לפי איכות,True,True,False,False
+dynamic_guard,ריכוז דינמי + הגנת מתאם,True,False,True,False
+weight_guard,משקל לפי איכות + הגנת מתאם,False,True,True,False
+dynamic_data,ריכוז דינמי + השלמת דוחות,True,False,False,True
+weight_data,משקל לפי איכות + השלמת דוחות,False,True,False,True
+guard_data,הגנת מתאם + השלמת דוחות,False,False,True,True
+dynamic_weight_guard,ריכוז דינמי + משקל לפי איכות + הגנת מתאם,True,True,True,False
+dynamic_weight_data,ריכוז דינמי + משקל לפי איכות + השלמת דוחות,True,True,False,True
+dynamic_guard_data,ריכוז דינמי + הגנת מתאם + השלמת דוחות,True,False,True,True
+weight_guard_data,משקל לפי איכות + הגנת מתאם + השלמת דוחות,False,True,True,True
+full,V11.2 מלאה,True,True,True,True

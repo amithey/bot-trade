@@ -1,0 +1,2654 @@
+{
+  "split": "2019-09-19",
+  "cost_per_side": 0.0015,
+  "variants_tested": 16,
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TLT",
+    "GLD",
+    "EEM",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "META",
+    "AMZN",
+    "GOOGL",
+    "TSLA",
+    "JPM",
+    "XOM",
+    "JNJ",
+    "WMT",
+    "KO",
+    "INTC",
+    "PFE",
+    "BA",
+    "DIS",
+    "VZ",
+    "BTC-USD",
+    "ETH-USD",
+    "ADA-USD",
+    "SOL-USD"
+  ],
+  "selected_on_train": {
+    "donchian": "donchian_20_10",
+    "ma_trend": "ma_trend_10_50",
+    "tsmom": "tsmom_252",
+    "rsi2_pullback": "rsi2_pullback_5",
+    "squeeze_breakout": "squeeze_breakout_10",
+    "flag_breakout": "flag_breakout",
+    "swing_structure": "swing_structure",
+    "failed_breakdown_reversal": "failed_breakdown_reversal"
+  },
+  "results": [
+    {
+      "variant": "donchian_20_10",
+      "family": "donchian",
+      "train": {
+        "return_pct": 481.4951890037623,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.4688935684149675,
+        "max_dd_pct": -25.60377426868805,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 46.11978468685786,
+        "beta": 0.46984681625005925,
+        "alpha_pct_per_year": 12.181538151552811,
+        "alpha_t": 1.324364567516231
+      },
+      "test": {
+        "return_pct": 1243.8698827601793,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.867474951710489,
+        "max_dd_pct": -17.851919556010575,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 43.38122153921919,
+        "beta": 0.3400297790627138,
+        "alpha_pct_per_year": 19.48753384422112,
+        "alpha_t": 2.994889937082241
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 81.40689528840855,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 59.38566552901023
+        },
+        "QQQ": {
+          "return_pct": 132.03077250919821,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 53.69738339021616
+        },
+        "IWM": {
+          "return_pct": 20.948871369764667,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 45.73378839590443
+        },
+        "TLT": {
+          "return_pct": -25.15853214786571,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 30.26166097838453
+        },
+        "GLD": {
+          "return_pct": 10.721675852844402,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 44.4254835039818
+        },
+        "EEM": {
+          "return_pct": 15.839985730477268,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 45.449374288964734
+        },
+        "AAPL": {
+          "return_pct": 194.33410151725846,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 52.95790671217292
+        },
+        "MSFT": {
+          "return_pct": 116.29787098520059,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 49.829351535836174
+        },
+        "NVDA": {
+          "return_pct": 592.2901182498123,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 53.69738339021616
+        },
+        "META": {
+          "return_pct": 99.84800162204446,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 50.796359499431176
+        },
+        "AMZN": {
+          "return_pct": 12.341434114566297,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 44.653014789533565
+        },
+        "GOOGL": {
+          "return_pct": 31.80407301800454,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 53.69738339021616
+        },
+        "TSLA": {
+          "return_pct": 902.6884890135029,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 43.74288964732651
+        },
+        "JPM": {
+          "return_pct": 30.840102742756102,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 49.08987485779295
+        },
+        "XOM": {
+          "return_pct": 77.15908691156676,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 47.15585893060295
+        },
+        "JNJ": {
+          "return_pct": 19.20400793321535,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 48.122866894197955
+        },
+        "WMT": {
+          "return_pct": 27.1419505904094,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 48.748577929465306
+        },
+        "KO": {
+          "return_pct": 51.65697448152129,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 52.104664391353815
+        },
+        "INTC": {
+          "return_pct": -50.008485101084446,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 40.61433447098976
+        },
+        "PFE": {
+          "return_pct": 12.07386750455477,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 39.30602957906712
+        },
+        "BA": {
+          "return_pct": -0.7485231821970917,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 30.034129692832767
+        },
+        "DIS": {
+          "return_pct": 42.617774704090074,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 33.44709897610921
+        },
+        "VZ": {
+          "return_pct": -34.48249491926383,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 36.803185437997726
+        },
+        "BTC-USD": {
+          "return_pct": 1023.8616724164223,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 46.92999608916699
+        },
+        "ETH-USD": {
+          "return_pct": 934.8311081810165,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 40.55533828705514
+        },
+        "ADA-USD": {
+          "return_pct": 1241.4680687249534,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 37.77864685177943
+        },
+        "SOL-USD": {
+          "return_pct": 19369.720580506913,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 37.31406714832129
+        }
+      }
+    },
+    {
+      "variant": "donchian_55_20",
+      "family": "donchian",
+      "train": {
+        "return_pct": 117.91245453643886,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 0.8524041105268191,
+        "max_dd_pct": -18.65715013790117,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 41.19259805235415,
+        "beta": 0.3342280444777181,
+        "alpha_pct_per_year": -1.5488659213769544,
+        "alpha_t": -0.18678102558085588
+      },
+      "test": {
+        "return_pct": 1276.2723304019537,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.9479020586051103,
+        "max_dd_pct": -21.015855350530146,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 39.42520782567713,
+        "beta": 0.32876103626602937,
+        "alpha_pct_per_year": 20.33340871895344,
+        "alpha_t": 3.324719665941333
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 30.856166563808294,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 58.02047781569966
+        },
+        "QQQ": {
+          "return_pct": 116.09581463539578,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 55.062571103526736
+        },
+        "IWM": {
+          "return_pct": 26.525838559388482,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 46.473265073947665
+        },
+        "TLT": {
+          "return_pct": -24.530388921678636,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 23.037542662116042
+        },
+        "GLD": {
+          "return_pct": 64.51368879475208,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 47.55403868031854
+        },
+        "EEM": {
+          "return_pct": 3.797267235697288,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 42.43458475540387
+        },
+        "AAPL": {
+          "return_pct": 146.24919125479025,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 46.41638225255973
+        },
+        "MSFT": {
+          "return_pct": 50.38685778530518,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 46.87144482366325
+        },
+        "NVDA": {
+          "return_pct": 571.0794253711244,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 55.062571103526736
+        },
+        "META": {
+          "return_pct": 158.29744272228788,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 40.55745164960182
+        },
+        "AMZN": {
+          "return_pct": -28.1456627591375,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 37.997724687144476
+        },
+        "GOOGL": {
+          "return_pct": 92.32228976289205,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 49.943117178612056
+        },
+        "TSLA": {
+          "return_pct": 704.8553699286028,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 40.50056882821388
+        },
+        "JPM": {
+          "return_pct": 85.58310667948781,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 49.26052332195677
+        },
+        "XOM": {
+          "return_pct": 90.67581988750976,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 37.37201365187713
+        },
+        "JNJ": {
+          "return_pct": 43.07428490338516,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 40.1023890784983
+        },
+        "WMT": {
+          "return_pct": 21.296620494264108,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 49.48805460750853
+        },
+        "KO": {
+          "return_pct": -8.53961656286325,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 47.83845278725825
+        },
+        "INTC": {
+          "return_pct": -38.257208165582846,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 35.49488054607509
+        },
+        "PFE": {
+          "return_pct": -14.225316296486568,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 30.37542662116041
+        },
+        "BA": {
+          "return_pct": -47.32834861244611,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 30.204778156996586
+        },
+        "DIS": {
+          "return_pct": 10.847529272959754,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 28.2707622298066
+        },
+        "VZ": {
+          "return_pct": -23.359930442253173,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 35.32423208191126
+        },
+        "BTC-USD": {
+          "return_pct": 599.7858074492649,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 41.14196323816973
+        },
+        "ETH-USD": {
+          "return_pct": 1538.5683632124724,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 39.46030504497458
+        },
+        "ADA-USD": {
+          "return_pct": 4716.136267597729,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 27.297614391865466
+        },
+        "SOL-USD": {
+          "return_pct": 22102.796356661653,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 33.23416914577136
+        }
+      }
+    },
+    {
+      "variant": "donchian_100_50",
+      "family": "donchian",
+      "train": {
+        "return_pct": 256.1167149741722,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.157120680391276,
+        "max_dd_pct": -22.07910726493204,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 51.3399371631079,
+        "beta": 0.4182917563509372,
+        "alpha_pct_per_year": 4.641493799262615,
+        "alpha_t": 0.5214779508102557
+      },
+      "test": {
+        "return_pct": 1139.2136424214614,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.6719944351649612,
+        "max_dd_pct": -33.17385371732171,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 46.16716081323043,
+        "beta": 0.43350483707481346,
+        "alpha_pct_per_year": 13.34857449056766,
+        "alpha_t": 2.2653414658180937
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 121.33517487368933,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 71.21729237770194
+        },
+        "QQQ": {
+          "return_pct": 94.76202329523413,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 67.51990898748578
+        },
+        "IWM": {
+          "return_pct": 49.83115538113054,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 61.88850967007964
+        },
+        "TLT": {
+          "return_pct": -22.817607918806694,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 23.549488054607508
+        },
+        "GLD": {
+          "return_pct": 152.29919064299605,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 62.96928327645052
+        },
+        "EEM": {
+          "return_pct": 14.125507178979069,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 44.88054607508533
+        },
+        "AAPL": {
+          "return_pct": 157.43052305558663,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 58.64618885096701
+        },
+        "MSFT": {
+          "return_pct": 161.95534480891052,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 56.59840728100114
+        },
+        "NVDA": {
+          "return_pct": 1846.121272442134,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 73.20819112627987
+        },
+        "META": {
+          "return_pct": 78.17427445422595,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 48.52104664391354
+        },
+        "AMZN": {
+          "return_pct": -14.430061289497464,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 48.06598407281001
+        },
+        "GOOGL": {
+          "return_pct": 98.20294832230549,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 55.062571103526736
+        },
+        "TSLA": {
+          "return_pct": 478.1189610769976,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 40.55745164960182
+        },
+        "JPM": {
+          "return_pct": 117.54784618470228,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 63.310580204778155
+        },
+        "XOM": {
+          "return_pct": 91.98709348360251,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 45.62002275312855
+        },
+        "JNJ": {
+          "return_pct": 5.205911529355056,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 54.778156996587036
+        },
+        "WMT": {
+          "return_pct": 40.25538374247037,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 58.36177474402731
+        },
+        "KO": {
+          "return_pct": 9.615008152796545,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 49.88623435722412
+        },
+        "INTC": {
+          "return_pct": 59.51230704139332,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 36.063708759954494
+        },
+        "PFE": {
+          "return_pct": -35.39688668199753,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 30.887372013651877
+        },
+        "BA": {
+          "return_pct": -25.585497150794556,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 37.42889647326507
+        },
+        "DIS": {
+          "return_pct": 0.4464954354320039,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 29.977246871444823
+        },
+        "VZ": {
+          "return_pct": -15.312302193372618,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 41.9226393629124
+        },
+        "BTC-USD": {
+          "return_pct": 365.2801179594393,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 41.10285490809542
+        },
+        "ETH-USD": {
+          "return_pct": 849.7820786545493,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 46.49980445834963
+        },
+        "ADA-USD": {
+          "return_pct": 1138.8925738052692,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 33.71138052405162
+        },
+        "SOL-USD": {
+          "return_pct": 16270.947697102025,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 39.56651083722907
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_50_200",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 233.429068402029,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.0751563562775726,
+        "max_dd_pct": -26.684999803842103,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 58.748213168944886,
+        "beta": 0.4503328098160277,
+        "alpha_pct_per_year": 1.5352289464906486,
+        "alpha_t": 0.1688089443629455
+      },
+      "test": {
+        "return_pct": 872.5904640495902,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.5328413227682822,
+        "max_dd_pct": -34.36726979898601,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 53.75604312835443,
+        "beta": 0.41652602821699347,
+        "alpha_pct_per_year": 10.862406082682806,
+        "alpha_t": 1.8255027554393344
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 100.39907433962232,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 75.99544937428895
+        },
+        "QQQ": {
+          "return_pct": 215.94237447425488,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 77.18998862343572
+        },
+        "IWM": {
+          "return_pct": 43.02465468146461,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 60.75085324232082
+        },
+        "TLT": {
+          "return_pct": -25.5275079253937,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 37.20136518771331
+        },
+        "GLD": {
+          "return_pct": 92.21980388577688,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 69.85210466439136
+        },
+        "EEM": {
+          "return_pct": 44.06201229535549,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 61.54721274175199
+        },
+        "AAPL": {
+          "return_pct": 244.6666627405253,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 74.40273037542661
+        },
+        "MSFT": {
+          "return_pct": 125.84592148818325,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 67.51990898748578
+        },
+        "NVDA": {
+          "return_pct": 2679.4950336680204,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 82.3094425483504
+        },
+        "META": {
+          "return_pct": 173.50076093361912,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 62.684869169510804
+        },
+        "AMZN": {
+          "return_pct": -23.913924926487574,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 62.05915813424346
+        },
+        "GOOGL": {
+          "return_pct": 284.4121318173761,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 72.52559726962457
+        },
+        "TSLA": {
+          "return_pct": 385.6476566504483,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 55.062571103526736
+        },
+        "JPM": {
+          "return_pct": 174.48023403942847,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 72.63936291240046
+        },
+        "XOM": {
+          "return_pct": 163.55807239195775,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 61.31968145620023
+        },
+        "JNJ": {
+          "return_pct": 6.30795183583599,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 57.96359499431172
+        },
+        "WMT": {
+          "return_pct": 31.863921287006235,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 76.22298065984073
+        },
+        "KO": {
+          "return_pct": 17.090847453896018,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 67.6905574516496
+        },
+        "INTC": {
+          "return_pct": 222.84764367721485,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 45.27872582480091
+        },
+        "PFE": {
+          "return_pct": -22.45488412039306,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 42.66211604095563
+        },
+        "BA": {
+          "return_pct": -53.684874384206815,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 35.49488054607509
+        },
+        "DIS": {
+          "return_pct": -9.146112601808786,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 35.83617747440273
+        },
+        "VZ": {
+          "return_pct": -31.390059012704207,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 44.53924914675768
+        },
+        "BTC-USD": {
+          "return_pct": 242.4425313236839,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 48.72897927258506
+        },
+        "ETH-USD": {
+          "return_pct": 625.6989604398975,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 48.846304262807976
+        },
+        "ADA-USD": {
+          "return_pct": 392.56970318995445,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 37.895971842002346
+        },
+        "SOL-USD": {
+          "return_pct": 5514.3605536311625,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 40.7564810879728
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_20_100",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 221.91526695550152,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.062903609305305,
+        "max_dd_pct": -23.163049299120473,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 56.1370201614104,
+        "beta": 0.4363309262348413,
+        "alpha_pct_per_year": 1.5062068753434938,
+        "alpha_t": 0.16573196882162222
+      },
+      "test": {
+        "return_pct": 893.8531549512694,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.5250813783240351,
+        "max_dd_pct": -38.04973821336636,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 51.637730959201434,
+        "beta": 0.4070857367854608,
+        "alpha_pct_per_year": 11.788992075691931,
+        "alpha_t": 1.7889378156093407
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 108.85602497701652,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 74.34584755403868
+        },
+        "QQQ": {
+          "return_pct": 69.33223721104432,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 72.2980659840728
+        },
+        "IWM": {
+          "return_pct": 11.876149194166953,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 57.394766780432306
+        },
+        "TLT": {
+          "return_pct": -27.565915253586148,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 35.153583617747444
+        },
+        "GLD": {
+          "return_pct": 93.71660501049021,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 63.82252559726962
+        },
+        "EEM": {
+          "return_pct": 42.673004588328254,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 57.05346985210467
+        },
+        "AAPL": {
+          "return_pct": 75.41029322579892,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 63.36746302616609
+        },
+        "MSFT": {
+          "return_pct": 78.57201990149012,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 61.43344709897611
+        },
+        "NVDA": {
+          "return_pct": 1556.9744278564226,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 71.84300341296928
+        },
+        "META": {
+          "return_pct": 427.71739069384387,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 54.32309442548351
+        },
+        "AMZN": {
+          "return_pct": -44.64914693986009,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 55.17633674630261
+        },
+        "GOOGL": {
+          "return_pct": 125.97614252447582,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 64.27758816837316
+        },
+        "TSLA": {
+          "return_pct": 309.4475184427421,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 58.02047781569966
+        },
+        "JPM": {
+          "return_pct": 133.3782359793596,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 65.13083048919226
+        },
+        "XOM": {
+          "return_pct": 45.38397428481977,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 56.14334470989761
+        },
+        "JNJ": {
+          "return_pct": 4.917395141281311,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 58.703071672354945
+        },
+        "WMT": {
+          "return_pct": 51.76622261189645,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 68.71444823663253
+        },
+        "KO": {
+          "return_pct": 6.572728794834992,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 61.03526734926052
+        },
+        "INTC": {
+          "return_pct": 57.062967020268005,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 44.31171786120592
+        },
+        "PFE": {
+          "return_pct": -42.76288532102044,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 44.4254835039818
+        },
+        "BA": {
+          "return_pct": -66.92192770722781,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 37.883959044368595
+        },
+        "DIS": {
+          "return_pct": -31.12836566309215,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 38.225255972696246
+        },
+        "VZ": {
+          "return_pct": -41.68674757599199,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 44.937428896473264
+        },
+        "BTC-USD": {
+          "return_pct": 564.5085763632457,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 50.05866249511146
+        },
+        "ETH-USD": {
+          "return_pct": 547.1228359623494,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 50.919045756746186
+        },
+        "ADA-USD": {
+          "return_pct": 1772.9981568445587,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 35.66679702776692
+        },
+        "SOL-USD": {
+          "return_pct": 2670.058308431511,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 41.81895452613685
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_10_50",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 387.84098297768816,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.4140448054626127,
+        "max_dd_pct": -20.976687853577825,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 54.736219065487354,
+        "beta": 0.4252998440164028,
+        "alpha_pct_per_year": 10.867486014225921,
+        "alpha_t": 1.2279116543098891
+      },
+      "test": {
+        "return_pct": 1623.8167217162213,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.9133592302687537,
+        "max_dd_pct": -22.42620232811532,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 49.300729687902155,
+        "beta": 0.38411283557857484,
+        "alpha_pct_per_year": 20.825893032902602,
+        "alpha_t": 3.241389239105951
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 57.062217679757254,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 68.77133105802048
+        },
+        "QQQ": {
+          "return_pct": 87.53368966409447,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 64.3344709897611
+        },
+        "IWM": {
+          "return_pct": 3.2065602602075582,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 57.73606370875996
+        },
+        "TLT": {
+          "return_pct": -20.92897137472486,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 36.40500568828214
+        },
+        "GLD": {
+          "return_pct": 94.46678915050812,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 53.98179749715586
+        },
+        "EEM": {
+          "return_pct": 10.696750735519522,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 52.901023890784984
+        },
+        "AAPL": {
+          "return_pct": 123.344294155067,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 56.14334470989761
+        },
+        "MSFT": {
+          "return_pct": 19.561159703882236,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 57.110352673492606
+        },
+        "NVDA": {
+          "return_pct": 760.8615361768193,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 63.594994311717855
+        },
+        "META": {
+          "return_pct": 101.96869114738378,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 53.64050056882821
+        },
+        "AMZN": {
+          "return_pct": -10.803931173760962,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 52.73037542662116
+        },
+        "GOOGL": {
+          "return_pct": 143.20487098626523,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 62.51422070534699
+        },
+        "TSLA": {
+          "return_pct": 1156.38319621006,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 53.526734926052335
+        },
+        "JPM": {
+          "return_pct": 45.591501428852176,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 61.60409556313993
+        },
+        "XOM": {
+          "return_pct": 124.34130413825825,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 53.01478953356087
+        },
+        "JNJ": {
+          "return_pct": 31.019475795482787,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 54.32309442548351
+        },
+        "WMT": {
+          "return_pct": 25.2965562299315,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 59.613196814561995
+        },
+        "KO": {
+          "return_pct": -1.1427011074962912,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 57.16723549488054
+        },
+        "INTC": {
+          "return_pct": -5.364765208297784,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 43.97042093287827
+        },
+        "PFE": {
+          "return_pct": -41.33352280344753,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 42.43458475540387
+        },
+        "BA": {
+          "return_pct": 0.28531303174235134,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 39.362912400455066
+        },
+        "DIS": {
+          "return_pct": -3.1149424534018477,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 36.3481228668942
+        },
+        "VZ": {
+          "return_pct": -40.334852555739296,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 42.77588168373151
+        },
+        "BTC-USD": {
+          "return_pct": 1071.12291143978,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 47.751271020727415
+        },
+        "ETH-USD": {
+          "return_pct": 2035.065472686339,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 48.22057098161909
+        },
+        "ADA-USD": {
+          "return_pct": 5971.265509265545,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 36.800938599921786
+        },
+        "SOL-USD": {
+          "return_pct": 38419.12409357414,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 44.708882277943054
+        }
+      }
+    },
+    {
+      "variant": "tsmom_60",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 275.7627538652566,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.0875201041829683,
+        "max_dd_pct": -32.22104792834247,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 62.75722922064385,
+        "beta": 0.5364055373099136,
+        "alpha_pct_per_year": -0.4140721279500297,
+        "alpha_t": -0.04490199258796427
+      },
+      "test": {
+        "return_pct": 1550.2450006546426,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.6889161361393423,
+        "max_dd_pct": -37.476310810408975,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 57.485846907043616,
+        "beta": 0.48126998361962803,
+        "alpha_pct_per_year": 15.27172749815625,
+        "alpha_t": 2.307169937895019
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 102.07479924048602,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 76.7349260523322
+        },
+        "QQQ": {
+          "return_pct": 115.79672075956964,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 72.01365187713311
+        },
+        "IWM": {
+          "return_pct": 16.60086498252622,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 64.22070534698521
+        },
+        "TLT": {
+          "return_pct": -35.3542572254803,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 41.581342434584755
+        },
+        "GLD": {
+          "return_pct": 120.98622070432228,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 67.00796359499431
+        },
+        "EEM": {
+          "return_pct": 44.35538088315552,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 62.62798634812287
+        },
+        "AAPL": {
+          "return_pct": 224.41808473641274,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 67.57679180887372
+        },
+        "MSFT": {
+          "return_pct": 39.00443879324056,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 66.4391353811149
+        },
+        "NVDA": {
+          "return_pct": 1624.0653869223727,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 73.94766780432309
+        },
+        "META": {
+          "return_pct": 222.2656002879044,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 58.98748577929466
+        },
+        "AMZN": {
+          "return_pct": 16.55175044559336,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 63.99317406143344
+        },
+        "GOOGL": {
+          "return_pct": 225.06266880243575,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 68.31626848691695
+        },
+        "TSLA": {
+          "return_pct": 538.8227287133074,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 60.2957906712173
+        },
+        "JPM": {
+          "return_pct": 61.014106909900036,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 71.84300341296928
+        },
+        "XOM": {
+          "return_pct": 38.78102100373224,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 63.53811149032992
+        },
+        "JNJ": {
+          "return_pct": 38.48115061483139,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 64.6188850967008
+        },
+        "WMT": {
+          "return_pct": 62.11280195284221,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 72.2980659840728
+        },
+        "KO": {
+          "return_pct": 4.697052564313164,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 67.17861205915814
+        },
+        "INTC": {
+          "return_pct": 7.562696050191842,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 49.20364050056883
+        },
+        "PFE": {
+          "return_pct": -39.43160501324555,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 50.34129692832765
+        },
+        "BA": {
+          "return_pct": -75.03851784236649,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 47.32650739476678
+        },
+        "DIS": {
+          "return_pct": -19.43742398405517,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 45.10807736063709
+        },
+        "VZ": {
+          "return_pct": -11.656820632792286,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 51.02389078498294
+        },
+        "BTC-USD": {
+          "return_pct": 970.99275785328,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 53.93038717246773
+        },
+        "ETH-USD": {
+          "return_pct": 1966.3396960108753,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 56.90262025811498
+        },
+        "ADA-USD": {
+          "return_pct": 1111.8582661533123,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 42.86272976143919
+        },
+        "SOL-USD": {
+          "return_pct": 21893.650884986047,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 52.01869953251169
+        }
+      }
+    },
+    {
+      "variant": "tsmom_120",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 256.7069983689638,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.0853144510996895,
+        "max_dd_pct": -26.630732502273325,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 65.93834688346885,
+        "beta": 0.49501648540280796,
+        "alpha_pct_per_year": 0.6235508257076442,
+        "alpha_t": 0.0676905003630638
+      },
+      "test": {
+        "return_pct": 1793.8913408639464,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.7317715360434713,
+        "max_dd_pct": -35.19951593533898,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 59.33290770991201,
+        "beta": 0.5302641099902146,
+        "alpha_pct_per_year": 14.559149298735926,
+        "alpha_t": 2.4552743879407566
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 73.13565434857863,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 79.23777019340159
+        },
+        "QQQ": {
+          "return_pct": 182.19998028918903,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 81.22866894197952
+        },
+        "IWM": {
+          "return_pct": 6.513630592708175,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 64.27758816837316
+        },
+        "TLT": {
+          "return_pct": -24.679126697126797,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 43.97042093287827
+        },
+        "GLD": {
+          "return_pct": 111.81203515963176,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 75.4835039817975
+        },
+        "EEM": {
+          "return_pct": 68.44847590280354,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 63.87940841865757
+        },
+        "AAPL": {
+          "return_pct": 123.87477488341831,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 77.5881683731513
+        },
+        "MSFT": {
+          "return_pct": 211.10776673548895,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 70.81911262798634
+        },
+        "NVDA": {
+          "return_pct": 1728.0241953218724,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 83.5608646188851
+        },
+        "META": {
+          "return_pct": 215.97955344452618,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 66.49601820250285
+        },
+        "AMZN": {
+          "return_pct": 50.24840303197111,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 64.39135381114903
+        },
+        "GOOGL": {
+          "return_pct": 185.3330643678583,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 74.9146757679181
+        },
+        "TSLA": {
+          "return_pct": 1368.0193316953605,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 61.49032992036405
+        },
+        "JPM": {
+          "return_pct": 179.08852092123314,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 79.12400455062571
+        },
+        "XOM": {
+          "return_pct": 78.512969971353,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 62.85551763367463
+        },
+        "JNJ": {
+          "return_pct": 11.28698621077886,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 66.60978384527873
+        },
+        "WMT": {
+          "return_pct": 62.03093424780075,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 78.2707622298066
+        },
+        "KO": {
+          "return_pct": 28.692850374900324,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 73.89078498293516
+        },
+        "INTC": {
+          "return_pct": 149.71243014593836,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 52.389078498293514
+        },
+        "PFE": {
+          "return_pct": -35.27579482958833,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 47.44027303754266
+        },
+        "BA": {
+          "return_pct": 1.5209744960470672,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 47.781569965870304
+        },
+        "DIS": {
+          "return_pct": -47.140962784540754,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 43.1740614334471
+        },
+        "VZ": {
+          "return_pct": -17.759768192155146,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 55.17633674630261
+        },
+        "BTC-USD": {
+          "return_pct": 750.4204884287743,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 53.81306218224482
+        },
+        "ETH-USD": {
+          "return_pct": 1953.4744656711823,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 54.321470473210795
+        },
+        "ADA-USD": {
+          "return_pct": 3538.458343258973,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 43.33202972233086
+        },
+        "SOL-USD": {
+          "return_pct": 18557.553487908965,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 50.53123671908202
+        }
+      }
+    },
+    {
+      "variant": "tsmom_252",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 394.5575430578073,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.4034734545958623,
+        "max_dd_pct": -25.169730155202863,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 68.74218261413384,
+        "beta": 0.4534106606817083,
+        "alpha_pct_per_year": 9.595471099336244,
+        "alpha_t": 1.0966305607366027
+      },
+      "test": {
+        "return_pct": 1631.8213806492358,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.6331113882855686,
+        "max_dd_pct": -23.059609135282734,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 65.75904143366012,
+        "beta": 0.5698762742818589,
+        "alpha_pct_per_year": 11.141194213786571,
+        "alpha_t": 1.9189766004407849
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 102.20768258769422,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 83.95904436860067
+        },
+        "QQQ": {
+          "return_pct": 211.1243034891558,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 84.86916951080774
+        },
+        "IWM": {
+          "return_pct": 56.08810268051272,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 67.91808873720136
+        },
+        "TLT": {
+          "return_pct": -28.924835474760414,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 39.76109215017065
+        },
+        "GLD": {
+          "return_pct": 116.65539414516006,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 82.08191126279864
+        },
+        "EEM": {
+          "return_pct": 88.26616881958857,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 71.10352673492605
+        },
+        "AAPL": {
+          "return_pct": 283.37292915806955,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 90.72810011376563
+        },
+        "MSFT": {
+          "return_pct": 98.80531391792971,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 79.29465301478953
+        },
+        "NVDA": {
+          "return_pct": 2383.6792410266153,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 87.20136518771331
+        },
+        "META": {
+          "return_pct": 85.1044450038986,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 74.63026166097838
+        },
+        "AMZN": {
+          "return_pct": 155.83396134349766,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 76.45051194539249
+        },
+        "GOOGL": {
+          "return_pct": 267.1728762059747,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 80.83048919226393
+        },
+        "TSLA": {
+          "return_pct": 782.7614804800636,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 74.45961319681457
+        },
+        "JPM": {
+          "return_pct": 79.77624919853827,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 73.15130830489193
+        },
+        "XOM": {
+          "return_pct": 169.42933549259521,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 69.68145620022753
+        },
+        "JNJ": {
+          "return_pct": 36.626072153177546,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 74.68714448236634
+        },
+        "WMT": {
+          "return_pct": 103.65276019739169,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 87.65642775881683
+        },
+        "KO": {
+          "return_pct": 20.72421807822895,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 77.5881683731513
+        },
+        "INTC": {
+          "return_pct": 107.78232004868312,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 51.59271899886234
+        },
+        "PFE": {
+          "return_pct": 15.635545284773688,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 47.38339021615472
+        },
+        "BA": {
+          "return_pct": -42.59829228058155,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 46.58703071672355
+        },
+        "DIS": {
+          "return_pct": -42.51637359150367,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 47.66780432309442
+        },
+        "VZ": {
+          "return_pct": 7.334543881008537,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 63.99317406143344
+        },
+        "BTC-USD": {
+          "return_pct": 1194.7636018758337,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 70.70786077434494
+        },
+        "ETH-USD": {
+          "return_pct": 711.6555362257085,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 65.93664450527963
+        },
+        "ADA-USD": {
+          "return_pct": 734.6105128993413,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 45.678529526789205
+        },
+        "SOL-USD": {
+          "return_pct": 7659.884930376322,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 51.25371865703357
+        }
+      }
+    },
+    {
+      "variant": "rsi2_pullback_10",
+      "family": "rsi2_pullback",
+      "train": {
+        "return_pct": 5.9769189409280665,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 0.16246582619716585,
+        "max_dd_pct": -20.962728844330147,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 9.899602430090235,
+        "beta": 0.12328042098289585,
+        "alpha_pct_per_year": -5.554569344529016,
+        "alpha_t": -1.116879362525218
+      },
+      "test": {
+        "return_pct": 34.68240734219532,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 0.49601681556658145,
+        "max_dd_pct": -13.132102342711649,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 10.332788490786145,
+        "beta": 0.10481530893939277,
+        "alpha_pct_per_year": -1.407709030342789,
+        "alpha_t": -0.49878618571958944
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 18.034445262171527,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 11.660978384527873
+        },
+        "QQQ": {
+          "return_pct": 20.45934176489581,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 11.831626848691695
+        },
+        "IWM": {
+          "return_pct": 7.4189521427399985,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 11.774744027303754
+        },
+        "TLT": {
+          "return_pct": 1.2462544978769419,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 7.508532423208192
+        },
+        "GLD": {
+          "return_pct": 12.204190982127749,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 11.433447098976108
+        },
+        "EEM": {
+          "return_pct": 9.483678376971593,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 10.011376564277588
+        },
+        "AAPL": {
+          "return_pct": 19.502215552697667,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 14.96018202502844
+        },
+        "MSFT": {
+          "return_pct": 19.701829749050237,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 9.442548350398178
+        },
+        "NVDA": {
+          "return_pct": 177.79799824594855,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 13.594994311717862
+        },
+        "META": {
+          "return_pct": 70.81834743990363,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 10.921501706484642
+        },
+        "AMZN": {
+          "return_pct": -8.444320190271526,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 10.921501706484642
+        },
+        "GOOGL": {
+          "return_pct": 39.95874767057288,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 10.978384527872583
+        },
+        "TSLA": {
+          "return_pct": 23.973234468254322,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 11.604095563139932
+        },
+        "JPM": {
+          "return_pct": 2.7893134352081406,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 12.400455062571103
+        },
+        "XOM": {
+          "return_pct": -5.808821554950427,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 11.717861205915813
+        },
+        "JNJ": {
+          "return_pct": 11.602479418451583,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 11.035267349260524
+        },
+        "WMT": {
+          "return_pct": 7.466256528374182,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 11.831626848691695
+        },
+        "KO": {
+          "return_pct": -2.127239907336387,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 13.879408418657565
+        },
+        "INTC": {
+          "return_pct": 9.154214920194658,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 8.64618885096701
+        },
+        "PFE": {
+          "return_pct": -30.015198214502604,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 11.035267349260524
+        },
+        "BA": {
+          "return_pct": -40.95813933988068,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 11.490329920364049
+        },
+        "DIS": {
+          "return_pct": 3.671701403278149,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 9.158134243458475
+        },
+        "VZ": {
+          "return_pct": 10.384838585561518,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 9.101251422070535
+        },
+        "BTC-USD": {
+          "return_pct": 66.40701938394938,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 9.698865858427846
+        },
+        "ETH-USD": {
+          "return_pct": 2.006155537691434,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 8.760265936644505
+        },
+        "ADA-USD": {
+          "return_pct": 20.825410973403734,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 9.346890887759093
+        },
+        "SOL-USD": {
+          "return_pct": -8.41682704757709,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 7.989800254993624
+        }
+      }
+    },
+    {
+      "variant": "rsi2_pullback_5",
+      "family": "rsi2_pullback",
+      "train": {
+        "return_pct": 22.048230362974497,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 0.6368139076535866,
+        "max_dd_pct": -8.103647530796076,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 4.957897793263647,
+        "beta": 0.04839053784411696,
+        "alpha_pct_per_year": 1.4938234677757223,
+        "alpha_t": 0.5292382636605771
+      },
+      "test": {
+        "return_pct": 37.49830084900856,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 0.7733397122416047,
+        "max_dd_pct": -6.2750237517174785,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 5.005782684703294,
+        "beta": 0.04556947450117517,
+        "alpha_pct_per_year": 2.078780718510647,
+        "alpha_t": 1.109517527091294
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 14.58160275855349,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 6.143344709897611
+        },
+        "QQQ": {
+          "return_pct": 12.228846856484644,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 5.460750853242321
+        },
+        "IWM": {
+          "return_pct": 9.745556637131326,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 7.281001137656427
+        },
+        "TLT": {
+          "return_pct": 5.2187452305104465,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 4.09556313993174
+        },
+        "GLD": {
+          "return_pct": 14.817657829054664,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 5.802047781569966
+        },
+        "EEM": {
+          "return_pct": 6.284915335046382,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 4.835039817974971
+        },
+        "AAPL": {
+          "return_pct": 29.47384319460089,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 7.337883959044368
+        },
+        "MSFT": {
+          "return_pct": 17.141940137207513,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 4.550625711035267
+        },
+        "NVDA": {
+          "return_pct": 78.80227035814772,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 5.176336746302616
+        },
+        "META": {
+          "return_pct": 22.232817613928525,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 4.323094425483505
+        },
+        "AMZN": {
+          "return_pct": -13.962605548016505,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 5.5745164960182025
+        },
+        "GOOGL": {
+          "return_pct": 43.316610016674595,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 4.721274175199089
+        },
+        "TSLA": {
+          "return_pct": 4.260758949667753,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 6.71217292377702
+        },
+        "JPM": {
+          "return_pct": -0.5069397099288886,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 7.1103526734926055
+        },
+        "XOM": {
+          "return_pct": 5.070239407941202,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 5.290102389078498
+        },
+        "JNJ": {
+          "return_pct": 11.12035496269106,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 6.370875995449373
+        },
+        "WMT": {
+          "return_pct": 13.958156796855793,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 7.167235494880546
+        },
+        "KO": {
+          "return_pct": -0.7239866373528359,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 6.825938566552901
+        },
+        "INTC": {
+          "return_pct": 16.80162003293708,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 5.1194539249146755
+        },
+        "PFE": {
+          "return_pct": -21.19995991174556,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 5.346985210466439
+        },
+        "BA": {
+          "return_pct": -25.405581437762702,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 6.541524459613197
+        },
+        "DIS": {
+          "return_pct": 11.071102870700521,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 4.6643913538111486
+        },
+        "VZ": {
+          "return_pct": -0.2585941761686472,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 4.835039817974971
+        },
+        "BTC-USD": {
+          "return_pct": 52.10866182910661,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 4.458349628470865
+        },
+        "ETH-USD": {
+          "return_pct": 59.46147865777478,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 3.7543996871333594
+        },
+        "ADA-USD": {
+          "return_pct": 64.22617545730782,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 4.301916308173641
+        },
+        "SOL-USD": {
+          "return_pct": 55.52721645695811,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 3.5274118147046325
+        }
+      }
+    },
+    {
+      "variant": "squeeze_breakout_20",
+      "family": "squeeze_breakout",
+      "train": {
+        "return_pct": 95.35256414155417,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.088703039760144,
+        "max_dd_pct": -15.259003049017682,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 19.11090264748801,
+        "beta": 0.12787775999649653,
+        "alpha_pct_per_year": 7.313971842247316,
+        "alpha_t": 1.2758673232040072
+      },
+      "test": {
+        "return_pct": 212.06861022542105,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.3766894814882924,
+        "max_dd_pct": -12.840087318982674,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 19.583078460669388,
+        "beta": 0.1438184388026986,
+        "alpha_pct_per_year": 8.636523508500135,
+        "alpha_t": 2.095669563280493
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 3.08158010336268,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 24.34584755403868
+        },
+        "QQQ": {
+          "return_pct": -5.117897537008565,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 23.265073947667805
+        },
+        "IWM": {
+          "return_pct": -6.8344139529265435,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 20.534698521046643
+        },
+        "TLT": {
+          "return_pct": -17.71650084309604,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 15.130830489192265
+        },
+        "GLD": {
+          "return_pct": 42.171397061499725,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 24.971558589306028
+        },
+        "EEM": {
+          "return_pct": 17.697082553300135,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 21.61547212741752
+        },
+        "AAPL": {
+          "return_pct": 142.48005130921464,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 32.65073947667804
+        },
+        "MSFT": {
+          "return_pct": 34.43663520400773,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 26.678043230944255
+        },
+        "NVDA": {
+          "return_pct": 115.66614423680086,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 19.965870307167236
+        },
+        "META": {
+          "return_pct": 60.817979736752406,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 22.696245733788395
+        },
+        "AMZN": {
+          "return_pct": -20.276392559331534,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 22.525597269624573
+        },
+        "GOOGL": {
+          "return_pct": 18.889038924137182,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 21.444823663253697
+        },
+        "TSLA": {
+          "return_pct": 1190.5840058172814,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 22.753128555176335
+        },
+        "JPM": {
+          "return_pct": 15.414974259438342,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 22.866894197952217
+        },
+        "XOM": {
+          "return_pct": -9.334374090238551,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 14.675767918088736
+        },
+        "JNJ": {
+          "return_pct": 13.645892800210845,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 18.543799772468713
+        },
+        "WMT": {
+          "return_pct": 4.271731791235989,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 21.501706484641637
+        },
+        "KO": {
+          "return_pct": 9.456616412413755,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 18.14562002275313
+        },
+        "INTC": {
+          "return_pct": -5.993183130726354,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 14.163822525597269
+        },
+        "PFE": {
+          "return_pct": -11.4045026440028,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 13.936291240045506
+        },
+        "BA": {
+          "return_pct": -20.48673818912423,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 10.80773606370876
+        },
+        "DIS": {
+          "return_pct": 23.03487339921584,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 13.253697383390218
+        },
+        "VZ": {
+          "return_pct": 1.6259686176735677,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 17.46302616609784
+        },
+        "BTC-USD": {
+          "return_pct": 22.59956195647024,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 19.280406726632773
+        },
+        "ETH-USD": {
+          "return_pct": 113.3923096234509,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 19.515056707078607
+        },
+        "ADA-USD": {
+          "return_pct": 184.2073609490419,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 17.637856863511928
+        },
+        "SOL-USD": {
+          "return_pct": 3279.1046997218564,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 18.99702507437314
+        }
+      }
+    },
+    {
+      "variant": "squeeze_breakout_10",
+      "family": "squeeze_breakout",
+      "train": {
+        "return_pct": 73.6990074407025,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.1978191156796196,
+        "max_dd_pct": -6.726406347663483,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 13.449626254504302,
+        "beta": 0.06535138426540399,
+        "alpha_pct_per_year": 8.210649774632145,
+        "alpha_t": 2.029838260471133
+      },
+      "test": {
+        "return_pct": 115.43842855928403,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.3026155137126125,
+        "max_dd_pct": -7.74549372490958,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 13.763764516599869,
+        "beta": 0.08386248291496823,
+        "alpha_pct_per_year": 6.453702336734067,
+        "alpha_t": 2.2379156211029625
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": -3.989762697377963,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 21.843003412969285
+        },
+        "QQQ": {
+          "return_pct": -5.856463508921605,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 17.34926052332196
+        },
+        "IWM": {
+          "return_pct": -7.660962394500103,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 19.624573378839592
+        },
+        "TLT": {
+          "return_pct": -12.29753206094032,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 12.85551763367463
+        },
+        "GLD": {
+          "return_pct": 10.051595618535437,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 14.334470989761092
+        },
+        "EEM": {
+          "return_pct": 24.547753191577293,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 18.543799772468713
+        },
+        "AAPL": {
+          "return_pct": 88.042684625872,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 24.971558589306028
+        },
+        "MSFT": {
+          "return_pct": 35.17432954973716,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 20.932878270762227
+        },
+        "NVDA": {
+          "return_pct": 111.07358062624355,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 17.4061433447099
+        },
+        "META": {
+          "return_pct": 32.77069945940552,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 16.89419795221843
+        },
+        "AMZN": {
+          "return_pct": -18.710888185644414,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 12.514220705346984
+        },
+        "GOOGL": {
+          "return_pct": 18.847661273303217,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 18.771331058020476
+        },
+        "TSLA": {
+          "return_pct": 1120.280092032711,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 21.331058020477816
+        },
+        "JPM": {
+          "return_pct": 2.3799455312220275,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 16.26848691695108
+        },
+        "XOM": {
+          "return_pct": -5.523102767379151,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 10.409556313993173
+        },
+        "JNJ": {
+          "return_pct": 15.292332539878718,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 11.945392491467576
+        },
+        "WMT": {
+          "return_pct": -13.580278967124492,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 12.684869169510806
+        },
+        "KO": {
+          "return_pct": -7.251777461282172,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 12.627986348122866
+        },
+        "INTC": {
+          "return_pct": 31.116319106603708,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 11.660978384527873
+        },
+        "PFE": {
+          "return_pct": -14.960403594884664,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 9.044368600682594
+        },
+        "BA": {
+          "return_pct": -27.074850005775364,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 7.053469852104664
+        },
+        "DIS": {
+          "return_pct": 43.302518751336216,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 12.1160409556314
+        },
+        "VZ": {
+          "return_pct": 14.769741285380622,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 11.035267349260524
+        },
+        "BTC-USD": {
+          "return_pct": -30.611116177211084,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 10.67657411028549
+        },
+        "ETH-USD": {
+          "return_pct": -7.788570956295593,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 12.123582323034807
+        },
+        "ADA-USD": {
+          "return_pct": 47.542629391046475,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 9.54243253813062
+        },
+        "SOL-USD": {
+          "return_pct": 659.4695069960324,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 14.704632384190393
+        }
+      }
+    },
+    {
+      "variant": "flag_breakout",
+      "family": "flag_breakout",
+      "train": {
+        "return_pct": 51.3920737979056,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.0720313885625365,
+        "max_dd_pct": -11.190124838825033,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 7.749635188659579,
+        "beta": 0.054922895615311516,
+        "alpha_pct_per_year": 5.785208098702357,
+        "alpha_t": 1.79934681934176
+      },
+      "test": {
+        "return_pct": 35.36483305217237,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 0.8673259110116925,
+        "max_dd_pct": -8.294476074835988,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 8.251746225934728,
+        "beta": 0.040828985533151,
+        "alpha_pct_per_year": 2.0779683705253436,
+        "alpha_t": 1.1202411408873016
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 10.283424304794032,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 7.451649601820249
+        },
+        "QQQ": {
+          "return_pct": 8.948290879463915,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 14.391353811149033
+        },
+        "IWM": {
+          "return_pct": 7.095222462741635,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 9.613196814562002
+        },
+        "TLT": {
+          "return_pct": -1.621243923499005,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 0.39817974971558584
+        },
+        "GLD": {
+          "return_pct": 8.589703653670288,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 7.5654152445961325
+        },
+        "EEM": {
+          "return_pct": -2.7519742016538618,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 6.882821387940842
+        },
+        "AAPL": {
+          "return_pct": 13.740324540775894,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 19.112627986348123
+        },
+        "MSFT": {
+          "return_pct": 16.499903787756452,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 14.732650739476677
+        },
+        "NVDA": {
+          "return_pct": 332.1230833260218,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 24.857792946530147
+        },
+        "META": {
+          "return_pct": 33.92465144540084,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 16.32536973833902
+        },
+        "AMZN": {
+          "return_pct": 10.17821840503439,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 15.984072810011376
+        },
+        "GOOGL": {
+          "return_pct": 58.4900559600483,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 24.061433447098977
+        },
+        "TSLA": {
+          "return_pct": 163.80510914989134,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 8.930602957906713
+        },
+        "JPM": {
+          "return_pct": 27.82577445989085,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 15.984072810011376
+        },
+        "XOM": {
+          "return_pct": -12.932627281675913,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 10.864618885096702
+        },
+        "JNJ": {
+          "return_pct": 16.96907432709407,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 7.1103526734926055
+        },
+        "WMT": {
+          "return_pct": 17.118213239465074,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 6.257110352673492
+        },
+        "KO": {
+          "return_pct": 0.0,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 0.0
+        },
+        "INTC": {
+          "return_pct": -3.3910118932824695,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 6.257110352673492
+        },
+        "PFE": {
+          "return_pct": 14.307880522704863,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 3.128555176336746
+        },
+        "BA": {
+          "return_pct": 8.34341616313392,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 5.5745164960182025
+        },
+        "DIS": {
+          "return_pct": 17.30622910550639,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 9.215017064846416
+        },
+        "VZ": {
+          "return_pct": -6.685626484277285,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 1.2514220705346986
+        },
+        "BTC-USD": {
+          "return_pct": 48.345364622345244,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 11.184982401251467
+        },
+        "ETH-USD": {
+          "return_pct": 34.34897112228299,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 7.4696910441924125
+        },
+        "ADA-USD": {
+          "return_pct": 36.582097528324844,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 1.173249902229175
+        },
+        "SOL-USD": {
+          "return_pct": 13.154914046166933,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 1.1474713132171697
+        }
+      }
+    },
+    {
+      "variant": "swing_structure",
+      "family": "swing_structure",
+      "train": {
+        "return_pct": 262.31876635873994,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 1.490111217935538,
+        "max_dd_pct": -14.100832597280021,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 30.75769081866643,
+        "beta": 0.2430486967421705,
+        "alpha_pct_per_year": 14.253203733231459,
+        "alpha_t": 1.8264847684232688
+      },
+      "test": {
+        "return_pct": 213.0588442722217,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 1.2149128912698803,
+        "max_dd_pct": -12.333898035786728,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 25.76088543042004,
+        "beta": 0.18642493580289957,
+        "alpha_pct_per_year": 6.448962722705836,
+        "alpha_t": 1.448129439513891
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 45.61658592095708,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 42.491467576791806
+        },
+        "QQQ": {
+          "return_pct": 67.18027126979777,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 37.25824800910125
+        },
+        "IWM": {
+          "return_pct": 14.733813337980273,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 27.24687144482366
+        },
+        "TLT": {
+          "return_pct": -40.10785343822201,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 17.46302616609784
+        },
+        "GLD": {
+          "return_pct": 6.673924318437963,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 29.294653014789535
+        },
+        "EEM": {
+          "return_pct": -20.07475309492618,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 26.052332195676907
+        },
+        "AAPL": {
+          "return_pct": 54.104358790898075,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 34.35722411831627
+        },
+        "MSFT": {
+          "return_pct": 41.183096742456684,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 33.33333333333333
+        },
+        "NVDA": {
+          "return_pct": 369.00319211071223,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 35.77929465301479
+        },
+        "META": {
+          "return_pct": 54.87083260988872,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 28.2707622298066
+        },
+        "AMZN": {
+          "return_pct": -12.21619385105316,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 28.498293515358363
+        },
+        "GOOGL": {
+          "return_pct": -5.281373881630957,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 27.189988623435724
+        },
+        "TSLA": {
+          "return_pct": 447.6097431031527,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 29.692832764505116
+        },
+        "JPM": {
+          "return_pct": 45.62611073095304,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 32.65073947667804
+        },
+        "XOM": {
+          "return_pct": 1.6775847091199392,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 28.15699658703072
+        },
+        "JNJ": {
+          "return_pct": 20.166559404870267,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 27.417519908987487
+        },
+        "WMT": {
+          "return_pct": 14.593714381314825,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 35.89306029579067
+        },
+        "KO": {
+          "return_pct": -16.093770341318358,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 28.612059158134244
+        },
+        "INTC": {
+          "return_pct": -74.5423708738323,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 19.908987485779296
+        },
+        "PFE": {
+          "return_pct": -16.355899508158743,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 25.597269624573375
+        },
+        "BA": {
+          "return_pct": -8.72006188479827,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 22.41183162684869
+        },
+        "DIS": {
+          "return_pct": -19.22896616872716,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 15.642775881683733
+        },
+        "VZ": {
+          "return_pct": -43.80390166572121,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 19.965870307167236
+        },
+        "BTC-USD": {
+          "return_pct": 121.35921398947573,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 23.89518967540086
+        },
+        "ETH-USD": {
+          "return_pct": 260.9016569206665,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 27.102072741493938
+        },
+        "ADA-USD": {
+          "return_pct": 446.9910040728976,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 16.58193195150567
+        },
+        "SOL-USD": {
+          "return_pct": 607.4230082855887,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 22.14194645133872
+        }
+      }
+    },
+    {
+      "variant": "failed_breakdown_reversal",
+      "family": "failed_breakdown_reversal",
+      "train": {
+        "return_pct": 23.461177110425147,
+        "buy_hold_pct": 1089.1134938012551,
+        "sharpe": 0.5381637688985098,
+        "max_dd_pct": -10.729510523606578,
+        "bh_max_dd_pct": -36.773899082222904,
+        "exposure_pct": 7.872107567229519,
+        "beta": 0.07986896578467796,
+        "alpha_pct_per_year": -0.04353311198278686,
+        "alpha_t": -0.011723291559010578
+      },
+      "test": {
+        "return_pct": 2.7688048626909323,
+        "buy_hold_pct": 3324.3105838861366,
+        "sharpe": 0.0863676141972215,
+        "max_dd_pct": -18.77971366435649,
+        "bh_max_dd_pct": -51.00065870631087,
+        "exposure_pct": 7.952918473059263,
+        "beta": 0.12633096388024284,
+        "alpha_pct_per_year": -6.4645525210278665,
+        "alpha_t": -1.877401418292631
+      },
+      "test_per_asset": {
+        "SPY": {
+          "return_pct": 14.82387067598534,
+          "buy_hold_pct": 180.3323620389467,
+          "exposure_pct": 10.80773606370876
+        },
+        "QQQ": {
+          "return_pct": -12.258487561628273,
+          "buy_hold_pct": 288.7997856078153,
+          "exposure_pct": 10.12514220705347
+        },
+        "IWM": {
+          "return_pct": 3.0946851382937623,
+          "buy_hold_pct": 98.73229322097924,
+          "exposure_pct": 9.044368600682594
+        },
+        "TLT": {
+          "return_pct": -12.165096353419003,
+          "buy_hold_pct": -28.714309904023427,
+          "exposure_pct": 4.6643913538111486
+        },
+        "GLD": {
+          "return_pct": 0.379456951354995,
+          "buy_hold_pct": 182.884785100816,
+          "exposure_pct": 9.783845278725826
+        },
+        "EEM": {
+          "return_pct": 13.674664779970925,
+          "buy_hold_pct": 87.75267673234757,
+          "exposure_pct": 7.281001137656427
+        },
+        "AAPL": {
+          "return_pct": -23.8139669515528,
+          "buy_hold_pct": 534.4403758827704,
+          "exposure_pct": 9.613196814562002
+        },
+        "MSFT": {
+          "return_pct": -8.659078904368844,
+          "buy_hold_pct": 277.4686588275071,
+          "exposure_pct": 9.215017064846416
+        },
+        "NVDA": {
+          "return_pct": 23.168595062901034,
+          "buy_hold_pct": 4805.301241832113,
+          "exposure_pct": 9.954493742889648
+        },
+        "META": {
+          "return_pct": -6.7727440897435205,
+          "buy_hold_pct": 268.2111243013586,
+          "exposure_pct": 6.598407281001138
+        },
+        "AMZN": {
+          "return_pct": -25.393343971506365,
+          "buy_hold_pct": 177.77837829096262,
+          "exposure_pct": 7.849829351535837
+        },
+        "GOOGL": {
+          "return_pct": -27.77915125669206,
+          "buy_hold_pct": 485.41617274460657,
+          "exposure_pct": 9.215017064846416
+        },
+        "TSLA": {
+          "return_pct": -33.75157169788292,
+          "buy_hold_pct": 2150.000052335778,
+          "exposure_pct": 6.143344709897611
+        },
+        "JPM": {
+          "return_pct": -22.803225217205856,
+          "buy_hold_pct": 250.58904792442104,
+          "exposure_pct": 9.385665529010238
+        },
+        "XOM": {
+          "return_pct": 35.40580969077396,
+          "buy_hold_pct": 203.75460181333173,
+          "exposure_pct": 6.143344709897611
+        },
+        "JNJ": {
+          "return_pct": -8.99247761016303,
+          "buy_hold_pct": 151.78866821847294,
+          "exposure_pct": 6.825938566552901
+        },
+        "WMT": {
+          "return_pct": -6.639282514594846,
+          "buy_hold_pct": 198.63699569508424,
+          "exposure_pct": 11.831626848691695
+        },
+        "KO": {
+          "return_pct": -7.4395392233830515,
+          "buy_hold_pct": 99.88529936695411,
+          "exposure_pct": 9.271899886234356
+        },
+        "INTC": {
+          "return_pct": -12.244794679737325,
+          "buy_hold_pct": 142.09264488249138,
+          "exposure_pct": 6.257110352673492
+        },
+        "PFE": {
+          "return_pct": -29.995178550232417,
+          "buy_hold_pct": 12.82017043325492,
+          "exposure_pct": 7.679180887372014
+        },
+        "BA": {
+          "return_pct": -25.357614482224466,
+          "buy_hold_pct": -48.42373933683998,
+          "exposure_pct": 5.460750853242321
+        },
+        "DIS": {
+          "return_pct": 0.005177999051664273,
+          "buy_hold_pct": -20.440202601845115,
+          "exposure_pct": 9.954493742889648
+        },
+        "VZ": {
+          "return_pct": 9.869554773453903,
+          "buy_hold_pct": 18.352990333368147,
+          "exposure_pct": 6.882821387940842
+        },
+        "BTC-USD": {
+          "return_pct": -17.470109995424256,
+          "buy_hold_pct": 692.875882645108,
+          "exposure_pct": 9.620649198279233
+        },
+        "ETH-USD": {
+          "return_pct": -25.664187701513576,
+          "buy_hold_pct": 1136.0461154443485,
+          "exposure_pct": 6.922174423152132
+        },
+        "ADA-USD": {
+          "return_pct": -59.1547141438318,
+          "buy_hold_pct": 321.2709771254184,
+          "exposure_pct": 6.296441141963238
+        },
+        "SOL-USD": {
+          "return_pct": 27.38545900476581,
+          "buy_hold_pct": 13434.888737713038,
+          "exposure_pct": 6.799830004249893
+        }
+      }
+    }
+  ]
+}

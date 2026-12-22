@@ -1,0 +1,46 @@
+{
+  "observed_at": "2026-09-18 17:22:04.224065+00:00",
+  "start": "2026-09-18 17:25:00+00:00",
+  "status": "insufficient_forward_evidence",
+  "coverage_days": 0.0,
+  "candidate_closed_trades": 0,
+  "coverage": [
+    {
+      "ticker": "BTC-USD",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 0,
+      "sha256": "adbf0ec168ce8a4cae77f1a899176cbdca859461d19491b55612bf53fa20a9b4"
+    },
+    {
+      "ticker": "ETH-USD",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 0,
+      "sha256": "5186c0eab4b6e9379e7e259ab602ed981632bb122a589ab68212e4bc28d5f2cb"
+    },
+    {
+      "ticker": "META",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 0,
+      "sha256": "0091d5c7bef9f402eccf68cae6202ae0794328ac299897963c3418a67ea6a0b6"
+    },
+    {
+      "ticker": "NVDA",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 0,
+      "sha256": "51c440730d3a2bbf4dbeab962bd7c9db1474e33f6c8924cb340be9d92feb7057"
+    },
+    {
+      "ticker": "SPY",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 2,
+      "sha256": "0045b19c6435c4f0f33a72fd50891b047c93b7fea7c7e14de987779c40676410"
+    },
+    {
+      "ticker": "MSFT",
+      "last_closed_bar": "2026-09-18 17:15:00+00:00",
+      "ignored_pre_study_revision_cells": 0,
+      "sha256": "0137e492d420082102241ced9aaf0fae71fb57c047d1a630825de231cc5a2ab3"
+    }
+  ],
+  "results": []
+}

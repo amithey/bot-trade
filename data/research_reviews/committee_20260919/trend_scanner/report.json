@@ -1,0 +1,876 @@
+{
+  "chosen_on_train": {
+    "entry_rule": "ma_10_50",
+    "stop_atr": 5.0,
+    "max_positions": 10,
+    "risk_pct": 1.0,
+    "max_weight_pct": 25.0
+  },
+  "grid": [
+    {
+      "config": {
+        "entry_rule": "donchian_55",
+        "stop_atr": 3.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 222.73538034604306,
+        "cagr_pct": 21.570195947927772,
+        "sharpe": 1.768388350681991,
+        "max_dd_pct": -9.131384064749026,
+        "beta": 0.1885299393573195,
+        "alpha_pct_per_year": 16.86263764668005,
+        "alpha_t": 3.916338357762501,
+        "trades": 237,
+        "win_rate_pct": 47.67932489451477,
+        "avg_win_pct": 14.616938695252669,
+        "avg_loss_pct": -4.027963291998728,
+        "median_hold_days": 26.0,
+        "profit_factor": 2.6670165687127314,
+        "exposure_pct": 68.38157328992027
+      },
+      "test": {
+        "return_pct": 56.85672136426692,
+        "cagr_pct": 10.025126471324096,
+        "sharpe": 0.8283963959525203,
+        "max_dd_pct": -11.361164945922397,
+        "beta": 0.23127260569173283,
+        "alpha_pct_per_year": 7.406599191435542,
+        "alpha_t": 1.4048102823412518,
+        "trades": 197,
+        "win_rate_pct": 39.59390862944162,
+        "avg_win_pct": 14.605037342821012,
+        "avg_loss_pct": -5.094592940354766,
+        "median_hold_days": 22.0,
+        "profit_factor": 1.4941031054591676,
+        "exposure_pct": 59.496868507611985
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "donchian_55",
+        "stop_atr": 3.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 189.76186932144637,
+        "cagr_pct": 19.405531448715884,
+        "sharpe": 1.4408813812027315,
+        "max_dd_pct": -12.277052512261344,
+        "beta": 0.2388772893684403,
+        "alpha_pct_per_year": 14.353718800494871,
+        "alpha_t": 2.8609373064754258,
+        "trades": 331,
+        "win_rate_pct": 43.80664652567976,
+        "avg_win_pct": 13.430011746823508,
+        "avg_loss_pct": -4.071469244862086,
+        "median_hold_days": 24.0,
+        "profit_factor": 2.1685479145642614,
+        "exposure_pct": 75.9845868806126
+      },
+      "test": {
+        "return_pct": 68.9315176636933,
+        "cagr_pct": 11.770533919499249,
+        "sharpe": 0.9012711005935499,
+        "max_dd_pct": -12.09570074906492,
+        "beta": 0.26390591273627423,
+        "alpha_pct_per_year": 8.687433334896502,
+        "alpha_t": 1.559975645174582,
+        "trades": 259,
+        "win_rate_pct": 39.76833976833977,
+        "avg_win_pct": 13.34053116488952,
+        "avg_loss_pct": -5.143000801202923,
+        "median_hold_days": 22.0,
+        "profit_factor": 1.5391917404255946,
+        "exposure_pct": 66.57965754826724
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "donchian_55",
+        "stop_atr": 5.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 108.73381692645961,
+        "cagr_pct": 13.051837252095266,
+        "sharpe": 1.3428155621881654,
+        "max_dd_pct": -11.694252367187708,
+        "beta": 0.148067315125811,
+        "alpha_pct_per_year": 10.113123671741201,
+        "alpha_t": 2.5521035993694507,
+        "trades": 142,
+        "win_rate_pct": 45.774647887323944,
+        "avg_win_pct": 23.781139553217123,
+        "avg_loss_pct": -5.828345806662515,
+        "median_hold_days": 50.0,
+        "profit_factor": 2.7278651600221417,
+        "exposure_pct": 54.639891583948284
+      },
+      "test": {
+        "return_pct": 38.80013521376622,
+        "cagr_pct": 7.206121825550338,
+        "sharpe": 0.8280558889249847,
+        "max_dd_pct": -9.358401402821826,
+        "beta": 0.18759630726394463,
+        "alpha_pct_per_year": 4.960529243856373,
+        "alpha_t": 1.397359714382881,
+        "trades": 116,
+        "win_rate_pct": 41.37931034482759,
+        "avg_win_pct": 20.679618196033697,
+        "avg_loss_pct": -6.419428811624818,
+        "median_hold_days": 39.0,
+        "profit_factor": 1.8095585231978764,
+        "exposure_pct": 44.24021552295274
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "donchian_55",
+        "stop_atr": 5.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 297.119644885212,
+        "cagr_pct": 25.84704088419445,
+        "sharpe": 1.7965290166760501,
+        "max_dd_pct": -12.632596458839174,
+        "beta": 0.24240977152579318,
+        "alpha_pct_per_year": 19.618056475999012,
+        "alpha_t": 3.7141490278947007,
+        "trades": 229,
+        "win_rate_pct": 48.90829694323144,
+        "avg_win_pct": 29.83183982667035,
+        "avg_loss_pct": -5.166561425504963,
+        "median_hold_days": 51.0,
+        "profit_factor": 3.724190083982403,
+        "exposure_pct": 74.53941975757805
+      },
+      "test": {
+        "return_pct": 76.93348524374603,
+        "cagr_pct": 12.873771258661183,
+        "sharpe": 1.0809223772632446,
+        "max_dd_pct": -12.47196047222625,
+        "beta": 0.2812285808316441,
+        "alpha_pct_per_year": 9.242885335942406,
+        "alpha_t": 1.9771398173578532,
+        "trades": 176,
+        "win_rate_pct": 43.75,
+        "avg_win_pct": 18.91111114498141,
+        "avg_loss_pct": -6.218990747055742,
+        "median_hold_days": 44.5,
+        "profit_factor": 2.06781524642479,
+        "exposure_pct": 65.4743570780558
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "ma_10_50",
+        "stop_atr": 3.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 207.26957511857754,
+        "cagr_pct": 20.579034618125892,
+        "sharpe": 1.7002110798384584,
+        "max_dd_pct": -10.601497019978057,
+        "beta": 0.1911489168531533,
+        "alpha_pct_per_year": 15.996138478304953,
+        "alpha_t": 3.689368183879841,
+        "trades": 258,
+        "win_rate_pct": 47.286821705426355,
+        "avg_win_pct": 13.835907332646585,
+        "avg_loss_pct": -3.8517378912079625,
+        "median_hold_days": 26.0,
+        "profit_factor": 2.386686085664047,
+        "exposure_pct": 70.4235160404688
+      },
+      "test": {
+        "return_pct": 54.41448532931739,
+        "cagr_pct": 9.65930782649005,
+        "sharpe": 0.7991577328761794,
+        "max_dd_pct": -15.373049106133152,
+        "beta": 0.24871794216836038,
+        "alpha_pct_per_year": 6.863889193911262,
+        "alpha_t": 1.2563869519120634,
+        "trades": 218,
+        "win_rate_pct": 34.862385321100916,
+        "avg_win_pct": 16.228588129359274,
+        "avg_loss_pct": -4.8212407439047515,
+        "median_hold_days": 20.0,
+        "profit_factor": 1.41426821218466,
+        "exposure_pct": 62.06929790257374
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "ma_10_50",
+        "stop_atr": 3.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 251.54514758120152,
+        "cagr_pct": 23.315485565633786,
+        "sharpe": 1.6417679480638858,
+        "max_dd_pct": -12.854417137795382,
+        "beta": 0.24854027864326875,
+        "alpha_pct_per_year": 17.487517469756504,
+        "alpha_t": 3.339508641784606,
+        "trades": 367,
+        "win_rate_pct": 45.776566757493185,
+        "avg_win_pct": 13.322393773828946,
+        "avg_loss_pct": -3.9005269707654167,
+        "median_hold_days": 24.0,
+        "profit_factor": 2.31699889547994,
+        "exposure_pct": 79.09747245858757
+      },
+      "test": {
+        "return_pct": 52.117482253279526,
+        "cagr_pct": 9.3110601164768,
+        "sharpe": 0.7411099350681031,
+        "max_dd_pct": -21.42335720648666,
+        "beta": 0.2800497832736686,
+        "alpha_pct_per_year": 6.225330376330984,
+        "alpha_t": 1.126566755471598,
+        "trades": 283,
+        "win_rate_pct": 36.042402826855124,
+        "avg_win_pct": 14.501445178079177,
+        "avg_loss_pct": -4.563677127336932,
+        "median_hold_days": 21.0,
+        "profit_factor": 1.4109059989003991,
+        "exposure_pct": 69.21586109211275
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "ma_10_50",
+        "stop_atr": 5.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 147.4085706840346,
+        "cagr_pct": 16.301170771309902,
+        "sharpe": 1.631317330442218,
+        "max_dd_pct": -10.637906201581082,
+        "beta": 0.15572293552967445,
+        "alpha_pct_per_year": 12.812607678835267,
+        "alpha_t": 3.291608163354972,
+        "trades": 161,
+        "win_rate_pct": 44.099378881987576,
+        "avg_win_pct": 22.865654241092088,
+        "avg_loss_pct": -4.32975564195268,
+        "median_hold_days": 48.0,
+        "profit_factor": 3.0034172303687976,
+        "exposure_pct": 56.91286100896929
+      },
+      "test": {
+        "return_pct": 50.809895166254535,
+        "cagr_pct": 9.110963173367193,
+        "sharpe": 1.0191824645007035,
+        "max_dd_pct": -10.345253465440107,
+        "beta": 0.17606002701391965,
+        "alpha_pct_per_year": 6.884734256190647,
+        "alpha_t": 1.8478209344228784,
+        "trades": 129,
+        "win_rate_pct": 40.310077519379846,
+        "avg_win_pct": 20.210492903914993,
+        "avg_loss_pct": -5.015268962296574,
+        "median_hold_days": 40.0,
+        "profit_factor": 2.148171913583183,
+        "exposure_pct": 45.15083086188116
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "ma_10_50",
+        "stop_atr": 5.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 342.0653374052836,
+        "cagr_pct": 28.11666582719916,
+        "sharpe": 1.9178368010573927,
+        "max_dd_pct": -12.184651235279132,
+        "beta": 0.24976609285302423,
+        "alpha_pct_per_year": 21.29636912069294,
+        "alpha_t": 3.9443658792590073,
+        "trades": 271,
+        "win_rate_pct": 44.64944649446495,
+        "avg_win_pct": 26.471372333202172,
+        "avg_loss_pct": -4.029597757591878,
+        "median_hold_days": 48.0,
+        "profit_factor": 4.056952944012565,
+        "exposure_pct": 76.88501523791258
+      },
+      "test": {
+        "return_pct": 77.35524104365172,
+        "cagr_pct": 12.930819997622,
+        "sharpe": 1.0991744824685206,
+        "max_dd_pct": -15.656255106188954,
+        "beta": 0.28321271986523217,
+        "alpha_pct_per_year": 9.252029823005651,
+        "alpha_t": 2.014295315946755,
+        "trades": 223,
+        "win_rate_pct": 40.80717488789238,
+        "avg_win_pct": 17.111656491243522,
+        "avg_loss_pct": -5.386413834443649,
+        "median_hold_days": 40.0,
+        "profit_factor": 2.0108023466758063,
+        "exposure_pct": 66.56677340966397
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "tsmom_120",
+        "stop_atr": 3.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 209.1863642142508,
+        "cagr_pct": 20.704103270084072,
+        "sharpe": 1.6784994756439227,
+        "max_dd_pct": -12.928308171046377,
+        "beta": 0.1941309834954302,
+        "alpha_pct_per_year": 16.066917408193703,
+        "alpha_t": 3.763472150004808,
+        "trades": 278,
+        "win_rate_pct": 46.0431654676259,
+        "avg_win_pct": 12.26505977094266,
+        "avg_loss_pct": -3.7679866556438006,
+        "median_hold_days": 23.0,
+        "profit_factor": 2.4118556662138384,
+        "exposure_pct": 70.70712255433507
+      },
+      "test": {
+        "return_pct": 29.149458548210273,
+        "cagr_pct": 5.57894558619052,
+        "sharpe": 0.5172736755333485,
+        "max_dd_pct": -16.47716995054571,
+        "beta": 0.24340401387548427,
+        "alpha_pct_per_year": 3.031116482548615,
+        "alpha_t": 0.6060735051428796,
+        "trades": 247,
+        "win_rate_pct": 33.60323886639676,
+        "avg_win_pct": 14.611522472841216,
+        "avg_loss_pct": -4.594221691348635,
+        "median_hold_days": 17.0,
+        "profit_factor": 1.2240233861051595,
+        "exposure_pct": 61.87509836102706
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "tsmom_120",
+        "stop_atr": 3.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 206.22508487004416,
+        "cagr_pct": 20.51060873482826,
+        "sharpe": 1.517274298659138,
+        "max_dd_pct": -14.19694608734906,
+        "beta": 0.2525511098054341,
+        "alpha_pct_per_year": 15.02371752276323,
+        "alpha_t": 3.1752183757695063,
+        "trades": 406,
+        "win_rate_pct": 44.827586206896555,
+        "avg_win_pct": 12.025109098018715,
+        "avg_loss_pct": -3.593067321023978,
+        "median_hold_days": 21.0,
+        "profit_factor": 2.1844655947588483,
+        "exposure_pct": 80.40721009637866
+      },
+      "test": {
+        "return_pct": 42.95892262759775,
+        "cagr_pct": 7.879936663993248,
+        "sharpe": 0.6429776840116208,
+        "max_dd_pct": -18.210665516426605,
+        "beta": 0.29605779199460625,
+        "alpha_pct_per_year": 4.681145931014416,
+        "alpha_t": 0.8579260092066862,
+        "trades": 338,
+        "win_rate_pct": 36.98224852071006,
+        "avg_win_pct": 12.451059884299102,
+        "avg_loss_pct": -4.410600681765027,
+        "median_hold_days": 17.5,
+        "profit_factor": 1.2879271699776238,
+        "exposure_pct": 70.71302882519832
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "tsmom_120",
+        "stop_atr": 5.0,
+        "max_positions": 5,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 129.3994311457604,
+        "cagr_pct": 14.845091387514998,
+        "sharpe": 1.4989137291194528,
+        "max_dd_pct": -11.593648378009036,
+        "beta": 0.14197301072967586,
+        "alpha_pct_per_year": 11.805405628223786,
+        "alpha_t": 2.996790199218962,
+        "trades": 149,
+        "win_rate_pct": 46.97986577181208,
+        "avg_win_pct": 20.620877023846433,
+        "avg_loss_pct": -5.8866428479333335,
+        "median_hold_days": 48.0,
+        "profit_factor": 3.025938472934886,
+        "exposure_pct": 58.00694575652569
+      },
+      "test": {
+        "return_pct": 34.11595324268512,
+        "cagr_pct": 6.427861230749654,
+        "sharpe": 0.7586479056483987,
+        "max_dd_pct": -9.247691697569282,
+        "beta": 0.15751508732905545,
+        "alpha_pct_per_year": 4.603799360396213,
+        "alpha_t": 1.2804765091588357,
+        "trades": 125,
+        "win_rate_pct": 37.6,
+        "avg_win_pct": 19.714193432554957,
+        "avg_loss_pct": -6.2162717160527,
+        "median_hold_days": 34.0,
+        "profit_factor": 1.7365102797328462,
+        "exposure_pct": 43.921245254145994
+      }
+    },
+    {
+      "config": {
+        "entry_rule": "tsmom_120",
+        "stop_atr": 5.0,
+        "max_positions": 10,
+        "risk_pct": 1.0,
+        "max_weight_pct": 25.0
+      },
+      "train": {
+        "return_pct": 259.78654396263346,
+        "cagr_pct": 23.792775911635154,
+        "sharpe": 1.67746848701339,
+        "max_dd_pct": -15.800537401508985,
+        "beta": 0.23767616269013858,
+        "alpha_pct_per_year": 18.048554149733995,
+        "alpha_t": 3.288364785009464,
+        "trades": 262,
+        "win_rate_pct": 46.56488549618321,
+        "avg_win_pct": 25.707380174849607,
+        "avg_loss_pct": -5.369424032972803,
+        "median_hold_days": 44.5,
+        "profit_factor": 3.453610265875469,
+        "exposure_pct": 79.23159604775233
+      },
+      "test": {
+        "return_pct": 84.55380799135091,
+        "cagr_pct": 13.88843420664838,
+        "sharpe": 1.1395457792311545,
+        "max_dd_pct": -11.307016288170535,
+        "beta": 0.2907208612696366,
+        "alpha_pct_per_year": 10.04010354503069,
+        "alpha_t": 2.086512033125166,
+        "trades": 225,
+        "win_rate_pct": 41.333333333333336,
+        "avg_win_pct": 16.781463363807298,
+        "avg_loss_pct": -5.295548251699184,
+        "median_hold_days": 37.0,
+        "profit_factor": 2.1132221396089794,
+        "exposure_pct": 70.67754614008321
+      }
+    }
+  ],
+  "universe": [
+    "SPY",
+    "QQQ",
+    "IWM",
+    "TLT",
+    "GLD",
+    "EEM",
+    "AAPL",
+    "MSFT",
+    "NVDA",
+    "META",
+    "AMZN",
+    "GOOGL",
+    "TSLA",
+    "JPM",
+    "XOM",
+    "JNJ",
+    "WMT",
+    "KO",
+    "INTC",
+    "PFE",
+    "BA",
+    "DIS",
+    "VZ",
+    "BTC-USD",
+    "ETH-USD",
+    "ADA-USD",
+    "SOL-USD"
+  ],
+  "detail": {
+    "all_train": {
+      "scanner": {
+        "return_pct": 342.0653374052836,
+        "cagr_pct": 28.11666582719916,
+        "sharpe": 1.9178368010573927,
+        "max_dd_pct": -12.184651235279132,
+        "beta": 0.24976609285302423,
+        "alpha_pct_per_year": 21.29636912069294,
+        "alpha_t": 3.9443658792590073,
+        "trades": 271,
+        "win_rate_pct": 44.64944649446495,
+        "avg_win_pct": 26.471372333202172,
+        "avg_loss_pct": -4.029597757591878,
+        "median_hold_days": 48.0,
+        "profit_factor": 4.056952944012565,
+        "exposure_pct": 76.88501523791258
+      },
+      "buy_hold_equal": {
+        "return_pct": 830.2445959603417,
+        "cagr_pct": 45.033958063565734,
+        "sharpe": 1.3061599427272947,
+        "max_dd_pct": -48.393319149567084,
+        "beta": 0.9847995147276258,
+        "alpha_pct_per_year": 25.15920878174392,
+        "alpha_t": 2.282599011607442
+      },
+      "spy": {
+        "return_pct": 163.70142297434137,
+        "cagr_pct": 17.570315388736258,
+        "sharpe": 0.9893969669113059,
+        "max_dd_pct": -33.71725721081141
+      },
+      "exit_reasons": {
+        "trend break": 155,
+        "chandelier stop": 116
+      },
+      "by_asset_pnl": {
+        "AAPL": 1332.0,
+        "ADA-USD": 4852.0,
+        "AMZN": 928.0,
+        "BA": -592.0,
+        "BTC-USD": 6834.0,
+        "DIS": -78.0,
+        "EEM": 241.0,
+        "ETH-USD": 4437.0,
+        "GLD": 308.0,
+        "GOOGL": 776.0,
+        "INTC": 313.0,
+        "IWM": 544.0,
+        "JNJ": -490.0,
+        "JPM": 953.0,
+        "KO": 95.0,
+        "META": -169.0,
+        "MSFT": 1184.0,
+        "NVDA": 2529.0,
+        "PFE": 926.0,
+        "QQQ": 1302.0,
+        "SOL-USD": 2204.0,
+        "SPY": 949.0,
+        "TLT": -71.0,
+        "TSLA": 3898.0,
+        "VZ": -108.0,
+        "WMT": -406.0,
+        "XOM": 606.0
+      }
+    },
+    "all_test": {
+      "scanner": {
+        "return_pct": 77.35524104365172,
+        "cagr_pct": 12.930819997622,
+        "sharpe": 1.0991744824685206,
+        "max_dd_pct": -15.656255106188954,
+        "beta": 0.28321271986523217,
+        "alpha_pct_per_year": 9.252029823005651,
+        "alpha_t": 2.014295315946755,
+        "trades": 223,
+        "win_rate_pct": 40.80717488789238,
+        "avg_win_pct": 17.111656491243522,
+        "avg_loss_pct": -5.386413834443649,
+        "median_hold_days": 40.0,
+        "profit_factor": 2.0108023466758063,
+        "exposure_pct": 66.56677340966397
+      },
+      "buy_hold_equal": {
+        "return_pct": 77.64588393593097,
+        "cagr_pct": 12.970071598062916,
+        "sharpe": 0.7491784895565097,
+        "max_dd_pct": -32.92269679245451,
+        "beta": 1.0018814759745351,
+        "alpha_pct_per_year": 1.0247458298250274,
+        "alpha_t": 0.33616554140401433
+      },
+      "spy": {
+        "return_pct": 69.87864448877157,
+        "cagr_pct": 11.917879174281264,
+        "sharpe": 0.7360769707007369,
+        "max_dd_pct": -24.49639732738681
+      },
+      "exit_reasons": {
+        "trend break": 158,
+        "chandelier stop": 65
+      },
+      "by_asset_pnl": {
+        "AAPL": -1.0,
+        "ADA-USD": 588.0,
+        "AMZN": 300.0,
+        "BA": 79.0,
+        "BTC-USD": 645.0,
+        "DIS": -19.0,
+        "EEM": 91.0,
+        "ETH-USD": -160.0,
+        "GLD": 759.0,
+        "GOOGL": 186.0,
+        "INTC": 251.0,
+        "IWM": 14.0,
+        "JNJ": 589.0,
+        "JPM": 466.0,
+        "KO": 121.0,
+        "META": 449.0,
+        "MSFT": 334.0,
+        "NVDA": 795.0,
+        "PFE": -401.0,
+        "QQQ": 739.0,
+        "SOL-USD": 965.0,
+        "SPY": 187.0,
+        "TLT": -341.0,
+        "TSLA": 219.0,
+        "VZ": -293.0,
+        "WMT": 408.0,
+        "XOM": 47.0
+      }
+    },
+    "stocks_train": {
+      "scanner": {
+        "return_pct": 121.71905468536899,
+        "cagr_pct": 14.215758819462398,
+        "sharpe": 1.3664853935970542,
+        "max_dd_pct": -12.071987973745301,
+        "beta": 0.242640555505833,
+        "alpha_pct_per_year": 9.48000232625177,
+        "alpha_t": 2.548233480046858,
+        "trades": 255,
+        "win_rate_pct": 43.529411764705884,
+        "avg_win_pct": 15.56757864386314,
+        "avg_loss_pct": -3.6030920555493395,
+        "median_hold_days": 48.0,
+        "profit_factor": 2.5761707935864546,
+        "exposure_pct": 76.71355771211418
+      },
+      "buy_hold_equal": {
+        "return_pct": 421.58133283414475,
+        "cagr_pct": 31.748268272961777,
+        "sharpe": 1.3773306036687731,
+        "max_dd_pct": -31.099629780358683,
+        "beta": 1.0646592604675404,
+        "alpha_pct_per_year": 10.988654409833442,
+        "alpha_t": 2.726089146778459
+      },
+      "spy": {
+        "return_pct": 163.70142297434137,
+        "cagr_pct": 17.570315388736258,
+        "sharpe": 0.9893969669113059,
+        "max_dd_pct": -33.71725721081141
+      },
+      "exit_reasons": {
+        "trend break": 153,
+        "chandelier stop": 102
+      },
+      "by_asset_pnl": {
+        "AAPL": 1302.0,
+        "AMZN": 587.0,
+        "BA": 389.0,
+        "DIS": 185.0,
+        "EEM": 148.0,
+        "GLD": 379.0,
+        "GOOGL": 230.0,
+        "INTC": 283.0,
+        "IWM": 146.0,
+        "JNJ": -112.0,
+        "JPM": 522.0,
+        "KO": -24.0,
+        "META": 274.0,
+        "MSFT": 774.0,
+        "NVDA": 1191.0,
+        "PFE": 703.0,
+        "QQQ": 1044.0,
+        "SPY": 712.0,
+        "TLT": 286.0,
+        "TSLA": 2842.0,
+        "VZ": -189.0,
+        "WMT": -117.0,
+        "XOM": 289.0
+      }
+    },
+    "stocks_test": {
+      "scanner": {
+        "return_pct": 52.79760863573113,
+        "cagr_pct": 9.426057394069186,
+        "sharpe": 0.9551299752276267,
+        "max_dd_pct": -12.999464733135714,
+        "beta": 0.27891323025220344,
+        "alpha_pct_per_year": 5.970758170971764,
+        "alpha_t": 1.5302380214277664,
+        "trades": 210,
+        "win_rate_pct": 40.0,
+        "avg_win_pct": 14.201114338905974,
+        "avg_loss_pct": -4.843296285659073,
+        "median_hold_days": 40.5,
+        "profit_factor": 1.8164999356429041,
+        "exposure_pct": 66.63742082943443
+      },
+      "buy_hold_equal": {
+        "return_pct": 91.81178912818262,
+        "cagr_pct": 14.843079500707068,
+        "sharpe": 0.9048209222937855,
+        "max_dd_pct": -26.75828983688505,
+        "beta": 0.9357210041472042,
+        "alpha_pct_per_year": 3.337060985784765,
+        "alpha_t": 1.6411707281576358
+      },
+      "spy": {
+        "return_pct": 69.87864448877157,
+        "cagr_pct": 11.917879174281264,
+        "sharpe": 0.7360769707007369,
+        "max_dd_pct": -24.49639732738681
+      },
+      "exit_reasons": {
+        "trend break": 147,
+        "chandelier stop": 63
+      },
+      "by_asset_pnl": {
+        "AAPL": 70.0,
+        "AMZN": 370.0,
+        "BA": 33.0,
+        "DIS": -39.0,
+        "EEM": 102.0,
+        "GLD": 786.0,
+        "GOOGL": 663.0,
+        "INTC": 208.0,
+        "IWM": -151.0,
+        "JNJ": 497.0,
+        "JPM": 483.0,
+        "KO": 37.0,
+        "META": 376.0,
+        "MSFT": 165.0,
+        "NVDA": 709.0,
+        "PFE": -316.0,
+        "QQQ": 729.0,
+        "SPY": 226.0,
+        "TLT": -190.0,
+        "TSLA": 195.0,
+        "VZ": -254.0,
+        "WMT": 172.0,
+        "XOM": -17.0
+      }
+    },
+    "crypto_train": {
+      "scanner": {
+        "return_pct": 197.36867425772115,
+        "cagr_pct": 19.922462451194022,
+        "sharpe": 1.7084395295838548,
+        "max_dd_pct": -7.93404513228716,
+        "beta": 0.03970269055650773,
+        "alpha_pct_per_year": 18.136161422961777,
+        "alpha_t": 3.853331011252249,
+        "trades": 37,
+        "win_rate_pct": 78.37837837837837,
+        "avg_win_pct": 105.0418289592395,
+        "avg_loss_pct": -9.694776289893674,
+        "median_hold_days": 38.0,
+        "profit_factor": 39.09027217383188,
+        "exposure_pct": 7.2401803957535895
+      },
+      "buy_hold_equal": {
+        "return_pct": 10561.482574408263,
+        "cagr_pct": 117.79440911937837,
+        "sharpe": 1.4101461378622608,
+        "max_dd_pct": -83.39900882218973,
+        "beta": 0.6780712862380337,
+        "alpha_pct_per_year": 93.94111154484563,
+        "alpha_t": 3.0600985545458363
+      },
+      "spy": {
+        "return_pct": 163.70142297434137,
+        "cagr_pct": 17.570315388736258,
+        "sharpe": 0.9893969669113059,
+        "max_dd_pct": -33.71725721081141
+      },
+      "exit_reasons": {
+        "chandelier stop": 21,
+        "trend break": 16
+      },
+      "by_asset_pnl": {
+        "ADA-USD": 4269.0,
+        "BTC-USD": 5810.0,
+        "ETH-USD": 4298.0,
+        "SOL-USD": 5360.0
+      }
+    },
+    "crypto_test": {
+      "scanner": {
+        "return_pct": 34.44902346620786,
+        "cagr_pct": 6.4839009116471,
+        "sharpe": 0.8406056448791601,
+        "max_dd_pct": -8.142944433575527,
+        "beta": 0.035034314095613105,
+        "alpha_pct_per_year": 6.155846276968053,
+        "alpha_t": 1.7068716738352026,
+        "trades": 36,
+        "win_rate_pct": 44.44444444444444,
+        "avg_win_pct": 43.26609988510627,
+        "avg_loss_pct": -8.045158433691727,
+        "median_hold_days": 40.0,
+        "profit_factor": 4.13540961706334,
+        "exposure_pct": 6.183221059832437
+      },
+      "buy_hold_equal": {
+        "return_pct": -20.423768369284566,
+        "cagr_pct": -4.732859606866501,
+        "sharpe": 0.22739786033898876,
+        "max_dd_pct": -77.55473778807911,
+        "beta": 1.5547127013781321,
+        "alpha_pct_per_year": -5.624827173884076,
+        "alpha_t": -0.2293895602069001
+      },
+      "spy": {
+        "return_pct": 69.87864448877157,
+        "cagr_pct": 11.917879174281264,
+        "sharpe": 0.7360769707007369,
+        "max_dd_pct": -24.49639732738681
+      },
+      "exit_reasons": {
+        "trend break": 25,
+        "chandelier stop": 11
+      },
+      "by_asset_pnl": {
+        "ADA-USD": 1052.0,
+        "BTC-USD": 736.0,
+        "ETH-USD": 244.0,
+        "SOL-USD": 1024.0
+      }
+    }
+  }
+}

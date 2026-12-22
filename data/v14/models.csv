@@ -1,0 +1,17 @@
+﻿model,label,bull,quiet,fills,quality
+base,בסיס עם פריצות,False,False,False,False
+bull,חשיפה,True,False,False,False
+quiet,פחות תחלופה,False,True,False,False
+fills,ביצוע,False,False,True,False
+quality,איכות פריצה,False,False,False,True
+bull_quiet,חשיפה + פחות תחלופה,True,True,False,False
+bull_fills,חשיפה + ביצוע,True,False,True,False
+quiet_fills,פחות תחלופה + ביצוע,False,True,True,False
+bull_quality,חשיפה + איכות פריצה,True,False,False,True
+quiet_quality,פחות תחלופה + איכות פריצה,False,True,False,True
+fills_quality,ביצוע + איכות פריצה,False,False,True,True
+bull_quiet_fills,חשיפה + פחות תחלופה + ביצוע,True,True,True,False
+bull_quiet_quality,חשיפה + פחות תחלופה + איכות פריצה,True,True,False,True
+bull_fills_quality,חשיפה + ביצוע + איכות פריצה,True,False,True,True
+quiet_fills_quality,פחות תחלופה + ביצוע + איכות פריצה,False,True,True,True
+full,V14 מלאה,True,True,True,True

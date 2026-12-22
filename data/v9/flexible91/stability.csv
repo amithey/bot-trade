@@ -1,0 +1,10 @@
+model,passed_5,passed_recent,stable,passed_22,median_edge
+base,2,0,False,7,-0.9901669919573752
+exposure,2,0,False,8,-0.9985348598570143
+flex,2,0,False,8,-0.7129200851909818
+flex_exposure,2,0,False,8,-0.7146782152945281
+full,2,0,False,8,-0.47147336319297484
+guard,2,0,False,6,-1.103962335642883
+peers,2,0,False,8,-0.8074653310599871
+peers_exposure,2,0,False,8,-0.8357541664404611
+peers_flex,2,0,False,8,-0.6546813026608973

@@ -1,0 +1,86 @@
+start,model,ticker,date,mark,price,method,source
+1996,Patient,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+1996,Patient,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+1996,Patient,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+1996,Patient,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+1996,Patient,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+1996,Patient,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+1996,Patient,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Patient,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+1996,Patient,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Patient,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+1996,Rank,USH-199706,1997-06-24,52.875,49.0,announced_value,https://financialfilings.com/filings/american-general-corp-tx/annual-report/1997/52393819/
+1996,Rank,PEL-199706,1997-06-25,48.875,50.000649919555286,stock,https://media.corporate-ir.net/media_files/NYS/DUK/reports/AR_99/ar/combinations.html
+1996,Rank,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Rank,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Rank,TA-199907,1999-07-28,74.5625,77.0802175,external_mark,https://www.sec.gov/Archives/edgar/data/919869/000095014902000542/f80027e10-k405.htm
+1996,Rank,BFI-199907,1999-08-06,44.875,45.0,cash,https://www.sec.gov/Archives/edgar/data/848865/000084886500000036/0001.txt
+1996,Rank,CSE-199911,1999-11-19,54.8125,55.0,cash,https://financialfilings.com/filings/case-llc/interim-quarterly-report/1999/53519236/
+1996,Rank haircut,USH-199706,1997-06-24,52.875,46.55,announced_value,https://financialfilings.com/filings/american-general-corp-tx/annual-report/1997/52393819/
+1996,Rank haircut,PEL-199706,1997-06-25,48.875,47.500617423577516,stock,https://media.corporate-ir.net/media_files/NYS/DUK/reports/AR_99/ar/combinations.html
+1996,Rank haircut,ITT-199802,1998-03-02,83.125,80.2705935740055,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Rank haircut,TCOMA-199903,1999-03-16,66.4375,63.051500000000004,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Rank haircut,TA-199907,1999-07-28,74.5625,73.226206625,external_mark,https://www.sec.gov/Archives/edgar/data/919869/000095014902000542/f80027e10-k405.htm
+1996,Rank haircut,BFI-199907,1999-08-06,44.875,45.0,cash,https://www.sec.gov/Archives/edgar/data/848865/000084886500000036/0001.txt
+1996,Rank haircut,CSE-199911,1999-11-19,54.8125,55.0,cash,https://financialfilings.com/filings/case-llc/interim-quarterly-report/1999/53519236/
+1996,Patient haircut,FBO-199603,1996-03-19,54.875,52.25,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+1996,Patient haircut,I-199603,1996-04-08,173.5,167.600425,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+1996,Patient haircut,BLY-199612,1996-12-26,26.125,25.412499999999998,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+1996,Patient haircut,DWD-199705,1997-06-06,41.5,38.949999999999996,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+1996,Patient haircut,NAE-199708,1997-08-13,16.25,15.489844999999999,election,https://investors.centerpointenergy.com/corporate-transactions
+1996,Patient haircut,BBI-199801,1998-01-16,69.625,65.5017578125,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+1996,Patient haircut,ITT-199802,1998-03-02,83.125,80.2705935740055,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Patient haircut,CFL-199804,1998-05-04,98.0,92.34,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+1996,Patient haircut,TCOMA-199903,1999-03-16,66.4375,63.051500000000004,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Patient haircut,ASND-199906,1999-07-01,105.375,99.83015624999997,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+1996,Patient 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+1996,Patient 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+1996,Patient 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+1996,Patient 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+1996,Patient 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+1996,Patient 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+1996,Patient 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Patient 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+1996,Patient 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Patient 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+1996,Patient loss,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+1996,Patient loss,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+1996,Patient loss,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+1996,Patient loss,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+1996,Patient loss,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+1996,Patient loss,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+1996,Patient loss,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Patient loss,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+1996,Patient loss,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Patient loss,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+1996,Patient mark,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+1996,Patient mark,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+1996,Patient mark,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+1996,Patient mark,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+1996,Patient mark,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+1996,Patient mark,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+1996,Patient mark,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Patient mark,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+1996,Patient mark,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Patient mark,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+1996,Rank 2x,USH-199706,1997-06-24,52.875,49.0,announced_value,https://financialfilings.com/filings/american-general-corp-tx/annual-report/1997/52393819/
+1996,Rank 2x,PEL-199706,1997-06-25,48.875,50.000649919555286,stock,https://media.corporate-ir.net/media_files/NYS/DUK/reports/AR_99/ar/combinations.html
+1996,Rank 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Rank 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Rank 2x,TA-199907,1999-07-28,74.5625,77.0802175,external_mark,https://www.sec.gov/Archives/edgar/data/919869/000095014902000542/f80027e10-k405.htm
+1996,Rank 2x,BFI-199907,1999-08-06,44.875,45.0,cash,https://www.sec.gov/Archives/edgar/data/848865/000084886500000036/0001.txt
+1996,Rank 2x,CSE-199911,1999-11-19,54.8125,55.0,cash,https://financialfilings.com/filings/case-llc/interim-quarterly-report/1999/53519236/
+1996,Rank loss,USH-199706,1997-06-24,52.875,49.0,announced_value,https://financialfilings.com/filings/american-general-corp-tx/annual-report/1997/52393819/
+1996,Rank loss,PEL-199706,1997-06-25,48.875,50.000649919555286,stock,https://media.corporate-ir.net/media_files/NYS/DUK/reports/AR_99/ar/combinations.html
+1996,Rank loss,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Rank loss,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Rank loss,TA-199907,1999-07-28,74.5625,77.0802175,external_mark,https://www.sec.gov/Archives/edgar/data/919869/000095014902000542/f80027e10-k405.htm
+1996,Rank loss,BFI-199907,1999-08-06,44.875,45.0,cash,https://www.sec.gov/Archives/edgar/data/848865/000084886500000036/0001.txt
+1996,Rank loss,CSE-199911,1999-11-19,54.8125,55.0,cash,https://financialfilings.com/filings/case-llc/interim-quarterly-report/1999/53519236/
+1996,Rank mark,USH-199706,1997-06-24,52.875,49.0,announced_value,https://financialfilings.com/filings/american-general-corp-tx/annual-report/1997/52393819/
+1996,Rank mark,PEL-199706,1997-06-25,48.875,50.000649919555286,stock,https://media.corporate-ir.net/media_files/NYS/DUK/reports/AR_99/ar/combinations.html
+1996,Rank mark,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+1996,Rank mark,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+1996,Rank mark,TA-199907,1999-07-28,74.5625,77.0802175,external_mark,https://www.sec.gov/Archives/edgar/data/919869/000095014902000542/f80027e10-k405.htm
+1996,Rank mark,BFI-199907,1999-08-06,44.875,45.0,cash,https://www.sec.gov/Archives/edgar/data/848865/000084886500000036/0001.txt
+1996,Rank mark,CSE-199911,1999-11-19,54.8125,55.0,cash,https://financialfilings.com/filings/case-llc/interim-quarterly-report/1999/53519236/

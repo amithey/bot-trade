@@ -1,0 +1,17 @@
+﻿model,label,core,tilt,hold,trend
+base,בסיס V11 · 8 מניות,False,False,False,False
+core,ליבה רציפה,True,False,False,False
+tilt,משקל יתר,False,True,False,False
+hold,איזון חצי־שנתי,False,False,True,False
+trend,מגמה ארוכה,False,False,False,True
+core_tilt,ליבה רציפה + משקל יתר,True,True,False,False
+core_hold,ליבה רציפה + איזון חצי־שנתי,True,False,True,False
+tilt_hold,משקל יתר + איזון חצי־שנתי,False,True,True,False
+core_trend,ליבה רציפה + מגמה ארוכה,True,False,False,True
+tilt_trend,משקל יתר + מגמה ארוכה,False,True,False,True
+hold_trend,איזון חצי־שנתי + מגמה ארוכה,False,False,True,True
+core_tilt_hold,ליבה רציפה + משקל יתר + איזון חצי־שנתי,True,True,True,False
+core_tilt_trend,ליבה רציפה + משקל יתר + מגמה ארוכה,True,True,False,True
+core_hold_trend,ליבה רציפה + איזון חצי־שנתי + מגמה ארוכה,True,False,True,True
+tilt_hold_trend,משקל יתר + איזון חצי־שנתי + מגמה ארוכה,False,True,True,True
+full,V12 מלאה,True,True,True,True

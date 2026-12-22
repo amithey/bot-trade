@@ -1,0 +1,271 @@
+model,ticker,date,mark,price,method,source
+Patient,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Patient,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Patient,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Patient,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Patient,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Patient,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Patient,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Patient,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Patient,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Patient,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Patient price,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Patient price,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Patient price,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Patient price,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Patient price,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Patient price,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Patient price,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Patient price,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Patient price,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Patient price,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Core 70%,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Core 70%,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Core 70%,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Core 70%,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Core 70%,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Core 70%,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Core 70%,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Core 70%,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Core 70%,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Core 70%,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Core 80%,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Core 80%,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Core 80%,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Core 80%,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Core 80%,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Core 80%,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Core 80%,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Core 80%,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Core 80%,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Core 80%,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Core 90%,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Core 90%,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Core 90%,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Core 90%,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Core 90%,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Core 90%,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Core 90%,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Core 90%,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Core 90%,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Core 90%,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Growth,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Growth,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Growth,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Growth,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Growth,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Growth,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Growth,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Growth,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Growth,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Growth,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Winners,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Winners,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Winners,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Winners,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Winners,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Winners,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Winners,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Winners,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Winners,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Winners,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+News,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+News,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+News,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+News,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+News,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+News,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+News,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+News,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+News,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+News,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Growth + winners,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Growth + winners,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Growth + winners,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Growth + winners,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Growth + winners,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Growth + winners,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Growth + winners,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Growth + winners,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Growth + winners,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Growth + winners,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Growth + news,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Growth + news,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Growth + news,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Growth + news,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Growth + news,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Growth + news,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Growth + news,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Growth + news,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Growth + news,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Growth + news,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 70%,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 70%,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 70%,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 70%,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 70%,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 70%,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 70%,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 70%,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 70%,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 70%,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 90%,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 90%,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 90%,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 90%,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 90%,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 90%,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 90%,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 90%,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 90%,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 90%,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 dynamic,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 dynamic,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 dynamic,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 dynamic,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 dynamic,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 dynamic,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 dynamic,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 dynamic,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 dynamic,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 dynamic,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Dynamic price,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Dynamic price,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Dynamic price,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Dynamic price,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Dynamic price,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Dynamic price,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Dynamic price,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Dynamic price,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Dynamic price,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Dynamic price,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Patient 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Patient 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Patient 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Patient 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Patient 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Patient 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Patient 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Patient 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Patient 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Patient 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 dynamic 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 dynamic 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 dynamic 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 dynamic 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 dynamic 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 dynamic 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 dynamic 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 dynamic 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 dynamic 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 dynamic 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+Dynamic price 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+Dynamic price 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+Dynamic price 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+Dynamic price 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+Dynamic price 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+Dynamic price 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+Dynamic price 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+Dynamic price 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+Dynamic price 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+Dynamic price 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 70% 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 70% 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 70% 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 70% 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 70% 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 70% 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 70% 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 70% 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 70% 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 70% 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 90% 2x,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 90% 2x,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 90% 2x,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 90% 2x,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 90% 2x,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 90% 2x,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 90% 2x,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 90% 2x,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 90% 2x,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 90% 2x,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 late,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 late,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 late,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 late,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 late,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 late,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 late,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 late,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 late,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 late,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 dynamic late,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 dynamic late,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 dynamic late,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 dynamic late,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 dynamic late,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 dynamic late,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 dynamic late,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 dynamic late,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 dynamic late,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 dynamic late,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 zero,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 zero,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 zero,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 zero,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 zero,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 zero,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 zero,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 zero,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 zero,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 zero,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 mark,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 mark,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 mark,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 mark,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 mark,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 mark,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 mark,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 mark,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 mark,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 mark,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 free,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 free,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 free,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 free,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 free,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 free,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 free,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 free,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 free,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 free,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50
+V8.3 dynamic free,FBO-199603,1996-03-19,54.875,55.0,election,https://cdn.companiesmarketcap.com/international-paper/sec-reports-10q/0000912057-97-028008/
+V8.3 dynamic free,I-199603,1996-04-08,173.5,176.4215,stock,https://www.latimes.com/archives/la-xpm-1996-02-07-fi-33215-story.html
+V8.3 dynamic free,BLY-199612,1996-12-26,26.125,26.75,stock,https://www.hospitalitynet.org/news/4000642/hilton-hotels-corp-bally-entertainment-corp-merger-announcement
+V8.3 dynamic free,DWD-199705,1997-06-06,41.5,41.0,continuation,https://www.morganstanley.com/content/dam/msdotcom/en/about-us-ir/annual/1997/1997.pdf#page=27
+V8.3 dynamic free,NAE-199708,1997-08-13,16.25,16.3051,election,https://investors.centerpointenergy.com/corporate-transactions
+V8.3 dynamic free,BBI-199801,1998-01-16,69.625,68.94921875,stock,https://investor.bankofamerica.com/regulatory-and-other-filings/current-reports/content/0000950168-98-001224/0000950168-98-001224.pdf#page=1
+V8.3 dynamic free,ITT-199802,1998-03-02,83.125,84.4953616568479,prorata,https://marriott.gcs-web.com/static-files/d02cd081-efd9-4d90-acdf-041cae924532#page=1
+V8.3 dynamic free,CFL-199804,1998-05-04,98.0,97.2,stock,https://www.sec.gov/Archives/edgar/data/36995/000095014401500307/g67410ex13.txt
+V8.3 dynamic free,TCOMA-199903,1999-03-16,66.4375,66.37,reported_value,https://www.concernedshareholders.com/CCS_TCI.pdf#page=38
+V8.3 dynamic free,ASND-199906,1999-07-01,105.375,105.08437499999998,stock,https://memorial.bellsystem.com/pdf/lucent_1999.pdf#page=50

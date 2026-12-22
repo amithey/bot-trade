@@ -1,0 +1,528 @@
+start,model,ticker,date,mark,price,method,source
+2015,Pro original,AGN-201503,2015-03-23,240.22000122070312,216.19800109863283,fallback,
+2015,Pro original,CFN-201503,2015-03-23,59.90999984741211,53.9189998626709,fallback,
+2015,Pro original,PLL-201508,2015-09-04,127.11000061035156,114.39900054931641,fallback,
+2015,Pro original,HSP-201509,2015-09-10,89.94999694824219,80.95499725341797,fallback,
+2015,Pro original,ALTR-201512,2016-01-04,53.959999084472656,48.56399917602539,fallback,
+2015,Pro original,CB-201601,2016-01-22,127.26000213623047,114.53400192260743,fallback,
+2015,Pro original,ARG-201605,2016-05-27,142.9499969482422,128.65499725341797,fallback,
+2015,Pro original,CVC-201606,2016-06-27,34.869998931884766,31.38299903869629,fallback,
+2015,Pro original,TE-201606,2016-07-08,27.639999389648438,24.875999450683594,fallback,
+2015,Pro original,LLTC-201703,2017-03-17,65.0,58.5,fallback,
+2015,Pro original,CSRA-201804,2018-04-10,41.22999954223633,37.1069995880127,fallback,
+2015,Pro original,ANDV-201809,2018-10-05,153.5,138.15,fallback,
+2015,Pro original,CA-201811,2018-11-09,44.439998626708984,39.995998764038085,fallback,
+2015,Pro original,AET-201811,2018-12-06,212.6999969482422,191.42999725341798,fallback,
+2015,Pro original,FOX-201903,2019-03-26,49.61000061035156,44.649000549316405,fallback,
+2015,Pro original,LLL,2019-07-08,245.1699981689453,220.6529983520508,fallback,
+2015,Pro original,CELG,2019-11-27,108.23999786376953,97.41599807739259,fallback,
+2015,Pro original,ABMD,2022-12-29,381.0199890136719,342.9179901123047,fallback,
+2015,Pro original,DFS,2025-05-23,200.0500030517578,180.04500274658204,fallback,
+2015,Pro original,CTRA,2026-05-13,32.560001373291016,29.304001235961916,fallback,
+2015,Pro,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Pro,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Pro,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Pro,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Pro,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Pro,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Pro,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Pro,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Pro,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Pro,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Pro,ANDV-201809,2018-10-05,153.5,153.86298548507688,prorata,https://www.sec.gov/Archives/edgar/data/50104/000005010418000181/andv2q201810-q.htm
+2015,Pro,CA-201811,2018-11-09,44.439998626708984,44.5,cash,https://www.nasdaqtrader.com/TraderNews.aspx?id=ECA2018-153
+2015,Pro,AET-201811,2018-12-06,212.6999969482422,212.024,mixed,https://investors.cvshealth.com/resource/investor-faqs/default.aspx
+2015,Pro,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Pro,LLL,2019-07-08,245.1699981689453,231.5949920654297,stock,https://www.sec.gov/Archives/edgar/data/1039101/000114036119012103/form8k.htm
+2015,Pro,CELG,2019-11-27,108.23999786376953,106.8499984741211,ex_CVR,https://www.bms.com/assets/bms-ar/documents/2019/2019-BMS-Annual-Report.pdf#page=59
+2015,Pro,ABMD,2022-12-29,381.0199890136719,380.00000000000006,ex_CVR,https://www.jnjmedtech.com/en-US/news-events/johnson-johnson-completes-acquisition-abiomed
+2015,Pro,DFS,2025-05-23,200.0500030517578,201.2002757324219,stock,https://investor.capitalone.com/static-files/0f92d64a-245b-4497-bc95-5433235d84cc#page=179
+2015,Pro,CTRA,2026-05-13,32.560001373291016,31.717000961303704,stock,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/dvn-20260930.htm
+2015,Patient original,AGN-201503,2015-03-23,240.22000122070312,216.19800109863283,fallback,
+2015,Patient original,CFN-201503,2015-03-23,59.90999984741211,53.9189998626709,fallback,
+2015,Patient original,KRFT-201507,2015-07-10,88.19000244140625,79.37100219726562,fallback,
+2015,Patient original,HSP-201509,2015-09-10,89.94999694824219,80.95499725341797,fallback,
+2015,Patient original,CVC-201606,2016-06-27,34.869998931884766,31.38299903869629,fallback,
+2015,Patient original,TE-201606,2016-07-08,27.639999389648438,24.875999450683594,fallback,
+2015,Patient original,SE-201702,2017-03-03,40.68000030517578,36.61200027465821,fallback,
+2015,Patient original,LLTC-201703,2017-03-17,65.0,58.5,fallback,
+2015,Patient original,CSRA-201804,2018-04-10,41.22999954223633,37.1069995880127,fallback,
+2015,Patient original,FOX-201903,2019-03-26,49.61000061035156,44.649000549316405,fallback,
+2015,Patient original,RHT,2019-07-15,187.7100067138672,168.9390060424805,fallback,
+2015,Patient original,NLSN,2022-10-18,27.979999542236328,25.181999588012697,fallback,
+2015,Patient,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Patient price,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient price,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient price,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient price,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient price,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient price,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient price,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient price,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient price,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient price,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient price,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient price,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+2015,Patient price,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Rank,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Rank,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Rank,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Rank,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Rank,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Rank,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Rank,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Rank,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Rank,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Rank,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Rank,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Rank,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Rank,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Rank,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Rank,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Rank,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Rank,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Rank,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Rank,WBD,2026-10-12,30.950000762939453,31.01666668,cash,https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex99-1.htm
+2015,Rank + financial,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Rank + financial,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Rank + financial,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Rank + financial,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Rank + financial,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Rank + financial,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Rank + financial,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Rank + financial,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Rank + financial,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Rank + financial,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Rank + financial,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Rank + financial,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Rank + financial,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Rank + financial,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Rank + financial,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Rank + financial,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Rank + financial,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Rank + financial + news,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Rank + financial + news,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Rank + financial + news,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Rank + financial + news,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Rank + financial + news,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Rank + financial + news,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Rank + financial + news,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Rank + financial + news,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Rank + financial + news,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Rank + financial + news,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Rank + financial + news,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Rank + financial + news,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Rank + financial + news,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Rank + financial + news,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Enriched,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Enriched,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Enriched,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Enriched,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Enriched,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Enriched,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Enriched,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Enriched,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Enriched,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Enriched,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Enriched,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Enriched,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Enriched,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Enriched,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Enriched,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Enriched,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Enriched,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Enriched,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Enriched,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Enriched,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Enriched,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Enriched,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Macro,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Macro,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Macro,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Macro,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Macro,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Macro,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Macro,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Macro,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Macro,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Macro,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Macro,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Macro,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Macro,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Macro,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Macro,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Macro,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Macro,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Macro,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Macro,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Macro,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Macro,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Macro,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Ridge,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Ridge,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Ridge,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Ridge,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Ridge,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Ridge,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Ridge,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Ridge,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Ridge,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Ridge,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Ridge,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Ridge,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Ridge,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Ridge,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Ridge,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Ridge,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Ridge,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Ridge,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Ridge,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Ridge,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Ridge,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Ridge,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Ridge,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Ridge,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Full,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Full,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Patient 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient 2x,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient 2x,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient 2x,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Patient loss,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient loss,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient loss,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient loss,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient loss,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient loss,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient loss,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient loss,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient loss,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient loss,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient loss,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient loss,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Patient mark,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient mark,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient mark,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient mark,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient mark,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient mark,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient mark,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient mark,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient mark,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient mark,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient mark,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient mark,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Patient no cost,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient no cost,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient no cost,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient no cost,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient no cost,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient no cost,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient no cost,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient no cost,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient no cost,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient no cost,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient no cost,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient no cost,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full 2x,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full 2x,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Full 2x,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full 2x,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full 2x,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full 2x,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full 2x,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full 2x,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full 2x,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full 2x,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full 2x,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full 2x,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full 2x,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full 2x,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full 2x,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full 2x,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full 2x,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full 2x,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full 2x,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full 2x,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Full loss,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full loss,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full loss,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full loss,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Full loss,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full loss,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full loss,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full loss,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full loss,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full loss,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full loss,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full loss,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full loss,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full loss,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full loss,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full loss,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full loss,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full loss,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full loss,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full loss,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full loss,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full loss,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full loss,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full loss,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full loss,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Full mark,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full mark,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full mark,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full mark,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Full mark,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full mark,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full mark,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full mark,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full mark,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full mark,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full mark,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full mark,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full mark,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full mark,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full mark,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full mark,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full mark,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full mark,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full mark,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full mark,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full mark,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full mark,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full mark,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full mark,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full mark,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Full no cost,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full no cost,LO-201506,2015-06-18,71.4000015258789,71.4448,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full no cost,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full no cost,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Full no cost,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full no cost,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full no cost,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full no cost,TWC-201605,2016-05-24,209.55999755859375,211.2262327911377,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full no cost,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full no cost,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full no cost,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full no cost,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full no cost,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full no cost,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full no cost,FOXA-201903,2019-03-26,49.689998626708984,50.87292054744959,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full no cost,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full no cost,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full no cost,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full no cost,FLIR,2021-05-20,57.34000015258789,58.575311737060545,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full no cost,ALXN,2021-07-27,182.5,182.720811,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full no cost,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full no cost,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full no cost,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full no cost,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full no cost,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Enriched 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Enriched 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Enriched 2x,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Enriched 2x,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Enriched 2x,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Enriched 2x,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Enriched 2x,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Enriched 2x,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Enriched 2x,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Enriched 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Enriched 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Enriched 2x,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Enriched 2x,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Enriched 2x,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Enriched 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Enriched 2x,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Enriched 2x,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Enriched 2x,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Enriched 2x,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Enriched 2x,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Enriched 2x,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Enriched loss,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Enriched loss,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Enriched loss,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Enriched loss,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Enriched loss,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Enriched loss,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Enriched loss,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Enriched loss,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Enriched loss,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Enriched loss,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Enriched loss,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Enriched loss,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Enriched loss,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Enriched loss,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Enriched loss,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Enriched loss,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Enriched loss,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Enriched loss,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Enriched loss,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Enriched loss,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Enriched loss,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Enriched loss,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Enriched mark,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Enriched mark,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Enriched mark,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Enriched mark,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Enriched mark,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Enriched mark,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Enriched mark,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Enriched mark,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Enriched mark,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Enriched mark,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Enriched mark,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Enriched mark,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Enriched mark,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Enriched mark,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Enriched mark,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Enriched mark,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Enriched mark,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Enriched mark,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Enriched mark,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Enriched mark,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Enriched mark,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Enriched mark,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Enriched no cost,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Enriched no cost,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Enriched no cost,FDO-201507,2015-07-13,79.38999938964844,79.55645509033204,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Enriched no cost,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Enriched no cost,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Enriched no cost,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Enriched no cost,CB-201601,2016-01-22,127.26000213623047,128.765822,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Enriched no cost,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Enriched no cost,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Enriched no cost,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Enriched no cost,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Enriched no cost,RAI-201707,2017-07-31,65.4000015258789,65.8655,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Enriched no cost,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Enriched no cost,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Enriched no cost,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Enriched no cost,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Enriched no cost,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Enriched no cost,MXIM,2021-09-01,103.13999938964844,105.43680038452148,stock,https://www.sec.gov/Archives/edgar/data/6281/000119312521257596/d218368d8k.htm
+2015,Enriched no cost,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Enriched no cost,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Enriched no cost,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Enriched no cost,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Patient haircut,AGN-201503,2015-03-23,240.22000122070312,230.35213635,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient haircut,CFN-201503,2015-03-23,59.90999984741211,56.99851358237924,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient haircut,KRFT-201507,2015-07-10,88.19000244140625,84.98699913024902,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient haircut,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient haircut,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient haircut,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient haircut,SE-201702,2017-03-03,40.68000030517578,38.644632,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient haircut,LLTC-201703,2017-03-17,65.0,61.94816667102813,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient haircut,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient haircut,FOX-201903,2019-03-26,49.61000061035156,48.006274375150916,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient haircut,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient haircut,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full haircut,CFN-201503,2015-03-23,59.90999984741211,56.99851358237924,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Full haircut,LO-201506,2015-06-18,71.4000015258789,67.87256,mixed,https://www.sec.gov/Archives/edgar/data/1275283/000156459017001245/rai-10k_20161231.htm
+2015,Full haircut,FDO-201507,2015-07-13,79.38999938964844,75.57863233581543,mixed,https://www.sec.gov/Archives/edgar/data/935703/000093570316000127/dltr2016013010k.pdf#page=53
+2015,Full haircut,SIAL-201511,2015-11-24,139.75999450683594,140.0,cash,https://www.sec.gov/Archives/edgar/data/90185/000119312515373327/d99398d8k.htm
+2015,Full haircut,ALTR-201512,2016-01-04,53.959999084472656,54.0,cash,https://www.sec.gov/Archives/edgar/data/768251/000119312515414631/d102231d8k.htm
+2015,Full haircut,CB-201601,2016-01-22,127.26000213623047,122.32753089999999,mixed,https://www.sec.gov/Archives/edgar/data/896159/000119312516517036/d168847dex994.htm
+2015,Full haircut,TWC-201605,2016-05-24,209.55999755859375,200.6649211515808,election,https://ir.charter.com/static-files/f5f2545f-cf31-415e-b31c-b93bca156511#page=3
+2015,Full haircut,ARG-201605,2016-05-27,142.9499969482422,143.0,cash,https://www.airliquide.com/group/press-releases-news/2016-05-23/air-liquide-completes-acquisition-airgas
+2015,Full haircut,GAS-201606,2016-07-08,65.97000122070312,66.0,cash,https://www.sec.gov/Archives/edgar/data/1004155/000119312515378530/d83618d424b5.htm
+2015,Full haircut,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Full haircut,LLTC-201703,2017-03-17,65.0,61.94816667102813,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Full haircut,RAI-201707,2017-07-31,65.4000015258789,62.572224999999996,external_mark,https://www.sec.gov/Archives/edgar/data/1439943/000089924317018997/doc4.xml
+2015,Full haircut,XL-201809,2018-09-18,57.59000015258789,57.6,cash,https://www.sec.gov/Archives/edgar/data/875159/000134100418000167/form8k.htm
+2015,Full haircut,FOXA-201903,2019-03-26,49.689998626708984,48.32927452007711,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Full haircut,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Full haircut,AGN,2020-05-15,193.02000427246094,186.60033125534056,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Full haircut,VAR,2021-04-21,177.07000732421875,177.5,cash,https://www.sec.gov/Archives/edgar/data/203527/000119312521024563/d215007d10ka.htm
+2015,Full haircut,FLIR,2021-05-20,57.34000015258789,55.64654615020751,mixed,https://www.sec.gov/Archives/edgar/data/1094285/000119312521161542/d494339d8k.htm
+2015,Full haircut,ALXN,2021-07-27,182.5,173.58477044999998,external_mark,https://www.sec.gov/Archives/edgar/data/899866/000110465921094624/tm2122733d25_8k.htm
+2015,Full haircut,CERN,2022-06-14,94.91999816894531,95.0,cash,https://www.sec.gov/Archives/edgar/data/1341439/000119312522169835/d290344d8k.htm
+2015,Full haircut,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Full haircut,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2015,Full haircut,HOLX,2026-04-13,76.01000213623047,72.2,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2015,Full haircut,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2015,Patient + filings,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient + filings,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient + filings,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient + filings,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient + filings,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient + filings,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient + filings,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient + filings,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient + filings,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient + filings,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient + filings,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient + filings,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+2015,Patient + filings,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Patient + sources,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient + sources,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient + sources,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient + sources,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient + sources,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient + sources,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient + sources,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient + sources,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient + sources,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient + sources,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+2015,Patient + sources,AGN,2020-05-15,193.02000427246094,196.42140132141114,mixed,https://www.sec.gov/Archives/edgar/data/1551152/000110465920058837/tm2018740d2_8k.htm
+2015,Patient + sources,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+2015,Patient + archives,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+2015,Patient + archives,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+2015,Patient + archives,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+2015,Patient + archives,HSP-201509,2015-09-10,89.94999694824219,90.0,cash,https://investors.pfizer.com/Investors/shareholder-services/investor-faqs/default.aspx
+2015,Patient + archives,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+2015,Patient + archives,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+2015,Patient + archives,SE-201702,2017-03-03,40.68000030517578,40.678560000000004,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+2015,Patient + archives,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+2015,Patient + archives,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+2015,Patient + archives,FOX-201903,2019-03-26,49.61000061035156,50.532920394895704,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+2015,Patient + archives,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+2015,Patient + archives,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1

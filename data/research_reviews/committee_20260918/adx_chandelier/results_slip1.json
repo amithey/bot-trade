@@ -1,0 +1,3904 @@
+{
+  "results": [
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -2.378064337576702,
+      "max_drawdown_pct": -2.6111797337291076,
+      "trades": 20,
+      "win_rate_pct": 15.0,
+      "profit_factor": 0.1002934183501064,
+      "fees": 89.83762349241515,
+      "net_pnl": -237.80643375766857,
+      "time_in_market_pct": 12.005430566330489,
+      "mean_hold_minutes": 156.0,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 20,
+        "Trend playbook": 14,
+        "Committee quorum": 17,
+        "Costs versus movement": 29,
+        "Trend confirmation": 14,
+        "Momentum confirmation": 12,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 12:35:00+00:00",
+          "exit_time": "2026-09-01 14:05:00+00:00",
+          "side": "SHORT",
+          "entry": 77799.03325576973,
+          "exit": 78189.78076522445,
+          "pnl": -15.955813781800295,
+          "reason": "Exit signal cuts a weakening trade at -0.45%"
+        },
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 18:55:00+00:00",
+          "side": "SHORT",
+          "entry": 77452.19234046456,
+          "exit": 76953.78244329369,
+          "pnl": 10.066894037788863,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-02 01:30:00+00:00",
+          "exit_time": "2026-09-02 03:05:00+00:00",
+          "side": "SHORT",
+          "entry": 77049.6035575161,
+          "exit": 77478.93009616599,
+          "pnl": -17.19550250726661,
+          "reason": "Exit signal cuts a weakening trade at -0.51%"
+        },
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 12:00:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76793.770292761,
+          "pnl": -16.949702275745494,
+          "reason": "Exit signal cuts a weakening trade at -0.50%"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-04 00:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81180.73504670535,
+          "pnl": -9.176854551130553,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-04 10:05:00+00:00",
+          "exit_time": "2026-09-04 12:30:00+00:00",
+          "side": "LONG",
+          "entry": 81152.39895306867,
+          "exit": 80462.59103712438,
+          "pnl": -23.701629412796585,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 09:50:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78811.76741919143,
+          "pnl": -16.5460187016438,
+          "reason": "Exit signal cuts a weakening trade at -0.48%"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 15:15:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78668.4813672916,
+          "pnl": -15.997619986831866,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-10 02:50:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78326.60243876447,
+          "pnl": -12.233567512172893,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-10 16:10:00+00:00",
+          "exit_time": "2026-09-10 17:25:00+00:00",
+          "side": "SHORT",
+          "entry": 76832.98316440535,
+          "exit": 77297.46843474361,
+          "pnl": -18.06077837730067,
+          "reason": "Exit signal cuts a weakening trade at -0.55%"
+        },
+        {
+          "entry_time": "2026-09-11 03:25:00+00:00",
+          "exit_time": "2026-09-11 04:30:00+00:00",
+          "side": "SHORT",
+          "entry": 76708.91691725116,
+          "exit": 77191.66983055942,
+          "pnl": -18.589099702515966,
+          "reason": "Exit signal cuts a weakening trade at -0.58%"
+        },
+        {
+          "entry_time": "2026-09-11 20:50:00+00:00",
+          "exit_time": "2026-09-12 02:50:00+00:00",
+          "side": "SHORT",
+          "entry": 77216.03980731893,
+          "exit": 77296.69591800944,
+          "pnl": -6.808224700040672,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 08:00:00+00:00",
+          "exit_time": "2026-09-14 13:10:00+00:00",
+          "side": "LONG",
+          "entry": 77898.33177039828,
+          "exit": 77499.25148515191,
+          "pnl": -15.903470278222294,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 19:40:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 78932.03684008433,
+          "pnl": 7.56413182140842,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-14 20:15:00+00:00",
+          "exit_time": "2026-09-14 21:40:00+00:00",
+          "side": "LONG",
+          "entry": 79227.50919861962,
+          "exit": 78773.54589994373,
+          "pnl": -17.239752191519305,
+          "reason": "Exit signal cuts a weakening trade at -0.52%"
+        },
+        {
+          "entry_time": "2026-09-15 13:35:00+00:00",
+          "exit_time": "2026-09-15 14:00:00+00:00",
+          "side": "SHORT",
+          "entry": 76693.28332559585,
+          "exit": 76606.85031134341,
+          "pnl": -1.9425904100267228,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-16 01:40:00+00:00",
+          "exit_time": "2026-09-16 02:30:00+00:00",
+          "side": "SHORT",
+          "entry": 75464.60233345594,
+          "exit": 75936.65668744812,
+          "pnl": -18.40201624759296,
+          "reason": "Exit signal cuts a weakening trade at -0.57%"
+        },
+        {
+          "entry_time": "2026-09-16 14:50:00+00:00",
+          "exit_time": "2026-09-16 16:20:00+00:00",
+          "side": "SHORT",
+          "entry": 75461.77644853914,
+          "exit": 75862.63435531635,
+          "pnl": -16.263791769955304,
+          "reason": "Exit signal cuts a weakening trade at -0.48%"
+        },
+        {
+          "entry_time": "2026-09-16 17:10:00+00:00",
+          "exit_time": "2026-09-16 18:05:00+00:00",
+          "side": "SHORT",
+          "entry": 75580.26516337428,
+          "exit": 76223.52528745793,
+          "pnl": -23.349110691473378,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77995.0927625872,
+          "pnl": 8.878083481169558,
+          "reason": "profit protection"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.5448451057751491,
+      "max_drawdown_pct": -0.762031519244577,
+      "trades": 7,
+      "win_rate_pct": 28.571428571428573,
+      "profit_factor": 0.23449905692735348,
+      "fees": 31.72047061886852,
+      "net_pnl": -54.48451057751443,
+      "time_in_market_pct": 6.089992242048099,
+      "mean_hold_minutes": 229.28571428571428,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 24,
+        "ADX": 15,
+        "Trend playbook": 15,
+        "Committee quorum": 19,
+        "Costs versus movement": 29,
+        "Trend confirmation": 16,
+        "Momentum confirmation": 14
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 12:00:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76793.770292761,
+          "pnl": -16.988920216532666,
+          "reason": "Exit signal cuts a weakening trade at -0.50%"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-04 00:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81180.73504670535,
+          "pnl": -9.198087805411,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 09:50:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78811.76741919143,
+          "pnl": -16.6238988117622,
+          "reason": "Exit signal cuts a weakening trade at -0.48%"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 15:15:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78668.4813672916,
+          "pnl": -16.072918850484374,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-10 02:50:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78326.60243876447,
+          "pnl": -12.2911494357866,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 19:40:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 78932.03684008433,
+          "pnl": 7.645661632213919,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77995.0927625872,
+          "pnl": 9.044802910248496,
+          "reason": "profit protection"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -1.4840240512382086,
+      "max_drawdown_pct": -1.6146692652233452,
+      "trades": 20,
+      "win_rate_pct": 20.0,
+      "profit_factor": 0.14753958694700883,
+      "fees": 90.23660810123248,
+      "net_pnl": -148.40240512382792,
+      "time_in_market_pct": 5.3529868114817685,
+      "mean_hold_minutes": 65.75,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 25,
+        "Trend playbook": 16,
+        "Committee quorum": 22,
+        "Trend confirmation": 17,
+        "Costs versus movement": 29,
+        "Momentum confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 12:35:00+00:00",
+          "exit_time": "2026-09-01 12:45:00+00:00",
+          "side": "SHORT",
+          "entry": 77799.03325576973,
+          "exit": 78086.26320106411,
+          "pnl": -12.931762492589968,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 18:50:00+00:00",
+          "side": "SHORT",
+          "entry": 77452.19234046456,
+          "exit": 76921.64514509753,
+          "pnl": 11.01163124730058,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 01:30:00+00:00",
+          "exit_time": "2026-09-02 02:00:00+00:00",
+          "side": "SHORT",
+          "entry": 77049.6035575161,
+          "exit": 77038.90750930485,
+          "pnl": -4.224823478521925,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 10:55:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76643.25642250026,
+          "pnl": -12.502815904145077,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-03 22:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81289.07874867841,
+          "pnl": -6.182281242782354,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-04 10:05:00+00:00",
+          "exit_time": "2026-09-04 10:05:00+00:00",
+          "side": "LONG",
+          "entry": 81152.39895306867,
+          "exit": 80888.00993886453,
+          "pnl": -11.899886567148359,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:40:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78557.3311021816,
+          "pnl": -9.257011278204288,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 13:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78508.13932923338,
+          "pnl": -11.432700318976238,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-09 23:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78106.6194768969,
+          "pnl": -5.924682128880768,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-10 16:10:00+00:00",
+          "exit_time": "2026-09-10 16:45:00+00:00",
+          "side": "SHORT",
+          "entry": 76832.98316440535,
+          "exit": 77224.78266024071,
+          "pnl": -16.02420017701327,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-11 03:25:00+00:00",
+          "exit_time": "2026-09-11 04:05:00+00:00",
+          "side": "SHORT",
+          "entry": 76708.91691725116,
+          "exit": 76993.6952117529,
+          "pnl": -12.876006437488,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-11 20:50:00+00:00",
+          "exit_time": "2026-09-11 21:05:00+00:00",
+          "side": "SHORT",
+          "entry": 77216.03980731893,
+          "exit": 77387.074474099,
+          "pnl": -9.486790499909066,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 08:00:00+00:00",
+          "exit_time": "2026-09-14 09:15:00+00:00",
+          "side": "LONG",
+          "entry": 77898.33177039828,
+          "exit": 77599.64209391653,
+          "pnl": -13.10562728827254,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 20:50:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 79152.483921163,
+          "pnl": 13.904306956846423,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 13:35:00+00:00",
+          "exit_time": "2026-09-15 13:40:00+00:00",
+          "side": "SHORT",
+          "entry": 76693.28332559585,
+          "exit": 76521.22797409754,
+          "pnl": 0.5521401014791549,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 01:40:00+00:00",
+          "exit_time": "2026-09-16 02:15:00+00:00",
+          "side": "SHORT",
+          "entry": 75464.60233345594,
+          "exit": 75806.45724441168,
+          "pnl": -14.686163093055091,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 14:50:00+00:00",
+          "exit_time": "2026-09-16 15:45:00+00:00",
+          "side": "SHORT",
+          "entry": 75461.77644853914,
+          "exit": 75808.44771836961,
+          "pnl": -14.803990369740822,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 17:10:00+00:00",
+          "exit_time": "2026-09-16 17:55:00+00:00",
+          "side": "SHORT",
+          "entry": 75580.26516337428,
+          "exit": 75691.2071427587,
+          "pnl": -7.774194400709053,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 06:55:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77303.61431680602,
+          "pnl": -10.97421587994913,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 08:20:00+00:00",
+          "exit_time": "2026-09-18 09:30:00+00:00",
+          "side": "LONG",
+          "entry": 77835.08087545824,
+          "exit": 77998.45464100987,
+          "pnl": 0.21666812793189427,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.42230601244469534,
+      "max_drawdown_pct": -0.5040040195753548,
+      "trades": 8,
+      "win_rate_pct": 25.0,
+      "profit_factor": 0.2519153925230025,
+      "fees": 36.26038270479147,
+      "net_pnl": -42.23060124446939,
+      "time_in_market_pct": 3.5298681148176883,
+      "mean_hold_minutes": 113.125,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 26,
+        "ADX": 14,
+        "Trend playbook": 16,
+        "Committee quorum": 22,
+        "Trend confirmation": 17,
+        "Costs versus movement": 29,
+        "Momentum confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 10:55:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76643.25642250026,
+          "pnl": -12.51050355193495,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-03 22:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81289.07874867841,
+          "pnl": -6.1860825625087905,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:40:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78557.3311021816,
+          "pnl": -9.273766313931558,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 13:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78508.13932923338,
+          "pnl": -11.453393315511159,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-09 23:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78106.6194768969,
+          "pnl": -5.935405704531568,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 20:50:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 79152.483921163,
+          "pnl": 14.00203328921008,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 06:55:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77303.61431680602,
+          "pnl": -11.092486270605523,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 08:20:00+00:00",
+          "exit_time": "2026-09-18 09:30:00+00:00",
+          "side": "LONG",
+          "entry": 77835.08087545824,
+          "exit": 77998.45464100987,
+          "pnl": 0.2190031853440706,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.4618078954763405,
+      "max_drawdown_pct": -0.7223584288981288,
+      "trades": 10,
+      "win_rate_pct": 30.0,
+      "profit_factor": 0.3536001281296159,
+      "fees": 45.352006505040755,
+      "net_pnl": -46.18078954763105,
+      "time_in_market_pct": 4.034134988363072,
+      "mean_hold_minutes": 102.5,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 26,
+        "ADX": 12,
+        "Trend playbook": 16,
+        "Committee quorum": 22,
+        "Trend confirmation": 17,
+        "Costs versus movement": 29,
+        "Momentum confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 18:50:00+00:00",
+          "side": "SHORT",
+          "entry": 77452.19234046456,
+          "exit": 76921.64514509753,
+          "pnl": 11.025889665943527,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 10:55:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76643.25642250026,
+          "pnl": -12.524297495117851,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-03 22:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81289.07874867841,
+          "pnl": -6.192903268888655,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:40:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78557.3311021816,
+          "pnl": -9.283991466348075,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 13:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78508.13932923338,
+          "pnl": -11.46602170061091,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-09 23:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78106.6194768969,
+          "pnl": -5.941950017373646,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 20:50:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 79152.483921163,
+          "pnl": 14.01747177662465,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 14:50:00+00:00",
+          "exit_time": "2026-09-16 15:45:00+00:00",
+          "side": "SHORT",
+          "entry": 75461.77644853914,
+          "exit": 75808.44771836961,
+          "pnl": -14.945817403112427,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 06:55:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77303.61431680602,
+          "pnl": -11.088085946821701,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 08:20:00+00:00",
+          "exit_time": "2026-09-18 09:30:00+00:00",
+          "side": "LONG",
+          "entry": 77835.08087545824,
+          "exit": 77998.45464100987,
+          "pnl": 0.21891630807402596,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.42230601244469534,
+      "max_drawdown_pct": -0.5040040195753548,
+      "trades": 8,
+      "win_rate_pct": 25.0,
+      "profit_factor": 0.2519153925230025,
+      "fees": 36.26038270479147,
+      "net_pnl": -42.23060124446939,
+      "time_in_market_pct": 3.5298681148176883,
+      "mean_hold_minutes": 113.125,
+      "buy_hold_pct": 2.0788011852137744,
+      "blocked": {
+        "Hourly confirmation": 17,
+        "Volume confirmation": 26,
+        "ADX": 14,
+        "Trend playbook": 16,
+        "Committee quorum": 22,
+        "Trend confirmation": 17,
+        "Costs versus movement": 29,
+        "Momentum confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-02 10:50:00+00:00",
+          "exit_time": "2026-09-02 10:55:00+00:00",
+          "side": "SHORT",
+          "entry": 76375.39254668761,
+          "exit": 76643.25642250026,
+          "pnl": -12.51050355193495,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 18:10:00+00:00",
+          "exit_time": "2026-09-03 22:10:00+00:00",
+          "side": "LONG",
+          "entry": 81348.43184213342,
+          "exit": 81289.07874867841,
+          "pnl": -6.1860825625087905,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:40:00+00:00",
+          "side": "SHORT",
+          "entry": 78393.47988493252,
+          "exit": 78557.3311021816,
+          "pnl": -9.273766313931558,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 12:45:00+00:00",
+          "exit_time": "2026-09-08 13:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78269.02884102661,
+          "exit": 78508.13932923338,
+          "pnl": -11.453393315511159,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 20:50:00+00:00",
+          "exit_time": "2026-09-09 23:00:00+00:00",
+          "side": "SHORT",
+          "entry": 78057.91976044259,
+          "exit": 78106.6194768969,
+          "pnl": -5.935405704531568,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 15:35:00+00:00",
+          "exit_time": "2026-09-14 20:50:00+00:00",
+          "side": "LONG",
+          "entry": 78508.17851368817,
+          "exit": 79152.483921163,
+          "pnl": 14.00203328921008,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 06:55:00+00:00",
+          "side": "LONG",
+          "entry": 77528.7446040116,
+          "exit": 77303.61431680602,
+          "pnl": -11.092486270605523,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 08:20:00+00:00",
+          "exit_time": "2026-09-18 09:30:00+00:00",
+          "side": "LONG",
+          "entry": 77835.08087545824,
+          "exit": 77998.45464100987,
+          "pnl": 0.2190031853440706,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "BTC-USD",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "38e3c4071e64438210dcf4035293f2e0d902b39bcf5f5391349d33541815426a"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.6767546378121159,
+      "max_drawdown_pct": -1.4594938939530233,
+      "trades": 15,
+      "win_rate_pct": 46.666666666666664,
+      "profit_factor": 0.5428846016833999,
+      "fees": 67.92691612087609,
+      "net_pnl": -67.6754637812139,
+      "time_in_market_pct": 5.100853374709077,
+      "mean_hold_minutes": 87.0,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 32,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 22,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "Costs versus movement": 8,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 19:00:00+00:00",
+          "side": "SHORT",
+          "entry": 2431.0093065829387,
+          "exit": 2413.649745526487,
+          "pnl": 11.684685266122555,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-02 01:30:00+00:00",
+          "exit_time": "2026-09-02 02:00:00+00:00",
+          "side": "SHORT",
+          "entry": 2406.5243142775885,
+          "exit": 2399.943323936111,
+          "pnl": 1.675946615324504,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-05 20:25:00+00:00",
+          "exit_time": "2026-09-06 02:25:00+00:00",
+          "side": "LONG",
+          "entry": 2479.4094424908676,
+          "exit": 2500.876111124461,
+          "pnl": 15.117251632398133,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-06 12:55:00+00:00",
+          "exit_time": "2026-09-06 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 2503.4389060615013,
+          "exit": 2490.5457858007267,
+          "pnl": -16.271890916217167,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 01:10:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2503.5616268046606,
+          "pnl": -19.663670488664412,
+          "reason": "Exit signal cuts a weakening trade at -0.62%"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 14:25:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2482.6354226365834,
+          "pnl": -22.763462084344205,
+          "reason": "Exit signal cuts a weakening trade at -0.75%"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2480.4101977888154,
+          "pnl": -16.782986204150017,
+          "reason": "Exit signal cuts a weakening trade at -0.49%"
+        },
+        {
+          "entry_time": "2026-09-08 13:10:00+00:00",
+          "exit_time": "2026-09-08 14:00:00+00:00",
+          "side": "SHORT",
+          "entry": 2469.8642038138923,
+          "exit": 2459.6052675408796,
+          "pnl": 4.8762129192376475,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-11 02:55:00+00:00",
+          "exit_time": "2026-09-11 04:25:00+00:00",
+          "side": "SHORT",
+          "entry": 2444.686221634287,
+          "exit": 2456.9778793339688,
+          "pnl": -15.900300270654473,
+          "reason": "Exit signal cuts a weakening trade at -0.45%"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 14:10:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2484.8219968736385,
+          "pnl": -17.068342692844404,
+          "reason": "Exit signal cuts a weakening trade at -0.50%"
+        },
+        {
+          "entry_time": "2026-09-14 15:25:00+00:00",
+          "exit_time": "2026-09-14 16:15:00+00:00",
+          "side": "SHORT",
+          "entry": 2501.056175900327,
+          "exit": 2522.344119302216,
+          "pnl": -23.685238992659723,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:20:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2592.964839714542,
+          "pnl": 39.23624963348149,
+          "reason": "target"
+        },
+        {
+          "entry_time": "2026-09-16 01:35:00+00:00",
+          "exit_time": "2026-09-16 02:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2394.7685080317765,
+          "exit": 2406.855997450828,
+          "pnl": -15.91307810829814,
+          "reason": "Exit signal cuts a weakening trade at -0.45%"
+        },
+        {
+          "entry_time": "2026-09-16 17:00:00+00:00",
+          "exit_time": "2026-09-16 17:55:00+00:00",
+          "side": "SHORT",
+          "entry": 2388.138823984359,
+          "exit": 2378.916429803846,
+          "pnl": 4.2017690715233105,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 08:30:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2494.2061543582854,
+          "pnl": 3.581390838530999,
+          "reason": "profit protection"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.3328486244129403,
+      "max_drawdown_pct": -0.8582181335654915,
+      "trades": 6,
+      "win_rate_pct": 33.333333333333336,
+      "profit_factor": 0.5632158455930277,
+      "fees": 27.178202638557043,
+      "net_pnl": -33.284862441294486,
+      "time_in_market_pct": 1.9588828549262995,
+      "mean_hold_minutes": 83.33333333333333,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 33,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 23,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "ADX": 13,
+        "Costs versus movement": 8,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 01:10:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2503.5616268046606,
+          "pnl": -19.639698287472758,
+          "reason": "Exit signal cuts a weakening trade at -0.62%"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 14:25:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2482.6354226365834,
+          "pnl": -22.735710892458687,
+          "reason": "Exit signal cuts a weakening trade at -0.75%"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2480.4101977888154,
+          "pnl": -16.762525877472218,
+          "reason": "Exit signal cuts a weakening trade at -0.49%"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 14:10:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2484.8219968736385,
+          "pnl": -17.066437526775335,
+          "reason": "Exit signal cuts a weakening trade at -0.50%"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:20:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2592.964839714542,
+          "pnl": 39.32571876466905,
+          "reason": "target"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 08:30:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2494.2061543582854,
+          "pnl": 3.593791378215461,
+          "reason": "profit protection"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.2861041722202362,
+      "max_drawdown_pct": -1.0737529057594952,
+      "trades": 16,
+      "win_rate_pct": 31.25,
+      "profit_factor": 0.7347278670804256,
+      "fees": 72.54735476272816,
+      "net_pnl": -28.610417222021674,
+      "time_in_market_pct": 3.859581070597362,
+      "mean_hold_minutes": 57.1875,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 32,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 22,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "Costs versus movement": 8
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 18:50:00+00:00",
+          "side": "SHORT",
+          "entry": 2431.0093065829387,
+          "exit": 2404.9899863273495,
+          "pnl": 19.778056452561877,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 01:30:00+00:00",
+          "exit_time": "2026-09-02 01:55:00+00:00",
+          "side": "SHORT",
+          "entry": 2406.5243142775885,
+          "exit": 2399.94776397032,
+          "pnl": 1.6731004644554952,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-05 20:25:00+00:00",
+          "exit_time": "2026-09-05 22:20:00+00:00",
+          "side": "LONG",
+          "entry": 2479.4094424908676,
+          "exit": 2482.6048315174667,
+          "pnl": -1.621222582380974,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-06 12:55:00+00:00",
+          "exit_time": "2026-09-06 13:00:00+00:00",
+          "side": "LONG",
+          "entry": 2503.4389060615013,
+          "exit": 2495.745498809954,
+          "pnl": -11.536487675901022,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 00:00:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2510.661593226826,
+          "pnl": -13.262148406466338,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 00:40:00+00:00",
+          "exit_time": "2026-09-07 00:55:00+00:00",
+          "side": "LONG",
+          "entry": 2516.0626786758253,
+          "exit": 2509.6844537480333,
+          "pnl": -10.282274206547132,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 13:55:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2499.8271736069396,
+          "pnl": -7.189171055716268,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:20:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2475.6646934785485,
+          "pnl": -12.434850793933297,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 13:10:00+00:00",
+          "exit_time": "2026-09-08 13:55:00+00:00",
+          "side": "SHORT",
+          "entry": 2469.8642038138923,
+          "exit": 2455.415579442988,
+          "pnl": 8.72403351328745,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-11 02:55:00+00:00",
+          "exit_time": "2026-09-11 04:05:00+00:00",
+          "side": "SHORT",
+          "entry": 2444.686221634287,
+          "exit": 2451.3804618484746,
+          "pnl": -10.735856972045292,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 13:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2473.7820331094904,
+          "pnl": -6.987209283311649,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 15:25:00+00:00",
+          "exit_time": "2026-09-14 16:15:00+00:00",
+          "side": "SHORT",
+          "entry": 2501.056175900327,
+          "exit": 2515.447736043292,
+          "pnl": -17.52592920247039,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:20:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2592.964839714542,
+          "pnl": 39.38438524647817,
+          "reason": "target"
+        },
+        {
+          "entry_time": "2026-09-16 01:35:00+00:00",
+          "exit_time": "2026-09-16 02:30:00+00:00",
+          "side": "SHORT",
+          "entry": 2394.7685080317765,
+          "exit": 2402.6938134544075,
+          "pnl": -12.03276708761905,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 17:00:00+00:00",
+          "exit_time": "2026-09-16 17:55:00+00:00",
+          "side": "SHORT",
+          "entry": 2388.138823984359,
+          "exit": 2387.8454896704807,
+          "pnl": -4.245165178178077,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2500.906643393598,
+          "pnl": 9.683089545764823,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.009764741556739231,
+      "max_drawdown_pct": -0.5975822589029067,
+      "trades": 7,
+      "win_rate_pct": 28.571428571428573,
+      "profit_factor": 0.9805155266548817,
+      "fees": 31.75418509930997,
+      "net_pnl": -0.9764741556784884,
+      "time_in_market_pct": 1.803723816912335,
+      "mean_hold_minutes": 61.42857142857143,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 33,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 23,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "ADX": 13,
+        "Costs versus movement": 8
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 00:00:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2510.661593226826,
+          "pnl": -13.251158628740946,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 00:40:00+00:00",
+          "exit_time": "2026-09-07 00:55:00+00:00",
+          "side": "LONG",
+          "entry": 2516.0626786758253,
+          "exit": 2509.6844537480333,
+          "pnl": -10.273753723697885,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 13:55:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2499.8271736069396,
+          "pnl": -7.183213695753867,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:20:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2475.6646934785485,
+          "pnl": -12.42454656251578,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 13:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2473.7820331094904,
+          "pnl": -6.9828290188563376,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:20:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2592.964839714542,
+          "pnl": 39.429102957629915,
+          "reason": "target"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2500.906643393598,
+          "pnl": 9.709924516256415,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": 0.17178857386386248,
+      "max_drawdown_pct": -0.7816049701646177,
+      "trades": 9,
+      "win_rate_pct": 33.333333333333336,
+      "profit_factor": 1.3314625317048128,
+      "fees": 40.87988289463173,
+      "net_pnl": 17.17885738638546,
+      "time_in_market_pct": 2.540729247478666,
+      "mean_hold_minutes": 67.77777777777777,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 33,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 23,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "ADX": 11,
+        "Costs versus movement": 8
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-01 17:45:00+00:00",
+          "exit_time": "2026-09-01 18:50:00+00:00",
+          "side": "SHORT",
+          "entry": 2431.0093065829387,
+          "exit": 2404.9899863273495,
+          "pnl": 19.778056452561877,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-05 20:25:00+00:00",
+          "exit_time": "2026-09-05 22:20:00+00:00",
+          "side": "LONG",
+          "entry": 2479.4094424908676,
+          "exit": 2482.6048315174667,
+          "pnl": -1.6209519161657635,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 00:00:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2510.661593226826,
+          "pnl": -13.275218895985986,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 00:40:00+00:00",
+          "exit_time": "2026-09-07 00:55:00+00:00",
+          "side": "LONG",
+          "entry": 2516.0626786758253,
+          "exit": 2509.6844537480333,
+          "pnl": -10.29240788573212,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 13:55:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2499.8271736069396,
+          "pnl": -7.196256331951973,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:20:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2475.6646934785485,
+          "pnl": -12.44710594159107,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 13:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2473.7820331094904,
+          "pnl": -6.995507814501852,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:20:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2592.964839714542,
+          "pnl": 39.50069479204772,
+          "reason": "target"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2500.906643393598,
+          "pnl": 9.72755492770463,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-31 18:40:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.05039781760020068,
+      "max_drawdown_pct": -0.5975822589029067,
+      "trades": 7,
+      "win_rate_pct": 28.571428571428573,
+      "profit_factor": 0.8994366693707991,
+      "fees": 31.748273155035587,
+      "net_pnl": -5.039781760022176,
+      "time_in_market_pct": 1.8425135764158262,
+      "mean_hold_minutes": 62.857142857142854,
+      "buy_hold_pct": 4.387317328841944,
+      "blocked": {
+        "Trend playbook": 22,
+        "Committee quorum": 33,
+        "Trend confirmation": 21,
+        "Momentum confirmation": 23,
+        "Volume confirmation": 32,
+        "Hourly confirmation": 29,
+        "ADX": 13,
+        "Costs versus movement": 8
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-06 23:35:00+00:00",
+          "exit_time": "2026-09-07 00:00:00+00:00",
+          "side": "LONG",
+          "entry": 2520.342667712876,
+          "exit": 2510.661593226826,
+          "pnl": -13.251158628740946,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 00:40:00+00:00",
+          "exit_time": "2026-09-07 00:55:00+00:00",
+          "side": "LONG",
+          "entry": 2516.0626786758253,
+          "exit": 2509.6844537480333,
+          "pnl": -10.273753723697885,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-07 13:55:00+00:00",
+          "exit_time": "2026-09-07 13:55:00+00:00",
+          "side": "LONG",
+          "entry": 2502.7614953002676,
+          "exit": 2499.8271736069396,
+          "pnl": -7.183213695753867,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 06:20:00+00:00",
+          "exit_time": "2026-09-08 07:20:00+00:00",
+          "side": "SHORT",
+          "entry": 2467.0633993864017,
+          "exit": 2475.6646934785485,
+          "pnl": -12.42454656251578,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-13 13:20:00+00:00",
+          "exit_time": "2026-09-13 13:35:00+00:00",
+          "side": "SHORT",
+          "entry": 2471.094963614173,
+          "exit": 2473.7820331094904,
+          "pnl": -6.9828290188563376,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 18:35:00+00:00",
+          "exit_time": "2026-09-14 20:30:00+00:00",
+          "side": "LONG",
+          "entry": 2543.417708308423,
+          "exit": 2588.3880235389765,
+          "pnl": 35.36974117959842,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-18 06:05:00+00:00",
+          "exit_time": "2026-09-18 09:35:00+00:00",
+          "side": "LONG",
+          "entry": 2485.2770127884055,
+          "exit": 2500.906643393598,
+          "pnl": 9.70597868994422,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "ETH-USD",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "2af2c3a89b4436df3ca2e274dc794d8e38ded721878d5bd686138f909200fa20"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -1.4277025712111535,
+      "max_drawdown_pct": -2.2947978964135807,
+      "trades": 20,
+      "win_rate_pct": 25.0,
+      "profit_factor": 0.5530241288995456,
+      "fees": 90.18015014055287,
+      "net_pnl": -142.77025712111168,
+      "time_in_market_pct": 21.177315147164393,
+      "mean_hold_minutes": 440.5,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "Committee quorum": 13,
+        "Trend confirmation": 8,
+        "Momentum confirmation": 8,
+        "Volume confirmation": 11,
+        "Trend playbook": 13,
+        "Re-entry cooldown": 4
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 14:35:00+00:00",
+          "exit_time": "2026-08-25 18:10:00+00:00",
+          "side": "LONG",
+          "entry": 564.397525070231,
+          "exit": 559.599678047638,
+          "pnl": -23.798721360900377,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-08-25 19:35:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 567.6162810071404,
+          "exit": 590.1389789504408,
+          "pnl": 85.25095082347532,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-26 18:45:00+00:00",
+          "exit_time": "2026-08-26 19:30:00+00:00",
+          "side": "LONG",
+          "entry": 579.829122501955,
+          "exit": 576.7073560332713,
+          "pnl": -16.845515995045073,
+          "reason": "Exit signal cuts a weakening trade at -0.49%"
+        },
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:00:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 584.5039879830084,
+          "pnl": 8.658916523183215,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-08-31 19:45:00+00:00",
+          "exit_time": "2026-09-01 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 573.3598930686429,
+          "exit": 557.5171411315648,
+          "pnl": -67.5525641917655,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-01 17:55:00+00:00",
+          "exit_time": "2026-09-01 18:40:00+00:00",
+          "side": "LONG",
+          "entry": 582.9963913861549,
+          "exit": 578.3356588742073,
+          "pnl": -22.623408735957454,
+          "reason": "Exit signal cuts a weakening trade at -0.75%"
+        },
+        {
+          "entry_time": "2026-09-02 16:50:00+00:00",
+          "exit_time": "2026-09-02 18:50:00+00:00",
+          "side": "LONG",
+          "entry": 594.2317291468315,
+          "exit": 591.1506272701131,
+          "pnl": -16.230175641388286,
+          "reason": "Exit signal cuts a weakening trade at -0.47%"
+        },
+        {
+          "entry_time": "2026-09-02 19:50:00+00:00",
+          "exit_time": "2026-09-03 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 594.2612301937793,
+          "exit": 604.1832865301219,
+          "pnl": 33.13537807157704,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-03 18:35:00+00:00",
+          "exit_time": "2026-09-03 19:50:00+00:00",
+          "side": "LONG",
+          "entry": 614.9703912397395,
+          "exit": 611.7607917171953,
+          "pnl": -16.343768841857134,
+          "reason": "Exit signal cuts a weakening trade at -0.47%"
+        },
+        {
+          "entry_time": "2026-09-04 16:20:00+00:00",
+          "exit_time": "2026-09-04 17:00:00+00:00",
+          "side": "LONG",
+          "entry": 613.8716248615344,
+          "exit": 610.2958606509277,
+          "pnl": -17.676708553168837,
+          "reason": "Exit signal cuts a weakening trade at -0.53%"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:30:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 614.6128203109134,
+          "pnl": -23.678859883028117,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-08 17:05:00+00:00",
+          "exit_time": "2026-09-08 18:50:00+00:00",
+          "side": "LONG",
+          "entry": 618.2633462085788,
+          "exit": 614.3492274038407,
+          "pnl": -18.74399997058474,
+          "reason": "Exit signal cuts a weakening trade at -0.58%"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 653.2674545153409,
+          "pnl": -3.411936768077349,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-11 15:40:00+00:00",
+          "exit_time": "2026-09-11 16:15:00+00:00",
+          "side": "LONG",
+          "entry": 653.8134863396436,
+          "exit": 650.4636218349856,
+          "pnl": -15.98302848548392,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-15 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 658.9662321052481,
+          "pnl": -20.519908938934297,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-15 18:05:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 669.0394066111303,
+          "exit": 679.4054617378628,
+          "pnl": 30.16687621094812,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-16 15:50:00+00:00",
+          "exit_time": "2026-09-16 16:25:00+00:00",
+          "side": "LONG",
+          "entry": 679.3453130297688,
+          "exit": 675.6406988238049,
+          "pnl": -16.717148457547044,
+          "reason": "Exit signal cuts a weakening trade at -0.49%"
+        },
+        {
+          "entry_time": "2026-09-16 18:40:00+00:00",
+          "exit_time": "2026-09-16 19:10:00+00:00",
+          "side": "LONG",
+          "entry": 681.6165724791416,
+          "exit": 675.8185771390296,
+          "pnl": -23.522738850360298,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-17 15:55:00+00:00",
+          "exit_time": "2026-09-17 18:15:00+00:00",
+          "side": "LONG",
+          "entry": 679.6664367172981,
+          "exit": 676.2278430950012,
+          "pnl": -15.765305537018353,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        },
+        {
+          "entry_time": "2026-09-17 19:35:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 679.1979884181886,
+          "exit": 686.4730404024046,
+          "pnl": 19.43141146082138,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "META",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.1868391060354968,
+      "max_drawdown_pct": -0.7350353341542881,
+      "trades": 5,
+      "win_rate_pct": 40.0,
+      "profit_factor": 0.6106676835294719,
+      "fees": 22.654264962692988,
+      "net_pnl": -18.683910603551606,
+      "time_in_market_pct": 6.389088298636037,
+      "mean_hold_minutes": 718.0,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "ADX": 22,
+        "Committee quorum": 19,
+        "Momentum confirmation": 12,
+        "Volume confirmation": 16,
+        "Trend confirmation": 11,
+        "Trend playbook": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:00:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 584.5039879830084,
+          "pnl": 8.620463468792245,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:30:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 614.6128203109134,
+          "pnl": -23.82800442392561,
+          "reason": "hard stop"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 653.2674545153409,
+          "pnl": -3.4399256101325957,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-15 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 658.9662321052481,
+          "pnl": -20.72169171871494,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-15 19:05:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 671.9054600780406,
+          "exit": 679.4054617378628,
+          "pnl": 20.68524768042929,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "META",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.8947525937406664,
+      "max_drawdown_pct": -1.853201801850457,
+      "trades": 20,
+      "win_rate_pct": 15.0,
+      "profit_factor": 0.5986729977433943,
+      "fees": 90.46293404359146,
+      "net_pnl": -89.4752593740725,
+      "time_in_market_pct": 19.382627422828428,
+      "mean_hold_minutes": 273.5,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "Committee quorum": 18,
+        "Momentum confirmation": 12,
+        "Volume confirmation": 16,
+        "Re-entry cooldown": 5,
+        "Trend confirmation": 11,
+        "Trend playbook": 15
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 14:35:00+00:00",
+          "exit_time": "2026-08-25 15:00:00+00:00",
+          "side": "LONG",
+          "entry": 564.397525070231,
+          "exit": 563.6448999680433,
+          "pnl": -7.558031036787696,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-25 16:40:00+00:00",
+          "exit_time": "2026-08-25 17:50:00+00:00",
+          "side": "LONG",
+          "entry": 567.0870684049618,
+          "exit": 564.0930945358415,
+          "pnl": -16.496748467879577,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-25 19:35:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 567.6162810071404,
+          "exit": 590.1389789504408,
+          "pnl": 85.2487626959895,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-26 18:45:00+00:00",
+          "exit_time": "2026-08-26 19:35:00+00:00",
+          "side": "LONG",
+          "entry": 579.829122501955,
+          "exit": 575.8617880335241,
+          "pnl": -20.17103322872872,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 581.9001853780221,
+          "pnl": -1.5316761797460612,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-31 19:45:00+00:00",
+          "exit_time": "2026-08-31 19:45:00+00:00",
+          "side": "LONG",
+          "entry": 573.3598930686429,
+          "exit": 572.6080907386124,
+          "pnl": -7.542500225647929,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-01 17:55:00+00:00",
+          "exit_time": "2026-09-01 18:35:00+00:00",
+          "side": "LONG",
+          "entry": 582.9963913861549,
+          "exit": 579.5691015590752,
+          "pnl": -17.91786433705924,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 16:50:00+00:00",
+          "exit_time": "2026-09-02 17:10:00+00:00",
+          "side": "LONG",
+          "entry": 594.2317291468315,
+          "exit": 591.7095320741396,
+          "pnl": -14.178291175697945,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 19:50:00+00:00",
+          "exit_time": "2026-09-02 19:50:00+00:00",
+          "side": "LONG",
+          "entry": 594.2612301937793,
+          "exit": 591.9905048835666,
+          "pnl": -13.20078355490205,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 18:35:00+00:00",
+          "exit_time": "2026-09-03 19:25:00+00:00",
+          "side": "LONG",
+          "entry": 614.9703912397395,
+          "exit": 612.1973936761334,
+          "pnl": -14.746733548983197,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-04 16:20:00+00:00",
+          "exit_time": "2026-09-04 17:00:00+00:00",
+          "side": "LONG",
+          "entry": 613.8716248615344,
+          "exit": 609.6744913052182,
+          "pnl": -19.97927451345168,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:10:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 616.7034515720802,
+          "pnl": -16.09024424360446,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 17:05:00+00:00",
+          "exit_time": "2026-09-08 18:05:00+00:00",
+          "side": "LONG",
+          "entry": 618.2633462085788,
+          "exit": 615.9599717200372,
+          "pnl": -12.90124038632002,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 653.2674545153409,
+          "pnl": -3.4186144689558815,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-11 15:40:00+00:00",
+          "exit_time": "2026-09-11 16:20:00+00:00",
+          "side": "LONG",
+          "entry": 653.8134863396436,
+          "exit": 649.3054533229749,
+          "pnl": -19.99543535473351,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-14 19:20:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 663.8517676473773,
+          "pnl": -4.0382539474631685,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 18:05:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 669.0394066111303,
+          "exit": 679.4054617378628,
+          "pnl": 30.26427192527874,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-16 15:50:00+00:00",
+          "exit_time": "2026-09-16 17:40:00+00:00",
+          "side": "LONG",
+          "entry": 679.3453130297688,
+          "exit": 674.9679859155176,
+          "pnl": -18.998740992489243,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 18:40:00+00:00",
+          "exit_time": "2026-09-16 18:55:00+00:00",
+          "side": "LONG",
+          "entry": 681.6165724791416,
+          "exit": 678.6754106581408,
+          "pnl": -14.18304981486751,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 15:55:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 679.6664367172981,
+          "exit": 686.4730404024046,
+          "pnl": 17.960221481977207,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "META",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.04485943755969668,
+      "max_drawdown_pct": -0.5938354498074561,
+      "trades": 5,
+      "win_rate_pct": 20.0,
+      "profit_factor": 0.8219907049848669,
+      "fees": 22.66805362069533,
+      "net_pnl": -4.48594375596749,
+      "time_in_market_pct": 6.24551328068916,
+      "mean_hold_minutes": 504.0,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "ADX": 22,
+        "Committee quorum": 20,
+        "Momentum confirmation": 12,
+        "Volume confirmation": 17,
+        "Trend confirmation": 11,
+        "Trend playbook": 15,
+        "Re-entry cooldown": 2
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 581.9001853780221,
+          "pnl": -1.5254184632172025,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:10:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 616.7034515720802,
+          "pnl": -16.165504133199043,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 653.2674545153409,
+          "pnl": -3.4390700442164652,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-14 19:20:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 663.8517676473773,
+          "pnl": -4.070622617048793,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 19:05:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 671.9054600780406,
+          "exit": 679.4054617378628,
+          "pnl": 20.714671501714015,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "META",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.06011231871226874,
+      "max_drawdown_pct": -1.0642865040483729,
+      "trades": 12,
+      "win_rate_pct": 16.666666666666668,
+      "profit_factor": 0.94641533695539,
+      "fees": 54.66733221355005,
+      "net_pnl": -6.011231871229892,
+      "time_in_market_pct": 10.337401292175162,
+      "mean_hold_minutes": 318.75,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "ADX": 15,
+        "Committee quorum": 20,
+        "Momentum confirmation": 12,
+        "Volume confirmation": 17,
+        "Trend confirmation": 11,
+        "Trend playbook": 15,
+        "Re-entry cooldown": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 14:35:00+00:00",
+          "exit_time": "2026-08-25 15:00:00+00:00",
+          "side": "LONG",
+          "entry": 564.397525070231,
+          "exit": 563.6448999680433,
+          "pnl": -7.558031036787696,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-25 19:35:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 567.6162810071404,
+          "exit": 590.1389789504408,
+          "pnl": 85.38973454019172,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 581.9001853780221,
+          "pnl": -1.5372910549719765,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-31 19:45:00+00:00",
+          "exit_time": "2026-08-31 19:45:00+00:00",
+          "side": "LONG",
+          "entry": 573.3598930686429,
+          "exit": 572.6080907386124,
+          "pnl": -7.570149802117466,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-01 17:55:00+00:00",
+          "exit_time": "2026-09-01 18:35:00+00:00",
+          "side": "LONG",
+          "entry": 582.9963913861549,
+          "exit": 579.5691015590752,
+          "pnl": -17.98354830727294,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:10:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 616.7034515720802,
+          "pnl": -16.250007862138,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 653.2674545153409,
+          "pnl": -3.457047475691785,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-11 15:40:00+00:00",
+          "exit_time": "2026-09-11 16:20:00+00:00",
+          "side": "LONG",
+          "entry": 653.8134863396436,
+          "exit": 649.3054533229749,
+          "pnl": -20.22022955386136,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-14 19:20:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 663.8517676473773,
+          "pnl": -4.0836531121170125,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 19:05:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 671.9054600780406,
+          "exit": 679.4054617378628,
+          "pnl": 20.780981363923388,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-16 15:50:00+00:00",
+          "exit_time": "2026-09-16 17:40:00+00:00",
+          "side": "LONG",
+          "entry": 679.3453130297688,
+          "exit": 674.9679859155176,
+          "pnl": -19.19352698889,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 18:40:00+00:00",
+          "exit_time": "2026-09-16 18:55:00+00:00",
+          "side": "LONG",
+          "entry": 681.6165724791416,
+          "exit": 678.6754106581408,
+          "pnl": -14.328462581496773,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "META",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.15338650939827891,
+      "max_drawdown_pct": -0.6634212880332502,
+      "trades": 5,
+      "win_rate_pct": 20.0,
+      "profit_factor": 0.5233946462770079,
+      "fees": 22.65084535788325,
+      "net_pnl": -15.338650939826802,
+      "time_in_market_pct": 6.460875807609476,
+      "mean_hold_minutes": 505.0,
+      "buy_hold_pct": 20.367327540944657,
+      "blocked": {
+        "Hourly confirmation": 13,
+        "ADX": 22,
+        "Committee quorum": 20,
+        "Momentum confirmation": 12,
+        "Volume confirmation": 17,
+        "Trend confirmation": 11,
+        "Trend playbook": 15,
+        "Re-entry cooldown": 2
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:45:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 581.1282433729297,
+          "exit": 581.9001853780221,
+          "pnl": -1.5254184632172025,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 14:05:00+00:00",
+          "exit_time": "2026-09-08 14:10:00+00:00",
+          "side": "LONG",
+          "entry": 619.8869691680912,
+          "exit": 616.7034515720802,
+          "pnl": -16.165504133199043,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 17:25:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 652.9531363432372,
+          "exit": 651.2507078356393,
+          "pnl": -10.42443193953164,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 16:50:00+00:00",
+          "exit_time": "2026-09-14 19:20:00+00:00",
+          "side": "LONG",
+          "entry": 663.7177212524019,
+          "exit": 663.8517676473773,
+          "pnl": -4.06777311884926,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 19:05:00+00:00",
+          "exit_time": "2026-09-16 13:35:00+00:00",
+          "side": "LONG",
+          "entry": 671.9054600780406,
+          "exit": 678.2590363043438,
+          "pnl": 16.844476714970344,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "META",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "67cc7f6b6e365bbbd472f8e80559a2c12f818f270c32848f54b9d5ba7de963b6"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.6908530611080654,
+      "max_drawdown_pct": -0.9858740381599063,
+      "trades": 12,
+      "win_rate_pct": 25.0,
+      "profit_factor": 0.6280208751381895,
+      "fees": 54.25034564283511,
+      "net_pnl": -69.08530611080289,
+      "time_in_market_pct": 23.689877961234746,
+      "mean_hold_minutes": 1077.5,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 16,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 20,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 14,
+        "Re-entry cooldown": 2
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-24 19:10:00+00:00",
+          "exit_time": "2026-08-25 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 209.0344686345996,
+          "exit": 211.13179544261826,
+          "pnl": -27.34239184621911,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-31 16:50:00+00:00",
+          "exit_time": "2026-08-31 18:30:00+00:00",
+          "side": "LONG",
+          "entry": 220.10137741754932,
+          "exit": 218.83949066222272,
+          "pnl": -17.490541081834884,
+          "reason": "Exit signal cuts a weakening trade at -0.52%"
+        },
+        {
+          "entry_time": "2026-09-01 19:55:00+00:00",
+          "exit_time": "2026-09-02 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 216.80025507242945,
+          "exit": 218.8957472866085,
+          "pnl": -26.38100202985391,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-03 15:15:00+00:00",
+          "exit_time": "2026-09-03 19:50:00+00:00",
+          "side": "LONG",
+          "entry": 227.0758239817613,
+          "exit": 228.77926139591995,
+          "pnl": 12.371742646523408,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 220.5961603913526,
+          "pnl": 30.7980906803043,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-10 16:15:00+00:00",
+          "exit_time": "2026-09-11 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 218.2193291073593,
+          "exit": 221.36166281688787,
+          "pnl": -37.145497289464934,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-11 16:40:00+00:00",
+          "exit_time": "2026-09-11 18:35:00+00:00",
+          "side": "SHORT",
+          "entry": 218.64932030421784,
+          "exit": 220.02581313969827,
+          "pnl": -18.72018381759186,
+          "reason": "Exit signal cuts a weakening trade at -0.58%"
+        },
+        {
+          "entry_time": "2026-09-11 19:10:00+00:00",
+          "exit_time": "2026-09-14 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 218.75468773071958,
+          "exit": 211.1865505377694,
+          "pnl": 73.46847109150318,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 19:35:00+00:00",
+          "exit_time": "2026-09-15 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 211.6867485808747,
+          "exit": 213.19767255886316,
+          "pnl": -20.741689594664717,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-15 16:10:00+00:00",
+          "exit_time": "2026-09-16 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 211.93275943994385,
+          "exit": 214.24783283097372,
+          "pnl": -29.26791223913067,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 219.24955316759088,
+          "pnl": -2.3621229853666104,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-18 16:55:00+00:00",
+          "exit_time": "2026-09-18 17:00:00+00:00",
+          "side": "LONG",
+          "entry": 219.71577208248294,
+          "exit": 219.54419720108433,
+          "pnl": -6.272269645007093,
+          "reason": "end of evaluation"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": 0.2859653452991884,
+      "max_drawdown_pct": -0.10832096035050531,
+      "trades": 2,
+      "win_rate_pct": 50.0,
+      "profit_factor": 12.995937718372446,
+      "fees": 9.05850566063534,
+      "net_pnl": 28.596534529918248,
+      "time_in_market_pct": 8.183776022972003,
+      "mean_hold_minutes": 1335.0,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 19,
+        "Momentum confirmation": 18,
+        "Volume confirmation": 24,
+        "ADX": 18,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 220.5961603913526,
+          "pnl": 30.980386063768833,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 219.24955316759088,
+          "pnl": -2.3838515338505855,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.6422776818940878,
+      "max_drawdown_pct": -1.0097467993677944,
+      "trades": 17,
+      "win_rate_pct": 17.647058823529413,
+      "profit_factor": 0.6211063602770519,
+      "fees": 76.79138146283529,
+      "net_pnl": -64.22776818940632,
+      "time_in_market_pct": 17.87508973438622,
+      "mean_hold_minutes": 548.2352941176471,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 19,
+        "Momentum confirmation": 18,
+        "Volume confirmation": 21,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 15,
+        "Re-entry cooldown": 2
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-24 19:10:00+00:00",
+          "exit_time": "2026-08-24 19:55:00+00:00",
+          "side": "SHORT",
+          "entry": 209.0344686345996,
+          "exit": 208.65142894042668,
+          "pnl": -0.37629103329204927,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-31 16:50:00+00:00",
+          "exit_time": "2026-08-31 17:30:00+00:00",
+          "side": "LONG",
+          "entry": 220.10137741754932,
+          "exit": 219.02171069610435,
+          "pnl": -15.660779241998958,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-01 19:55:00+00:00",
+          "exit_time": "2026-09-02 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 216.80025507242945,
+          "exit": 218.8957472866085,
+          "pnl": -26.457310514279712,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-03 15:15:00+00:00",
+          "exit_time": "2026-09-03 15:15:00+00:00",
+          "side": "LONG",
+          "entry": 227.0758239817613,
+          "exit": 226.7124994824043,
+          "pnl": -8.126398132545711,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 16:10:00+00:00",
+          "exit_time": "2026-09-03 19:40:00+00:00",
+          "side": "LONG",
+          "entry": 227.96094931675134,
+          "exit": 228.86343212982567,
+          "pnl": 4.412824988769547,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-09 14:25:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 225.34872800401908,
+          "pnl": -17.10240235596104,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:55:00+00:00",
+          "exit_time": "2026-09-09 19:20:00+00:00",
+          "side": "SHORT",
+          "entry": 224.15598952015364,
+          "exit": 224.40033758372275,
+          "pnl": -6.968705959717521,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 19:35:00+00:00",
+          "exit_time": "2026-09-10 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 223.76215466820523,
+          "exit": 220.5961603913526,
+          "pnl": 27.42262753060302,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-10 16:15:00+00:00",
+          "exit_time": "2026-09-10 17:00:00+00:00",
+          "side": "SHORT",
+          "entry": 218.2193291073593,
+          "exit": 219.07746390204542,
+          "pnl": -13.41404750017261,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-10 19:05:00+00:00",
+          "exit_time": "2026-09-10 19:40:00+00:00",
+          "side": "SHORT",
+          "entry": 217.82838090665265,
+          "exit": 218.77529645947064,
+          "pnl": -14.339270972376106,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-11 16:40:00+00:00",
+          "exit_time": "2026-09-11 18:30:00+00:00",
+          "side": "SHORT",
+          "entry": 218.64932030421784,
+          "exit": 219.73320197753205,
+          "pnl": -15.690844509908114,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-11 19:10:00+00:00",
+          "exit_time": "2026-09-14 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 218.75468773071958,
+          "exit": 211.1865505377694,
+          "pnl": 73.45075750518772,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 19:35:00+00:00",
+          "exit_time": "2026-09-15 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 211.6867485808747,
+          "exit": 213.19767255886316,
+          "pnl": -20.736688677897224,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-15 16:10:00+00:00",
+          "exit_time": "2026-09-15 18:25:00+00:00",
+          "side": "SHORT",
+          "entry": 211.93275943994385,
+          "exit": 212.23173596812288,
+          "pnl": -7.718994739771052,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-17 16:55:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 218.38992992620305,
+          "pnl": -11.230071481951047,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 17:35:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 219.33700406702917,
+          "exit": 219.24955316759088,
+          "pnl": -5.416835475131007,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-18 16:55:00+00:00",
+          "exit_time": "2026-09-18 17:00:00+00:00",
+          "side": "LONG",
+          "entry": 219.71577208248294,
+          "exit": 219.54419720108433,
+          "pnl": -6.275337618964477,
+          "reason": "end of evaluation"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.35432232447853984,
+      "max_drawdown_pct": -0.3570361901388486,
+      "trades": 3,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 13.604855871975277,
+      "net_pnl": -35.432232447853856,
+      "time_in_market_pct": 4.737975592246949,
+      "mean_hold_minutes": 105.0,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 19,
+        "Momentum confirmation": 18,
+        "Volume confirmation": 24,
+        "ADX": 22,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-09 14:25:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 225.34872800401908,
+          "pnl": -17.18179591939459,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:55:00+00:00",
+          "exit_time": "2026-09-09 19:20:00+00:00",
+          "side": "SHORT",
+          "entry": 224.15598952015364,
+          "exit": 224.40033758372275,
+          "pnl": -7.001056408920334,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-17 16:55:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 218.38992992620305,
+          "pnl": -11.24938011953893,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -1.1375946094993594,
+      "max_drawdown_pct": -1.1375946094993594,
+      "trades": 10,
+      "win_rate_pct": 10.0,
+      "profit_factor": 0.03734365303539368,
+      "fees": 45.16808588835684,
+      "net_pnl": -113.7594609499396,
+      "time_in_market_pct": 12.634601579325198,
+      "mean_hold_minutes": 294.0,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 19,
+        "Momentum confirmation": 18,
+        "Volume confirmation": 21,
+        "ADX": 11,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 15,
+        "Re-entry cooldown": 2
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-31 16:50:00+00:00",
+          "exit_time": "2026-08-31 17:30:00+00:00",
+          "side": "LONG",
+          "entry": 220.10137741754932,
+          "exit": 219.02171069610435,
+          "pnl": -15.661368565254975,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-01 19:55:00+00:00",
+          "exit_time": "2026-09-02 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 216.80025507242945,
+          "exit": 218.8957472866085,
+          "pnl": -26.458306116614477,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-03 15:15:00+00:00",
+          "exit_time": "2026-09-03 15:15:00+00:00",
+          "side": "LONG",
+          "entry": 227.0758239817613,
+          "exit": 226.7124994824043,
+          "pnl": -8.126703933127736,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 16:10:00+00:00",
+          "exit_time": "2026-09-03 19:40:00+00:00",
+          "side": "LONG",
+          "entry": 227.96094931675134,
+          "exit": 228.86343212982567,
+          "pnl": 4.412991045665596,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-09 14:25:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 225.34872800401908,
+          "pnl": -17.103045928243517,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:55:00+00:00",
+          "exit_time": "2026-09-09 19:20:00+00:00",
+          "side": "SHORT",
+          "entry": 224.15598952015364,
+          "exit": 224.40033758372275,
+          "pnl": -6.968968195741855,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-10 16:15:00+00:00",
+          "exit_time": "2026-09-10 17:00:00+00:00",
+          "side": "SHORT",
+          "entry": 218.2193291073593,
+          "exit": 219.07746390204542,
+          "pnl": -13.37760771948119,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-15 17:05:00+00:00",
+          "exit_time": "2026-09-15 18:25:00+00:00",
+          "side": "SHORT",
+          "entry": 211.34823188900614,
+          "exit": 212.23173596812288,
+          "pnl": -13.922987549004244,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-17 16:55:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 218.38992992620305,
+          "pnl": -11.16703447312761,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 17:35:00+00:00",
+          "exit_time": "2026-09-18 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 219.33700406702917,
+          "exit": 219.24955316759088,
+          "pnl": -5.386429515009585,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.35432232447853984,
+      "max_drawdown_pct": -0.3570361901388486,
+      "trades": 3,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 13.604855871975277,
+      "net_pnl": -35.432232447853856,
+      "time_in_market_pct": 4.737975592246949,
+      "mean_hold_minutes": 105.0,
+      "buy_hold_pct": 4.789730230672928,
+      "blocked": {
+        "Committee quorum": 19,
+        "Momentum confirmation": 18,
+        "Volume confirmation": 24,
+        "ADX": 22,
+        "Trend playbook": 15,
+        "Hourly confirmation": 19,
+        "Trend confirmation": 15,
+        "Re-entry cooldown": 1
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-09-09 14:05:00+00:00",
+          "exit_time": "2026-09-09 14:25:00+00:00",
+          "side": "SHORT",
+          "entry": 224.10100994152427,
+          "exit": 225.34872800401908,
+          "pnl": -17.18179591939459,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-09 14:55:00+00:00",
+          "exit_time": "2026-09-09 19:20:00+00:00",
+          "side": "SHORT",
+          "entry": 224.15598952015364,
+          "exit": 224.40033758372275,
+          "pnl": -7.001056408920334,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-17 16:25:00+00:00",
+          "exit_time": "2026-09-17 16:55:00+00:00",
+          "side": "LONG",
+          "entry": 219.04056702455586,
+          "exit": 218.38992992620305,
+          "pnl": -11.24938011953893,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "NVDA",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "122262a409504fcaba7e4aefd60de23440b1d1f3d58d90e86ced0de41cf553ba"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.16055047487794072,
+      "max_drawdown_pct": -0.2090613388515461,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.530071320574244,
+      "net_pnl": -16.055047487794745,
+      "time_in_market_pct": 2.1536252692031588,
+      "mean_hold_minutes": 150.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 17:05:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 768.6128961335825,
+          "pnl": -16.055047487794745,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.16055047487794072,
+      "max_drawdown_pct": -0.2090613388515461,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.530071320574244,
+      "net_pnl": -16.055047487794745,
+      "time_in_market_pct": 2.1536252692031588,
+      "mean_hold_minutes": 150.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 17:05:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 768.6128961335825,
+          "pnl": -16.055047487794745,
+          "reason": "Exit signal cuts a weakening trade at -0.46%"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.03949175739069721,
+      "max_drawdown_pct": -0.088061442431564,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.542189310312708,
+      "net_pnl": -3.949175739069513,
+      "time_in_market_pct": 1.0050251256281406,
+      "mean_hold_minutes": 65.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 772.7354800259559,
+          "pnl": -3.949175739069513,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.03949175739069721,
+      "max_drawdown_pct": -0.088061442431564,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.542189310312708,
+      "net_pnl": -3.949175739069513,
+      "time_in_market_pct": 1.0050251256281406,
+      "mean_hold_minutes": 65.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 772.7354800259559,
+          "pnl": -3.949175739069513,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.03949175739069721,
+      "max_drawdown_pct": -0.088061442431564,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.542189310312708,
+      "net_pnl": -3.949175739069513,
+      "time_in_market_pct": 1.0050251256281406,
+      "mean_hold_minutes": 65.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 772.7354800259559,
+          "pnl": -3.949175739069513,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.03949175739069721,
+      "max_drawdown_pct": -0.088061442431564,
+      "trades": 1,
+      "win_rate_pct": 0.0,
+      "profit_factor": 0.0,
+      "fees": 4.542189310312708,
+      "net_pnl": -3.949175739069513,
+      "time_in_market_pct": 1.0050251256281406,
+      "mean_hold_minutes": 65.0,
+      "buy_hold_pct": -0.4979739319427634,
+      "blocked": {
+        "Trend playbook": 12,
+        "Committee quorum": 18,
+        "Trend confirmation": 13,
+        "Momentum confirmation": 16,
+        "Volume confirmation": 18,
+        "Costs versus movement": 57,
+        "Hourly confirmation": 18
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 14:35:00+00:00",
+          "exit_time": "2026-08-28 15:40:00+00:00",
+          "side": "LONG",
+          "entry": 772.5337346664095,
+          "exit": 772.7354800259559,
+          "pnl": -3.949175739069513,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "SPY",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "476f908d86932eac9182ac5c17c638e6792a32ad102b64183f5aa7d5b6fae03d"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -1.0195380475942928,
+      "max_drawdown_pct": -1.4087706892681795,
+      "trades": 10,
+      "win_rate_pct": 30.0,
+      "profit_factor": 0.2683165358226852,
+      "fees": 45.140292688790026,
+      "net_pnl": -101.95380475942844,
+      "time_in_market_pct": 23.330940416367554,
+      "mean_hold_minutes": 582.5,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 16,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 20,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "Re-entry cooldown": 1,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 17:00:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 489.906995564824,
+          "exit": 487.6040711811612,
+          "pnl": -15.202607308517909,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-26 15:45:00+00:00",
+          "exit_time": "2026-08-27 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 495.5539174707455,
+          "exit": 494.40598040238245,
+          "pnl": -9.777835414442452,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-27 17:35:00+00:00",
+          "exit_time": "2026-08-27 18:15:00+00:00",
+          "side": "LONG",
+          "entry": 504.6752065698365,
+          "exit": 501.2810670692972,
+          "pnl": -19.739944169719553,
+          "reason": "Exit signal cuts a weakening trade at -0.62%"
+        },
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 19:25:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 513.0407697755891,
+          "pnl": -17.85895933265094,
+          "reason": "Exit signal cuts a weakening trade at -0.54%"
+        },
+        {
+          "entry_time": "2026-09-02 15:30:00+00:00",
+          "exit_time": "2026-09-03 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 496.7680998516384,
+          "exit": 502.3931118700102,
+          "pnl": -30.0721088569531,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:25:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 512.7605226199145,
+          "pnl": 7.016749628787551,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:35:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 493.94870204875224,
+          "pnl": -17.838418864957962,
+          "reason": "Exit signal cuts a weakening trade at -0.54%"
+        },
+        {
+          "entry_time": "2026-09-10 19:00:00+00:00",
+          "exit_time": "2026-09-11 13:30:00+00:00",
+          "side": "SHORT",
+          "entry": 490.5627440985199,
+          "exit": 495.87469249021717,
+          "pnl": -28.85153494200031,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:45:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 506.8692147392722,
+          "pnl": 24.422307816672703,
+          "reason": "Exit signal protects a +1.34% gross gain"
+        },
+        {
+          "entry_time": "2026-09-16 17:55:00+00:00",
+          "exit_time": "2026-09-16 19:55:00+00:00",
+          "side": "SHORT",
+          "entry": 492.8519110978698,
+          "exit": 490.5634144462737,
+          "pnl": 5.948546684353537,
+          "reason": "profit protection"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "baseline",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": false,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.04164036265429383,
+      "max_drawdown_pct": -0.3518460168596582,
+      "trades": 4,
+      "win_rate_pct": 50.0,
+      "profit_factor": 0.8840492907947924,
+      "fees": 18.16808781768306,
+      "net_pnl": -4.164036265428578,
+      "time_in_market_pct": 10.050251256281408,
+      "mean_hold_minutes": 175.0,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 18,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 23,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "ADX": 20,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 19:25:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 513.0407697755891,
+          "pnl": -17.939184057811374,
+          "reason": "Exit signal cuts a weakening trade at -0.54%"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:25:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 512.7605226199145,
+          "pnl": 7.069663614562864,
+          "reason": "profit protection"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:35:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 493.94870204875224,
+          "pnl": -17.972940102284415,
+          "reason": "Exit signal cuts a weakening trade at -0.54%"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:45:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 506.8692147392722,
+          "pnl": 24.67842428010435,
+          "reason": "Exit signal protects a +1.34% gross gain"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "adx25",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": null,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -1.013567903999646,
+      "max_drawdown_pct": -1.231011636345658,
+      "trades": 14,
+      "win_rate_pct": 14.285714285714286,
+      "profit_factor": 0.20733313958254684,
+      "fees": 63.15093157011169,
+      "net_pnl": -101.35679039996461,
+      "time_in_market_pct": 18.09045226130653,
+      "mean_hold_minutes": 235.71428571428572,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 17,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 22,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "Re-entry cooldown": 3,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 17:00:00+00:00",
+          "exit_time": "2026-08-25 18:10:00+00:00",
+          "side": "LONG",
+          "entry": 489.906995564824,
+          "exit": 489.0847823131305,
+          "pnl": -8.347371305016745,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-25 18:25:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 490.117351858931,
+          "exit": 487.6040711811612,
+          "pnl": -16.15644813370801,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-26 15:45:00+00:00",
+          "exit_time": "2026-08-26 16:25:00+00:00",
+          "side": "LONG",
+          "entry": 495.5539174707455,
+          "exit": 493.7453239430213,
+          "pnl": -12.784456433130462,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-26 17:20:00+00:00",
+          "exit_time": "2026-08-26 17:45:00+00:00",
+          "side": "LONG",
+          "entry": 494.7490935526177,
+          "exit": 493.3456168201206,
+          "pnl": -10.935290684336234,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-26 18:20:00+00:00",
+          "exit_time": "2026-08-27 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 494.84896143919434,
+          "exit": 494.40598040238245,
+          "pnl": -6.540742110182372,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-27 17:35:00+00:00",
+          "exit_time": "2026-08-27 18:05:00+00:00",
+          "side": "LONG",
+          "entry": 504.6752065698365,
+          "exit": 502.5534893719368,
+          "pnl": -13.99533078984927,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 18:20:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 514.3626128292433,
+          "pnl": -12.049990167426198,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 15:30:00+00:00",
+          "exit_time": "2026-09-02 17:00:00+00:00",
+          "side": "SHORT",
+          "entry": 496.7680998516384,
+          "exit": 496.7461546506233,
+          "pnl": -4.4025918781672555,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 18:40:00+00:00",
+          "exit_time": "2026-09-02 19:25:00+00:00",
+          "side": "SHORT",
+          "entry": 495.32008764317237,
+          "exit": 497.15811774375305,
+          "pnl": -12.863839831874806,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:45:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 511.40749356477056,
+          "pnl": 1.0617685877979675,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:05:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 492.30995510842376,
+          "pnl": -10.307409080450636,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-10 19:00:00+00:00",
+          "exit_time": "2026-09-10 19:50:00+00:00",
+          "side": "SHORT",
+          "entry": 490.5627440985199,
+          "exit": 492.29464054134735,
+          "pnl": -12.430860535528014,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:30:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 507.0917699735843,
+          "pnl": 25.449522120845497,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-16 17:55:00+00:00",
+          "exit_time": "2026-09-16 18:40:00+00:00",
+          "side": "SHORT",
+          "entry": 492.8519110978698,
+          "exit": 493.41108092729905,
+          "pnl": -7.053750158938065,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": 0.04243399583112595,
+      "max_drawdown_pct": -0.2957718207330928,
+      "trades": 4,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.188341985141511,
+      "fees": 18.167254458482805,
+      "net_pnl": 4.243399583112186,
+      "time_in_market_pct": 9.045226130653266,
+      "mean_hold_minutes": 152.5,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 18,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 23,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "ADX": 20,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 18:20:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 514.3626128292433,
+          "pnl": -12.13341911983128,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:45:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 511.40749356477056,
+          "pnl": 1.070984089595422,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:05:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 492.30995510842376,
+          "pnl": -10.396871085636707,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:30:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 507.0917699735843,
+          "pnl": 25.70270569898475,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "adx25_chandelier",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 20.0,
+      "chandelier": true,
+      "trend_holding": false,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": -0.642961490176075,
+      "max_drawdown_pct": -0.9211130328195982,
+      "trades": 9,
+      "win_rate_pct": 22.22222222222222,
+      "profit_factor": 0.2925762869480336,
+      "fees": 40.676126907568026,
+      "net_pnl": -64.29614901760883,
+      "time_in_market_pct": 13.208901651112706,
+      "mean_hold_minutes": 214.44444444444446,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 18,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 23,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "ADX": 11,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-25 17:20:00+00:00",
+          "exit_time": "2026-08-25 18:10:00+00:00",
+          "side": "LONG",
+          "entry": 490.8974404336608,
+          "exit": 489.0847823131305,
+          "pnl": -12.91610757697082,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-25 18:25:00+00:00",
+          "exit_time": "2026-08-26 13:30:00+00:00",
+          "side": "LONG",
+          "entry": 490.117351858931,
+          "exit": 487.6040711811612,
+          "pnl": -16.14906051192436,
+          "reason": "Maximum intraday hold reached (360 minutes)"
+        },
+        {
+          "entry_time": "2026-08-27 17:35:00+00:00",
+          "exit_time": "2026-08-27 18:05:00+00:00",
+          "side": "LONG",
+          "entry": 504.6752065698365,
+          "exit": 502.5534893719368,
+          "pnl": -14.031495641498797,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 18:20:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 514.3626128292433,
+          "pnl": -12.081128131460552,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-02 18:40:00+00:00",
+          "exit_time": "2026-09-02 19:25:00+00:00",
+          "side": "SHORT",
+          "entry": 495.32008764317237,
+          "exit": 497.15811774375305,
+          "pnl": -12.902807694925599,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:45:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 511.40749356477056,
+          "pnl": 1.0649849565853367,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:05:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 492.30995510842376,
+          "pnl": -10.338632860496485,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-10 19:00:00+00:00",
+          "exit_time": "2026-09-10 19:50:00+00:00",
+          "side": "SHORT",
+          "entry": 490.5627440985199,
+          "exit": 492.29464054134735,
+          "pnl": -12.468516793479207,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:30:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 507.0917699735843,
+          "pnl": 25.526615236561675,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "adx20_chandelier_sensitivity",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    },
+    {
+      "policy": "committee-v4",
+      "adx_min": 25.0,
+      "chandelier": true,
+      "trend_holding": true,
+      "start": "2026-08-24 17:50:00+00:00",
+      "end": "2026-09-18 16:55:00+00:00",
+      "return_pct": 0.04243399583112595,
+      "max_drawdown_pct": -0.2957718207330928,
+      "trades": 4,
+      "win_rate_pct": 50.0,
+      "profit_factor": 1.188341985141511,
+      "fees": 18.167254458482805,
+      "net_pnl": 4.243399583112186,
+      "time_in_market_pct": 9.045226130653266,
+      "mean_hold_minutes": 152.5,
+      "buy_hold_pct": 1.1675136243823658,
+      "blocked": {
+        "Committee quorum": 18,
+        "Momentum confirmation": 14,
+        "Volume confirmation": 23,
+        "Trend confirmation": 15,
+        "Trend playbook": 13,
+        "Hourly confirmation": 28,
+        "ADX": 20,
+        "Costs versus movement": 3
+      },
+      "trade_log": [
+        {
+          "entry_time": "2026-08-28 16:10:00+00:00",
+          "exit_time": "2026-08-28 18:20:00+00:00",
+          "side": "LONG",
+          "entry": 516.091904439488,
+          "exit": 514.3626128292433,
+          "pnl": -12.13341911983128,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-03 15:00:00+00:00",
+          "exit_time": "2026-09-03 16:45:00+00:00",
+          "side": "LONG",
+          "entry": 510.14478289613004,
+          "exit": 511.40749356477056,
+          "pnl": 1.070984089595422,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-08 16:30:00+00:00",
+          "exit_time": "2026-09-08 19:05:00+00:00",
+          "side": "SHORT",
+          "entry": 491.0420525541695,
+          "exit": 492.30995510842376,
+          "pnl": -10.396871085636707,
+          "reason": "chandelier stop"
+        },
+        {
+          "entry_time": "2026-09-14 14:50:00+00:00",
+          "exit_time": "2026-09-14 18:30:00+00:00",
+          "side": "LONG",
+          "entry": 500.4038523451947,
+          "exit": 507.0917699735843,
+          "pnl": 25.70270569898475,
+          "reason": "chandelier stop"
+        }
+      ],
+      "ticker": "MSFT",
+      "variant": "adx25_chandelier_no_time_or_profit_cap",
+      "slippage_multiplier": 1.0,
+      "source_sha256": "d9cbc34cb1efd8dd0bbc3aa43dbf3f324883f882484609f53487971b86a713e0"
+    }
+  ],
+  "errors": []
+}

@@ -1,0 +1,17 @@
+﻿model,label,core,recover,carry,risk
+base,בסיס V15,False,False,False,False
+core,ליבה דינמית,True,False,False,False
+recover,התאוששות,False,True,False,False
+carry,ריבית,False,False,True,False
+risk,סיכון תיק,False,False,False,True
+core_recover,ליבה דינמית + התאוששות,True,True,False,False
+core_carry,ליבה דינמית + ריבית,True,False,True,False
+recover_carry,התאוששות + ריבית,False,True,True,False
+core_risk,ליבה דינמית + סיכון תיק,True,False,False,True
+recover_risk,התאוששות + סיכון תיק,False,True,False,True
+carry_risk,ריבית + סיכון תיק,False,False,True,True
+core_recover_carry,ליבה דינמית + התאוששות + ריבית,True,True,True,False
+core_recover_risk,ליבה דינמית + התאוששות + סיכון תיק,True,True,False,True
+core_carry_risk,ליבה דינמית + ריבית + סיכון תיק,True,False,True,True
+recover_carry_risk,התאוששות + ריבית + סיכון תיק,False,True,True,True
+full,V17 מלאה,True,True,True,True

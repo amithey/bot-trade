@@ -1,0 +1,17 @@
+﻿model,label,split,stable,history,trim
+base,בסיס V12 · ליבה ומשקל יתר,False,False,False,False
+split,כניסה מדורגת,True,False,False,False
+stable,יציבות ההובלה,False,True,False,False
+history,משקלי IVV,False,False,True,False
+trim,מימוש מדורג,False,False,False,True
+split_stable,כניסה מדורגת + יציבות ההובלה,True,True,False,False
+split_history,כניסה מדורגת + משקלי IVV,True,False,True,False
+stable_history,יציבות ההובלה + משקלי IVV,False,True,True,False
+split_trim,כניסה מדורגת + מימוש מדורג,True,False,False,True
+stable_trim,יציבות ההובלה + מימוש מדורג,False,True,False,True
+history_trim,משקלי IVV + מימוש מדורג,False,False,True,True
+split_stable_history,כניסה מדורגת + יציבות ההובלה + משקלי IVV,True,True,True,False
+split_stable_trim,כניסה מדורגת + יציבות ההובלה + מימוש מדורג,True,True,False,True
+split_history_trim,כניסה מדורגת + משקלי IVV + מימוש מדורג,True,False,True,True
+stable_history_trim,יציבות ההובלה + משקלי IVV + מימוש מדורג,False,True,True,True
+full,V12.1 מלאה,True,True,True,True

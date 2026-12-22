@@ -1,0 +1,17 @@
+model,passed_5,passed_recent,stable,passed_22,median_edge
+base,2,0,False,8,-0.8074653310599871
+data,2,0,False,8,-1.406153520378096
+full,2,0,False,7,-1.2143347611015214
+swap,2,0,False,8,-1.1232402836281246
+swap_data,2,0,False,8,-1.7675278107427967
+swap_tilt,2,0,False,8,-0.7390591105518318
+swap_tilt_data,2,0,False,7,-1.2773831615057514
+swap_win,2,0,False,8,-1.2675142581393457
+swap_win_data,2,0,False,8,-1.4970554961810425
+swap_win_tilt,2,0,False,8,-0.6709144518040944
+tilt,2,0,False,7,-0.2423738817840526
+tilt_data,2,0,False,7,-1.0058355110809885
+win,2,0,False,8,-1.0150244349418251
+win_data,2,0,False,8,-1.3837072312536165
+win_tilt,2,0,False,7,-0.2984396629152286
+win_tilt_data,2,0,False,7,-0.9137595126946341

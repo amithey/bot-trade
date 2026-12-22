@@ -1,0 +1,17 @@
+﻿model,label,scale,win,exit,buffer
+base,פריצות והשלמות,False,False,False,False
+scale,כניסה מדורגת,True,False,False,False
+win,הגדלת מנצחות,False,True,False,False
+exit,אישור יציאה,False,False,True,False
+buffer,כרית מחיר,False,False,False,True
+scale_win,כניסה מדורגת + הגדלת מנצחות,True,True,False,False
+scale_exit,כניסה מדורגת + אישור יציאה,True,False,True,False
+win_exit,הגדלת מנצחות + אישור יציאה,False,True,True,False
+scale_buffer,כניסה מדורגת + כרית מחיר,True,False,False,True
+win_buffer,הגדלת מנצחות + כרית מחיר,False,True,False,True
+exit_buffer,אישור יציאה + כרית מחיר,False,False,True,True
+scale_win_exit,כניסה מדורגת + הגדלת מנצחות + אישור יציאה,True,True,True,False
+scale_win_buffer,כניסה מדורגת + הגדלת מנצחות + כרית מחיר,True,True,False,True
+scale_exit_buffer,כניסה מדורגת + אישור יציאה + כרית מחיר,True,False,True,True
+win_exit_buffer,הגדלת מנצחות + אישור יציאה + כרית מחיר,False,True,True,True
+full,V15 מלאה,True,True,True,True

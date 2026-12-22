@@ -1,0 +1,17 @@
+﻿model,label,breakout,peer,retest,prob
+base,V12 והחלפה מבוקרת,False,False,False,False
+breakout,פריצה,True,False,False,False
+peer,הובלה ענפית,False,True,False,False
+retest,המתנה לתיקון,False,False,True,False
+prob,הסתברות,False,False,False,True
+breakout_peer,פריצה + הובלה ענפית,True,True,False,False
+breakout_retest,פריצה + המתנה לתיקון,True,False,True,False
+peer_retest,הובלה ענפית + המתנה לתיקון,False,True,True,False
+breakout_prob,פריצה + הסתברות,True,False,False,True
+peer_prob,הובלה ענפית + הסתברות,False,True,False,True
+retest_prob,המתנה לתיקון + הסתברות,False,False,True,True
+breakout_peer_retest,פריצה + הובלה ענפית + המתנה לתיקון,True,True,True,False
+breakout_peer_prob,פריצה + הובלה ענפית + הסתברות,True,True,False,True
+breakout_retest_prob,פריצה + המתנה לתיקון + הסתברות,True,False,True,True
+peer_retest_prob,הובלה ענפית + המתנה לתיקון + הסתברות,False,True,True,True
+full,V13 מלאה,True,True,True,True

@@ -1,0 +1,17 @@
+model,passed_5,passed_recent,stable,passed_22,median_edge
+base,2,0,False,8,-0.18882329273793896
+confirm,2,0,False,7,-0.6268169640113115
+confirm_cost,2,0,False,7,-0.9913890182212564
+cost,2,0,False,8,-0.6532055111420849
+full,2,0,False,8,-1.400325383015355
+growth,2,0,False,8,-0.6990839825799853
+growth_confirm,2,0,False,8,-0.9300822193844307
+growth_confirm_cost,2,0,False,8,-0.9212670514186829
+growth_cost,2,0,False,8,-0.6104469220781894
+trend,2,0,False,8,-0.6484187072106522
+trend_confirm,2,0,False,7,-0.9560215503321094
+trend_confirm_cost,2,0,False,8,-0.7735054940335662
+trend_cost,3,1,True,9,-0.23520583813921814
+trend_growth,2,0,False,8,-1.0740888687610584
+trend_growth_confirm,2,0,False,8,-1.2043061151126189
+trend_growth_cost,2,0,False,7,-1.3772875870724075

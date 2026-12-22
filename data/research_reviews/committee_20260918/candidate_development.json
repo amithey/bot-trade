@@ -1,0 +1,276 @@
+{
+  "policy": "committee-v4",
+  "start": "2026-07-23 12:00:00+00:00",
+  "end": "2026-08-31 16:05:00+00:00",
+  "return_pct": -3.0495604796689446,
+  "max_drawdown_pct": -3.0837147471241333,
+  "trades": 28,
+  "win_rate_pct": 17.857142857142858,
+  "profit_factor": 0.18279971247383928,
+  "fees": 125.16224321113633,
+  "net_pnl": -304.95604796689776,
+  "buy_hold_pct": 19.930679319067913,
+  "blocked": {
+    "Costs versus movement": 57,
+    "Committee quorum": 44,
+    "Trend confirmation": 36,
+    "Momentum confirmation": 34,
+    "Volume confirmation": 49,
+    "Trend playbook": 44,
+    "Hourly confirmation": 41
+  },
+  "trade_log": [
+    {
+      "entry_time": "2026-07-23 16:05:00+00:00",
+      "exit_time": "2026-07-23 20:20:00+00:00",
+      "side": "SHORT",
+      "entry": 64777.25330581572,
+      "exit": 65109.78098453107,
+      "pnl": -16.20614578490474,
+      "reason": "Exit signal cuts a weakening trade at -0.46%"
+    },
+    {
+      "entry_time": "2026-07-24 16:30:00+00:00",
+      "exit_time": "2026-07-24 22:30:00+00:00",
+      "side": "SHORT",
+      "entry": 63988.65129737287,
+      "exit": 64142.442698870065,
+      "pnl": -9.984808554792302,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-07-27 02:40:00+00:00",
+      "exit_time": "2026-07-27 08:40:00+00:00",
+      "side": "LONG",
+      "entry": 65219.80077801241,
+      "exit": 65071.55940680279,
+      "pnl": -9.67234654903352,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-07-31 15:50:00+00:00",
+      "exit_time": "2026-07-31 17:15:00+00:00",
+      "side": "SHORT",
+      "entry": 62546.316742448274,
+      "exit": 62859.96667518737,
+      "pnl": -15.875388830207621,
+      "reason": "Exit signal cuts a weakening trade at -0.45%"
+    },
+    {
+      "entry_time": "2026-08-03 18:55:00+00:00",
+      "exit_time": "2026-08-03 21:50:00+00:00",
+      "side": "LONG",
+      "entry": 63894.53891567764,
+      "exit": 63552.32546669023,
+      "pnl": -16.602935957081037,
+      "reason": "Exit signal cuts a weakening trade at -0.49%"
+    },
+    {
+      "entry_time": "2026-08-04 13:40:00+00:00",
+      "exit_time": "2026-08-04 14:10:00+00:00",
+      "side": "LONG",
+      "entry": 64009.18321349548,
+      "exit": 63620.1560269793,
+      "pnl": -18.201328463253436,
+      "reason": "Exit signal cuts a weakening trade at -0.56%"
+    },
+    {
+      "entry_time": "2026-08-04 15:45:00+00:00",
+      "exit_time": "2026-08-04 21:45:00+00:00",
+      "side": "LONG",
+      "entry": 64109.85677510693,
+      "exit": 64163.825985106574,
+      "pnl": -2.6080129311265647,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-08-05 18:40:00+00:00",
+      "exit_time": "2026-08-06 00:40:00+00:00",
+      "side": "LONG",
+      "entry": 64764.300626255506,
+      "exit": 64593.393405145885,
+      "pnl": -10.433540147553064,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-08-07 13:35:00+00:00",
+      "exit_time": "2026-08-07 14:05:00+00:00",
+      "side": "LONG",
+      "entry": 65295.74984001874,
+      "exit": 64758.72153325104,
+      "pnl": -22.963411157905295,
+      "reason": "Exit signal cuts a weakening trade at -0.77%"
+    },
+    {
+      "entry_time": "2026-08-10 03:25:00+00:00",
+      "exit_time": "2026-08-10 09:25:00+00:00",
+      "side": "LONG",
+      "entry": 65111.24341890511,
+      "exit": 65102.13269752594,
+      "pnl": -4.798938057428591,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-08-10 18:05:00+00:00",
+      "exit_time": "2026-08-10 20:45:00+00:00",
+      "side": "SHORT",
+      "entry": 63810.65592908334,
+      "exit": 64140.692902325085,
+      "pnl": -16.088636524255,
+      "reason": "Exit signal cuts a weakening trade at -0.47%"
+    },
+    {
+      "entry_time": "2026-08-14 14:55:00+00:00",
+      "exit_time": "2026-08-14 15:40:00+00:00",
+      "side": "SHORT",
+      "entry": 62555.002651408446,
+      "exit": 62966.196005475824,
+      "pnl": -19.201456723954426,
+      "reason": "Exit signal cuts a weakening trade at -0.61%"
+    },
+    {
+      "entry_time": "2026-08-17 19:40:00+00:00",
+      "exit_time": "2026-08-18 01:40:00+00:00",
+      "side": "LONG",
+      "entry": 64381.30230190104,
+      "exit": 64227.74773803535,
+      "pnl": -9.789886097591578,
+      "reason": "Maximum intraday hold reached (360 minutes)"
+    },
+    {
+      "entry_time": "2026-08-19 19:20:00+00:00",
+      "exit_time": "2026-08-19 20:45:00+00:00",
+      "side": "LONG",
+      "entry": 68324.36238954849,
+      "exit": 68599.59428335886,
+      "pnl": 4.514766934860986,
+      "reason": "profit protection"
+    },
+    {
+      "entry_time": "2026-08-20 00:05:00+00:00",
+      "exit_time": "2026-08-20 03:05:00+00:00",
+      "side": "LONG",
+      "entry": 69551.7161163505,
+      "exit": 69071.5819066038,
+      "pnl": -19.849606455698012,
+      "reason": "Exit signal cuts a weakening trade at -0.64%"
+    },
+    {
+      "entry_time": "2026-08-20 07:50:00+00:00",
+      "exit_time": "2026-08-20 08:10:00+00:00",
+      "side": "LONG",
+      "entry": 69672.66306293636,
+      "exit": 71030.06184281578,
+      "pnl": 38.900493078541906,
+      "reason": "target"
+    },
+    {
+      "entry_time": "2026-08-20 11:35:00+00:00",
+      "exit_time": "2026-08-20 12:05:00+00:00",
+      "side": "LONG",
+      "entry": 72237.89064230821,
+      "exit": 71623.59936432523,
+      "pnl": -23.458624753198123,
+      "reason": "hard stop"
+    },
+    {
+      "entry_time": "2026-08-20 20:25:00+00:00",
+      "exit_time": "2026-08-20 22:05:00+00:00",
+      "side": "LONG",
+      "entry": 72824.43220510581,
+      "exit": 72453.45095559947,
+      "pnl": -15.816174336466851,
+      "reason": "Exit signal cuts a weakening trade at -0.46%"
+    },
+    {
+      "entry_time": "2026-08-21 04:35:00+00:00",
+      "exit_time": "2026-08-21 06:45:00+00:00",
+      "side": "LONG",
+      "entry": 74976.12643782921,
+      "exit": 75333.64021336837,
+      "pnl": 6.153045960135884,
+      "reason": "profit protection"
+    },
+    {
+      "entry_time": "2026-08-21 10:15:00+00:00",
+      "exit_time": "2026-08-21 11:10:00+00:00",
+      "side": "LONG",
+      "entry": 78070.1708663335,
+      "exit": 77406.0714134954,
+      "pnl": -23.35781272750967,
+      "reason": "hard stop"
+    },
+    {
+      "entry_time": "2026-08-22 03:05:00+00:00",
+      "exit_time": "2026-08-22 04:20:00+00:00",
+      "side": "LONG",
+      "entry": 78607.14382370596,
+      "exit": 78213.32310387043,
+      "pnl": -15.571624114428488,
+      "reason": "Exit signal cuts a weakening trade at -0.45%"
+    },
+    {
+      "entry_time": "2026-08-23 23:55:00+00:00",
+      "exit_time": "2026-08-24 00:45:00+00:00",
+      "side": "LONG",
+      "entry": 77670.54938127703,
+      "exit": 77209.9526836601,
+      "pnl": -17.59066921491824,
+      "reason": "Exit signal cuts a weakening trade at -0.54%"
+    },
+    {
+      "entry_time": "2026-08-24 09:40:00+00:00",
+      "exit_time": "2026-08-24 11:55:00+00:00",
+      "side": "LONG",
+      "entry": 77525.19735799488,
+      "exit": 78089.056732856,
+      "pnl": 11.670351612907343,
+      "reason": "profit protection"
+    },
+    {
+      "entry_time": "2026-08-25 07:05:00+00:00",
+      "exit_time": "2026-08-25 07:45:00+00:00",
+      "side": "LONG",
+      "entry": 80774.84601324094,
+      "exit": 80088.23147658577,
+      "pnl": -23.277516189681855,
+      "reason": "hard stop"
+    },
+    {
+      "entry_time": "2026-08-26 08:45:00+00:00",
+      "exit_time": "2026-08-26 09:20:00+00:00",
+      "side": "LONG",
+      "entry": 79033.87301719192,
+      "exit": 78434.38251309416,
+      "pnl": -21.20360608676791,
+      "reason": "Exit signal cuts a weakening trade at -0.71%"
+    },
+    {
+      "entry_time": "2026-08-27 17:10:00+00:00",
+      "exit_time": "2026-08-27 18:15:00+00:00",
+      "side": "LONG",
+      "entry": 80563.82903102,
+      "exit": 80088.83795683157,
+      "pnl": -17.420116946014243,
+      "reason": "Exit signal cuts a weakening trade at -0.54%"
+    },
+    {
+      "entry_time": "2026-08-28 00:20:00+00:00",
+      "exit_time": "2026-08-28 01:45:00+00:00",
+      "side": "LONG",
+      "entry": 80405.36287550394,
+      "exit": 80820.98383813586,
+      "pnl": 6.977028012811191,
+      "reason": "profit protection"
+    },
+    {
+      "entry_time": "2026-08-31 14:25:00+00:00",
+      "exit_time": "2026-08-31 14:40:00+00:00",
+      "side": "SHORT",
+      "entry": 77722.68510578567,
+      "exit": 78384.24077701074,
+      "pnl": -23.19914696238451,
+      "reason": "hard stop"
+    }
+  ]
+}

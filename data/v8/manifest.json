@@ -1,0 +1,14 @@
+{
+  "verification_report.txt": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/verification_report.txt",
+    "sha256": "9b61a8b72f5cf2f9b283f6ce55770335d604972e9a813a14e01641c03828fce2"
+  },
+  "membership_intervals.parquet": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/membership_intervals.parquet",
+    "sha256": "c6397dfba383aa5eee97caaf6bed2f4a84d6f94224c1988915651086fbe8dd9a"
+  },
+  "prices.parquet": {
+    "url": "https://github.com/Johnbrick123/sp500-data/releases/download/snapshot-2026-12/prices.parquet",
+    "sha256": "d078a56d7b1c36ebe5119023adc65dbce778eabf29304529607d8be417e6b395"
+  }
+}

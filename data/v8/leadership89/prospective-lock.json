@@ -1,0 +1,18 @@
+{
+  "last_observed": "2026-12-17",
+  "earliest_signal_close": "2026-12-18",
+  "models": [
+    "base",
+    "guard",
+    "business",
+    "sectors",
+    "full"
+  ],
+  "scenario": "2x",
+  "capital": 10000,
+  "benchmark": "SPY",
+  "min_annual_edge_pp": 1,
+  "strict_max_drawdown_pct": 40,
+  "first_full_evaluation_sessions": 252,
+  "source_sha256": "f40b183173f7c1e2b0bf7ce84b893811d1605a4c17d3a7ae0e1d8d73d5b38f5e"
+}

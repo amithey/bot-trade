@@ -1,0 +1,562 @@
+model,ticker,date,mark,price,method,source
+Dynamic price,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Dynamic price,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Dynamic price,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Dynamic price,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Dynamic price,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Dynamic price,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Dynamic price,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Dynamic price,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Dynamic price,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Dynamic price,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Dynamic price,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Dynamic price,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Dynamic price,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Dynamic price,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Dynamic price,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Dynamic price,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Dynamic price,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Dynamic price,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Dynamic price,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Dynamic price,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Dynamic price,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Dynamic price,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Dynamic price,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Dynamic price,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Dynamic price,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Dynamic price,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Dynamic price,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Dynamic price,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Dynamic price,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Dynamic price 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Dynamic price 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Dynamic price 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Dynamic price 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Dynamic price 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Dynamic price 2x,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Dynamic price 2x,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Dynamic price 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Dynamic price 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Dynamic price 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Dynamic price 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Dynamic price 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Dynamic price 2x,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Dynamic price 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Dynamic price 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Dynamic price 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Dynamic price 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Dynamic price 2x,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Dynamic price 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Dynamic price 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Dynamic price 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Dynamic price 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Dynamic price 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Dynamic price 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Dynamic price 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Dynamic price 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Dynamic price 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Dynamic price 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Dynamic price 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sectors,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sectors 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Pyramid,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Pyramid,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Pyramid,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Pyramid,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Pyramid,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Pyramid,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Pyramid,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Pyramid,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Pyramid,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Pyramid,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Pyramid,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Pyramid,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Pyramid,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Pyramid,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Pyramid,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Pyramid,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Pyramid,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Pyramid,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Pyramid,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Pyramid,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid,NLSN,2022-10-18,27.979999542236328,28.0,cash,https://www.nielsen.com/news-center/2022/nielsen-announces-closing-of-transaction-with-evergreen-and-brookfield-led-consortium/?redirected=1
+Pyramid 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Pyramid 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Pyramid 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Pyramid 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Pyramid 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Pyramid 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Pyramid 2x,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Pyramid 2x,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Pyramid 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Pyramid 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Pyramid 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Pyramid 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Pyramid 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Pyramid 2x,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Pyramid 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Pyramid 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Pyramid 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Pyramid 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Pyramid 2x,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Pyramid 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Pyramid 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Pyramid 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Pyramid 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + pyramid,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors + pyramid,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors + pyramid,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors + pyramid,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors + pyramid,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors + pyramid,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors + pyramid,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors + pyramid,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors + pyramid,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors + pyramid,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors + pyramid,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors + pyramid,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors + pyramid,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors + pyramid,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors + pyramid,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors + pyramid,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sectors + pyramid,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors + pyramid,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors + pyramid,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + pyramid,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + pyramid,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + pyramid,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + pyramid,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + pyramid,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors + pyramid,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + pyramid 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors + pyramid 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors + pyramid 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors + pyramid 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors + pyramid 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors + pyramid 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors + pyramid 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors + pyramid 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors + pyramid 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors + pyramid 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors + pyramid 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors + pyramid 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors + pyramid 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors + pyramid 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors + pyramid 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors + pyramid 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sectors + pyramid 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors + pyramid 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors + pyramid 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + pyramid 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + pyramid 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + pyramid 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + pyramid 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + pyramid 2x,CSRA-201804,2018-04-10,41.22999954223633,41.25,cash,https://infomemo.theocc.com/infomemos?number=42856#page=1
+Sectors + pyramid 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sweep,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sweep,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sweep,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sweep,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sweep,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sweep,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Sweep,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Sweep,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sweep,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sweep,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sweep,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sweep,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sweep,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Sweep,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sweep,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sweep,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sweep,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sweep,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sweep,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Sweep,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sweep,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sweep,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sweep 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sweep 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sweep 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sweep 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sweep 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sweep 2x,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Sweep 2x,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Sweep 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sweep 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sweep 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sweep 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sweep 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sweep 2x,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Sweep 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sweep 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Sweep 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sweep 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sweep 2x,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sweep 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Sweep 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sweep 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sweep 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + sweep,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors + sweep,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors + sweep,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors + sweep,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors + sweep,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors + sweep,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors + sweep,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors + sweep,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors + sweep,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors + sweep,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors + sweep,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors + sweep,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors + sweep,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors + sweep,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors + sweep,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors + sweep,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors + sweep,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors + sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + sweep,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors + sweep,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors + sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Sectors + sweep 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Sectors + sweep 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+Sectors + sweep 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+Sectors + sweep 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+Sectors + sweep 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Sectors + sweep 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+Sectors + sweep 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Sectors + sweep 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Sectors + sweep 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Sectors + sweep 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Sectors + sweep 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Sectors + sweep 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Sectors + sweep 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Sectors + sweep 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Sectors + sweep 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Sectors + sweep 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Sectors + sweep 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Sectors + sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Sectors + sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Sectors + sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Sectors + sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Sectors + sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Sectors + sweep 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+Sectors + sweep 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+Sectors + sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid + sweep,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Pyramid + sweep,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Pyramid + sweep,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Pyramid + sweep,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Pyramid + sweep,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Pyramid + sweep,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Pyramid + sweep,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Pyramid + sweep,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Pyramid + sweep,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Pyramid + sweep,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Pyramid + sweep,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Pyramid + sweep,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Pyramid + sweep,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Pyramid + sweep,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Pyramid + sweep,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Pyramid + sweep,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Pyramid + sweep,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Pyramid + sweep,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Pyramid + sweep,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid + sweep,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid + sweep,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid + sweep,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid + sweep,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid + sweep,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid + sweep,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid + sweep,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+Pyramid + sweep 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+Pyramid + sweep 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+Pyramid + sweep 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+Pyramid + sweep 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+Pyramid + sweep 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+Pyramid + sweep 2x,BLS-200612,2007-01-09,47.11000061035156,46.30875119285584,stock,https://investors.att.com/stockholder-services/cost-basis-guide/worksheet/bellsouth-corporation
+Pyramid + sweep 2x,SBL-200701,2007-01-17,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/278352/000095012306011738/y25265e8vk.htm
+Pyramid + sweep 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+Pyramid + sweep 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+Pyramid + sweep 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+Pyramid + sweep 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+Pyramid + sweep 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+Pyramid + sweep 2x,PBG-201002,2010-03-05,38.22999954223633,38.64908809814453,prorata,https://www.cmegroup.com/tools-information/lookups/advisories/clearing/files/Chadv10-90.pdf#page=1
+Pyramid + sweep 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+Pyramid + sweep 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+Pyramid + sweep 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+Pyramid + sweep 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+Pyramid + sweep 2x,GR-201207,2012-08-02,127.4800033569336,127.5,cash,https://investors.rtx.com/static-files/b7b5543c-f8ec-4305-a739-62233a17a2e6#page=2
+Pyramid + sweep 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+Pyramid + sweep 2x,CFN-201503,2015-03-23,59.90999984741211,59.998435349872885,mixed,https://investors.bd.com/news-events/press-releases/detail/511/becton-dickinson-completes-acquisition-of-carefusion
+Pyramid + sweep 2x,KRFT-201507,2015-07-10,88.19000244140625,89.45999908447266,mixed,https://news.kraftheinzcompany.com/press-releases-details/2015/HJ-Heinz-Company-and-Kraft-Foods-Group-Sign-Definitive-Merger-Agreement-to-Form-The-Kraft-Heinz-Company/default.aspx
+Pyramid + sweep 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+Pyramid + sweep 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+Pyramid + sweep 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+Pyramid + sweep 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+Pyramid + sweep 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 late,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 late,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 late,BFO-200010,2000-10-11,72.9375,73.0,cash,https://www.upi.com/Archives/2000/06/06/Unilever-buys-Bestfoods/9516960264000/
+V8.4 late,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 late,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 late,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 late,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 late,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 late,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 late,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 late,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 late,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 late,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 late,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 late,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 late,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 late,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 late,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 late,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 late,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 late,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 late,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 late,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 late,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 late,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 late,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 late,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 late 2x,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 late 2x,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 late 2x,BFO-200010,2000-10-11,72.9375,73.0,cash,https://www.upi.com/Archives/2000/06/06/Unilever-buys-Bestfoods/9516960264000/
+V8.4 late 2x,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 late 2x,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 late 2x,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 late 2x,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 late 2x,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 late 2x,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 late 2x,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 late 2x,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 late 2x,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 late 2x,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 late 2x,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 late 2x,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 late 2x,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 late 2x,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 late 2x,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 late 2x,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 late 2x,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 late 2x,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 late 2x,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 late 2x,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 late 2x,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 late 2x,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 late 2x,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 late 2x,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 free,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 free,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 free,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 free,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 free,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 free,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 free,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 free,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 free,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 free,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 free,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 free,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 free,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 free,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 free,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 free,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 free,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 free,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 free,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 free,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 free,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 free,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 free,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 free,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 free,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 free,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 zero,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 zero,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 zero,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 zero,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 zero,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 zero,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 zero,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 zero,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 zero,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 zero,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 zero,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 zero,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 zero,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 zero,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 zero,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 zero,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 zero,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 zero,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 zero,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 zero,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 zero,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 zero,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 zero,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 zero,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 zero,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 zero,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm
+V8.4 mark,NLV-200001,2000-01-12,77.1875,69.5749711549424,stock,https://www.sec.gov/Archives/edgar/data/68505/000095013100003731/0001.txt
+V8.4 mark,UPR-200007,2000-07-21,22.375,22.0129,stock,https://www.sec.gov/Archives/edgar/data/773910/000095012300005502/0001.txt
+V8.4 mark,NGH-200012,2000-12-18,29.9375,30.0,cash,https://www.sec.gov/Archives/edgar/data/83612/000095014400015162/g66098ex99-1.txt
+V8.4 mark,CGP-200101,2001-02-05,79.5,77.36699999999999,stock,https://www.sec.gov/Archives/edgar/data/21267/000095012902001607/h92993e10-k405pdf.pdf#page=3
+V8.4 mark,TRW-200212,2002-12-18,51.619998931884766,50.83792961639928,stock,https://investor.northropgrumman.com/news-releases/news-release-details/northrop-grumman-announces-closing-trw-merger
+V8.4 mark,AWE-200410,2004-11-02,14.979999542236328,15.0,cash,https://www.sec.gov/Archives/edgar/data/1130452/000095014405002189/g93554e10vk.htm
+V8.4 mark,UCL-200508,2005-08-17,66.0999984741211,66.225,election,https://www.sec.gov/Archives/edgar/data/93410/000095013405015530/f11579exv99w1.htm
+V8.4 mark,BR-200603,2006-04-07,91.91000366210938,92.96537542013792,mixed,https://www.sec.gov/Archives/edgar/data/1163165/000119312506039139/d424b3.htm
+V8.4 mark,KMG-200608,2006-08-17,70.47000122070312,70.5,cash,https://www.sec.gov/Archives/edgar/data/773910/000095012906007908/h38749exv99w1.htm
+V8.4 mark,EOP-200702,2007-02-16,55.470001220703125,55.5,cash,https://www.nasdaqtrader.com/content/phlxmemos/2007/feb/0349-07.pdf#page=1
+V8.4 mark,WWY-200810,2008-10-13,79.97000122070312,80.0,cash,https://www.sec.gov/Archives/edgar/data/108601/000119312508208037/d8k.htm
+V8.4 mark,UST-200901,2009-01-12,69.45999908447266,69.5,cash,https://investor.altria.com/frequently-asked-questions/default.aspx
+V8.4 mark,EQ-200906,2009-07-08,42.060001373291016,42.38780073165894,stock,https://www.sec.gov/Archives/edgar/data/1350031/000119312508216661/d8k.htm
+V8.4 mark,SGP-200911,2009-11-10,28.149999618530273,29.323488263992317,mixed,https://s21.q4cdn.com/488056881/files/doc_financials/2009/annual/Form-10-K-2009-final.pdf#page=3
+V8.4 mark,MIL-201007,2010-07-21,106.94999694824219,107.0,cash,https://www.sec.gov/Archives/edgar/data/66479/000095015710000964/form8-k.htm
+V8.4 mark,Q-201103,2011-04-07,6.829999923706055,6.827391796874999,stock,https://s21.q4cdn.com/756714007/files/doc_downloads/1/02_CTL-IRS-Form_8937_Savvis.pdf#page=1
+V8.4 mark,CEPH-201110,2011-10-20,81.48999786376953,81.5,cash,https://ir.tevapharm.com/news-and-events/press-releases/press-release-details/2011/Teva-Completes-Acquisition-of-Cephalon/default.aspx
+V8.4 mark,EP-201205,2012-06-01,28.75,28.224253233337404,ex_warrant,https://s24.q4cdn.com/126708163/files/doc_downloads/historical_tax_info/El-Paso-Corp_Form_8937_May_25_2012_Organization_Action.pdf#page=11
+V8.4 mark,AGN-201503,2015-03-23,240.22000122070312,242.475933,mixed,https://www.sec.gov/Archives/edgar/data/1578845/000119312515096189/d894451d8k.htm
+V8.4 mark,CVC-201606,2016-06-27,34.869998931884766,34.9,cash,https://altice.net/sites/default/files/pdf/20170628-alt-sm-Altice-NV-2016-Annual-Report.pdf#page=145
+V8.4 mark,TE-201606,2016-07-08,27.639999389648438,27.550000000000004,cash,https://www.sec.gov/Archives/edgar/data/350563/000156459016023379/te-10q_20160630.htm
+V8.4 mark,SE-201702,2017-03-03,40.68000030517578,40.67856,filing_price,https://www.sec.gov/Archives/edgar/data/895728/000110465917049179/R36.htm
+V8.4 mark,LLTC-201703,2017-03-17,65.0,65.2085964958191,mixed,https://www.sec.gov/Archives/edgar/data/6281/000000628118000018/q118exhibit991.htm
+V8.4 mark,FOX-201903,2019-03-26,49.61000061035156,50.5329203948957,election,https://investors.thewaltdisneycompany.com/news/news-details/2019/21st-Century-Fox-and-Disney-Announce-Distribution-Adjustment-Multiple-in-Connection-with-Acquisition-and-Effect-on-Outstanding-Shares-03-18-2019/default.aspx
+V8.4 mark,RHT,2019-07-15,187.7100067138672,190.0,cash,https://www.ibm.com/investor/att/pdf/IBM_Annual_Report_2019.pdf#page=95
+V8.4 mark,TSS,2019-09-24,133.27000427246094,133.139939944458,stock,https://www.sec.gov/Archives/edgar/data/1123360/000112336020000009/R29.htm

@@ -1,0 +1,44 @@
+start,model,ticker,date,mark,price,method,source
+2024,Pro original,DFS,2025-05-23,200.0500030517578,180.04500274658204,fallback,
+2024,Pro original,CTRA,2026-05-13,32.560001373291016,29.304001235961916,fallback,
+2024,Pro,DFS,2025-05-23,200.0500030517578,201.2002757324219,stock,https://investor.capitalone.com/static-files/0f92d64a-245b-4497-bc95-5433235d84cc#page=179
+2024,Pro,CTRA,2026-05-13,32.560001373291016,31.717000961303704,stock,https://www.sec.gov/Archives/edgar/data/1090012/000119312526451216/dvn-20260930.htm
+2024,Rank,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Rank,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Rank,WBD,2026-10-12,30.950000762939453,31.01666668,cash,https://www.sec.gov/Archives/edgar/data/2041610/000110465926113913/tm2626659d7_ex99-1.htm
+2024,Rank + financial,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Rank + financial,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Rank + financial + news,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Rank + financial + news,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Enriched,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Enriched,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Macro,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Macro,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Ridge,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Ridge,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full 2x,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full 2x,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full 2x,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full loss,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full loss,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full loss,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full mark,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full mark,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full mark,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full no cost,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full no cost,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full no cost,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Enriched 2x,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Enriched 2x,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Enriched loss,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Enriched loss,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Enriched mark,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Enriched mark,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Enriched no cost,HOLX,2026-04-13,76.01000213623047,76.0,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Enriched no cost,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition
+2024,Full haircut,CTLT,2024-12-24,63.47999954223633,63.5,cash,https://www.sec.gov/Archives/edgar/data/1596783/000119312524024188/d739970ddefa14a.htm
+2024,Full haircut,HOLX,2026-04-13,76.01000213623047,72.2,ex_CVR,https://www.hologic.com/about/press-release/blackstone-and-tpg-complete-acquisition-hologic
+2024,Full haircut,EA,2026-08-11,209.6999969482422,210.0,cash,https://www.ea.com/news/ea-announces-completion-of-acquisition

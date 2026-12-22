@@ -1,0 +1,791 @@
+{
+  "split": "2023-09-19",
+  "cost_per_side": 0.0015,
+  "variants_tested": 16,
+  "universe": [
+    "BTC-USD",
+    "ETH-USD",
+    "ADA-USD",
+    "SOL-USD"
+  ],
+  "selected_on_train": {
+    "donchian": "donchian_20_10",
+    "ma_trend": "ma_trend_10_50",
+    "tsmom": "tsmom_120",
+    "rsi2_pullback": "rsi2_pullback_5",
+    "squeeze_breakout": "squeeze_breakout_20",
+    "flag_breakout": "flag_breakout",
+    "swing_structure": "swing_structure",
+    "failed_breakdown_reversal": "failed_breakdown_reversal"
+  },
+  "results": [
+    {
+      "variant": "donchian_20_10",
+      "family": "donchian",
+      "train": {
+        "return_pct": 58616.54675889964,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.7594621340656786,
+        "max_dd_pct": -50.836359848911684,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 43.05162844276887,
+        "beta": 0.3755858785147256,
+        "alpha_pct_per_year": 44.52680788673741,
+        "alpha_t": 3.4548880407609452
+      },
+      "test": {
+        "return_pct": 66.65577106959455,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.6812223048186125,
+        "max_dd_pct": -47.92629718879815,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 41.44616788321168,
+        "beta": 0.3383605928407329,
+        "alpha_pct_per_year": 4.353448995661698,
+        "alpha_t": 0.3075067597771508
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 116.2882385100605,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 50.82116788321168
+        },
+        "ETH-USD": {
+          "return_pct": -26.88097306203825,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 38.503649635036496
+        },
+        "ADA-USD": {
+          "return_pct": -3.884405749983655,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 34.48905109489051
+        },
+        "SOL-USD": {
+          "return_pct": 196.86029852588555,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 41.97080291970803
+        }
+      }
+    },
+    {
+      "variant": "donchian_55_20",
+      "family": "donchian",
+      "train": {
+        "return_pct": 9094.016509600639,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.3903917195408981,
+        "max_dd_pct": -59.34475830305009,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 36.9829301497539,
+        "beta": 0.3276705157307922,
+        "alpha_pct_per_year": 26.851034883764115,
+        "alpha_t": 2.1333226723896863
+      },
+      "test": {
+        "return_pct": 167.2383678048596,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 1.201446305083574,
+        "max_dd_pct": -33.11761341108818,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 32.64142335766424,
+        "beta": 0.29002819269544206,
+        "alpha_pct_per_year": 22.200561251262187,
+        "alpha_t": 1.6224766159185278
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 109.44720299367118,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 39.5985401459854
+        },
+        "ETH-USD": {
+          "return_pct": 195.80244100482548,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 35.4014598540146
+        },
+        "ADA-USD": {
+          "return_pct": 139.55100776487222,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 20.71167883211679
+        },
+        "SOL-USD": {
+          "return_pct": 121.93949149127117,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 34.85401459854015
+        }
+      }
+    },
+    {
+      "variant": "donchian_100_50",
+      "family": "donchian",
+      "train": {
+        "return_pct": 23644.257252037834,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.4749753421682634,
+        "max_dd_pct": -55.419348736930154,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 44.187873075714734,
+        "beta": 0.42599607553488356,
+        "alpha_pct_per_year": 30.707117790331534,
+        "alpha_t": 2.3520257744804844
+      },
+      "test": {
+        "return_pct": 148.8554376314341,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.9890290491428159,
+        "max_dd_pct": -32.702073980845014,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 39.43886861313868,
+        "beta": 0.4348873387766068,
+        "alpha_pct_per_year": 14.341604500034851,
+        "alpha_t": 0.9732688918052329
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 116.71466064480435,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 37.68248175182482
+        },
+        "ETH-USD": {
+          "return_pct": 44.81567208083972,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 48.44890510948905
+        },
+        "ADA-USD": {
+          "return_pct": 99.95733813054379,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 28.375912408759124
+        },
+        "SOL-USD": {
+          "return_pct": 200.6799688672149,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 43.24817518248175
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_50_200",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 19425.27779008523,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.4322250632584526,
+        "max_dd_pct": -62.292551777194085,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 49.785317834328204,
+        "beta": 0.4288872178182229,
+        "alpha_pct_per_year": 28.0670324986965,
+        "alpha_t": 2.1692202585597
+      },
+      "test": {
+        "return_pct": 49.63961174675327,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.5414667674769076,
+        "max_dd_pct": -49.67207210279558,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 42.472627737226276,
+        "beta": 0.4254532738481834,
+        "alpha_pct_per_year": -1.725282346495831,
+        "alpha_t": -0.10954081425182224
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 58.93763956973426,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 53.01094890510949
+        },
+        "ETH-USD": {
+          "return_pct": 41.766223872844165,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 41.058394160583944
+        },
+        "ADA-USD": {
+          "return_pct": -63.14586997469347,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 29.927007299270077
+        },
+        "SOL-USD": {
+          "return_pct": 252.22611066453723,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 45.894160583941606
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_20_100",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 12899.909763542755,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.3362281381225494,
+        "max_dd_pct": -56.522648121310695,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 48.42391873494607,
+        "beta": 0.42755195888730146,
+        "alpha_pct_per_year": 23.680812255760834,
+        "alpha_t": 1.73271051493472
+      },
+      "test": {
+        "return_pct": 142.4750195771368,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.9602210882525433,
+        "max_dd_pct": -41.66102461539565,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 43.590328467153284,
+        "beta": 0.39669214038068534,
+        "alpha_pct_per_year": 15.785738189139018,
+        "alpha_t": 0.9791181043639067
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 111.03473915465614,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 50.82116788321168
+        },
+        "ETH-USD": {
+          "return_pct": 148.58365597403568,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 45.25547445255474
+        },
+        "ADA-USD": {
+          "return_pct": 91.30258179005605,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 33.394160583941606
+        },
+        "SOL-USD": {
+          "return_pct": 112.7356657382221,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 44.89051094890511
+        }
+      }
+    },
+    {
+      "variant": "ma_trend_10_50",
+      "family": "ma_trend",
+      "train": {
+        "return_pct": 65904.4337505596,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.7234714550926598,
+        "max_dd_pct": -56.16012264729318,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 49.374280029322435,
+        "beta": 0.40892061473979585,
+        "alpha_pct_per_year": 43.77747645026596,
+        "alpha_t": 3.1711971616499555
+      },
+      "test": {
+        "return_pct": 215.6877793011827,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 1.2194767216420392,
+        "max_dd_pct": -37.23752469656216,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 44.8220802919708,
+        "beta": 0.38174109907568177,
+        "alpha_pct_per_year": 24.76517800968783,
+        "alpha_t": 1.5729563820209638
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 134.70731822280416,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 52.18978102189781
+        },
+        "ETH-USD": {
+          "return_pct": 251.65078812688807,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 46.35036496350365
+        },
+        "ADA-USD": {
+          "return_pct": 112.59216732792616,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 32.57299270072993
+        },
+        "SOL-USD": {
+          "return_pct": 243.63793715535377,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 48.175182481751825
+        }
+      }
+    },
+    {
+      "variant": "tsmom_60",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 22087.547463930667,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.363408047061894,
+        "max_dd_pct": -70.16662874905101,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 56.107969420881766,
+        "beta": 0.5240081855009029,
+        "alpha_pct_per_year": 22.817518546917732,
+        "alpha_t": 1.6880907801050162
+      },
+      "test": {
+        "return_pct": 204.24043086608253,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 1.0972061106124882,
+        "max_dd_pct": -43.25810091929052,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 50.86678832116789,
+        "beta": 0.46390861851138837,
+        "alpha_pct_per_year": 21.04374095788708,
+        "alpha_t": 1.2527281584331846
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 172.49955001322647,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 55.65693430656934
+        },
+        "ETH-USD": {
+          "return_pct": 250.35172754740475,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 53.74087591240876
+        },
+        "ADA-USD": {
+          "return_pct": 129.3072398196652,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 40.6021897810219
+        },
+        "SOL-USD": {
+          "return_pct": 128.00573952046966,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 53.46715328467153
+        }
+      }
+    },
+    {
+      "variant": "tsmom_120",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 44606.781686486895,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.5278549470472287,
+        "max_dd_pct": -52.32590750553779,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 56.57660488009216,
+        "beta": 0.4992361788222379,
+        "alpha_pct_per_year": 32.56209261611064,
+        "alpha_t": 2.492804458261626
+      },
+      "test": {
+        "return_pct": 177.01141055050198,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.9976407234868448,
+        "max_dd_pct": -39.151900761368495,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 48.74543795620438,
+        "beta": 0.5214115850627828,
+        "alpha_pct_per_year": 15.653048597267466,
+        "alpha_t": 0.9990880359290717
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 101.21034414686943,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 56.38686131386861
+        },
+        "ETH-USD": {
+          "return_pct": 51.98024083023414,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 46.441605839416056
+        },
+        "ADA-USD": {
+          "return_pct": 88.62180631936711,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 37.591240875912405
+        },
+        "SOL-USD": {
+          "return_pct": 413.0461651914645,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 54.56204379562044
+        }
+      }
+    },
+    {
+      "variant": "tsmom_252",
+      "family": "tsmom",
+      "train": {
+        "return_pct": 35543.324959028585,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.5216632504694183,
+        "max_dd_pct": -66.06133442923708,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 56.85935700073307,
+        "beta": 0.46778611180843865,
+        "alpha_pct_per_year": 32.02444323712654,
+        "alpha_t": 2.4552046878638403
+      },
+      "test": {
+        "return_pct": 79.6613808996109,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.6499394309555637,
+        "max_dd_pct": -46.92262495610372,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 61.131386861313864,
+        "beta": 0.6174501467120278,
+        "alpha_pct_per_year": -2.803246316298439,
+        "alpha_t": -0.20645822721027662
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 206.32848745820613,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 75.91240875912408
+        },
+        "ETH-USD": {
+          "return_pct": -16.686873133512293,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 62.59124087591241
+        },
+        "ADA-USD": {
+          "return_pct": -8.342916079823148,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 47.627737226277375
+        },
+        "SOL-USD": {
+          "return_pct": 110.55923573143787,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 58.3941605839416
+        }
+      }
+    },
+    {
+      "variant": "rsi2_pullback_10",
+      "family": "rsi2_pullback",
+      "train": {
+        "return_pct": 66.62010807699991,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 0.36126822729866825,
+        "max_dd_pct": -31.043082870393956,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 8.930254476908576,
+        "beta": 0.12926535945119436,
+        "alpha_pct_per_year": -4.7874264712791295,
+        "alpha_t": -0.7516092772723908
+      },
+      "test": {
+        "return_pct": 12.572588710378874,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.32540691758139406,
+        "max_dd_pct": -15.89248169355313,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 8.097627737226277,
+        "beta": 0.09710388298832948,
+        "alpha_pct_per_year": 0.06837177528050066,
+        "alpha_t": 0.010311862708223837
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 43.13858423555212,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 9.215328467153284
+        },
+        "ETH-USD": {
+          "return_pct": 16.45024492465992,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 7.208029197080291
+        },
+        "ADA-USD": {
+          "return_pct": -14.342144244744315,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 6.751824817518248
+        },
+        "SOL-USD": {
+          "return_pct": -1.2060975619605396,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 9.215328467153284
+        }
+      }
+    },
+    {
+      "variant": "rsi2_pullback_5",
+      "family": "rsi2_pullback",
+      "train": {
+        "return_pct": 100.06062771266161,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 0.5594119284163916,
+        "max_dd_pct": -18.56916455112403,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 3.919258561105875,
+        "beta": 0.056208508724361804,
+        "alpha_pct_per_year": 3.359599806676863,
+        "alpha_t": 0.7842188761931035
+      },
+      "test": {
+        "return_pct": 24.663938192711843,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.6827573514376986,
+        "max_dd_pct": -9.225700164280415,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 4.425182481751825,
+        "beta": 0.0565925397172506,
+        "alpha_pct_per_year": 5.024835795424047,
+        "alpha_t": 0.9395742790893111
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 26.61616272952618,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 4.835766423357665
+        },
+        "ETH-USD": {
+          "return_pct": 33.434843966929236,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 3.64963503649635
+        },
+        "ADA-USD": {
+          "return_pct": 20.561885504200927,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 4.562043795620438
+        },
+        "SOL-USD": {
+          "return_pct": 8.529345417777257,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 4.653284671532846
+        }
+      }
+    },
+    {
+      "variant": "squeeze_breakout_20",
+      "family": "squeeze_breakout",
+      "train": {
+        "return_pct": 1705.868763026354,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.3718516859028926,
+        "max_dd_pct": -31.068854027826255,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 19.27426955702168,
+        "beta": 0.13441703211926345,
+        "alpha_pct_per_year": 22.430046544324057,
+        "alpha_t": 2.4996413266565907
+      },
+      "test": {
+        "return_pct": 20.1769652104284,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.39460762987155956,
+        "max_dd_pct": -34.409528713662915,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 19.251824817518248,
+        "beta": 0.16266876235788447,
+        "alpha_pct_per_year": -0.33463321521215117,
+        "alpha_t": -0.029349374712627302
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": -11.135521344612753,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 18.43065693430657
+        },
+        "ETH-USD": {
+          "return_pct": -10.81519290115095,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 18.613138686131386
+        },
+        "ADA-USD": {
+          "return_pct": 3.6364858350245166,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 17.791970802919707
+        },
+        "SOL-USD": {
+          "return_pct": 83.5797259116645,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 22.171532846715326
+        }
+      }
+    },
+    {
+      "variant": "squeeze_breakout_10",
+      "family": "squeeze_breakout",
+      "train": {
+        "return_pct": 601.9436108596351,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.1379739792441348,
+        "max_dd_pct": -29.749611575565094,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 13.341711173944915,
+        "beta": 0.09033669320900528,
+        "alpha_pct_per_year": 15.05608127852357,
+        "alpha_t": 1.9424462200124464
+      },
+      "test": {
+        "return_pct": 9.766319928259094,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.2959777068463786,
+        "max_dd_pct": -21.86111473119866,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 12.157846715328468,
+        "beta": 0.08624245035999799,
+        "alpha_pct_per_year": -0.5785246047470218,
+        "alpha_t": -0.08531325575789124
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 6.846940774584498,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 12.59124087591241
+        },
+        "ETH-USD": {
+          "return_pct": -1.6294702324566535,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 10.675182481751824
+        },
+        "ADA-USD": {
+          "return_pct": -29.028599868438356,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 8.02919708029197
+        },
+        "SOL-USD": {
+          "return_pct": 65.35000015895727,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 17.335766423357665
+        }
+      }
+    },
+    {
+      "variant": "flag_breakout",
+      "family": "flag_breakout",
+      "train": {
+        "return_pct": 185.66230991619014,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 0.8630094459309622,
+        "max_dd_pct": -22.01016795234495,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 5.694313540684889,
+        "beta": 0.04529860241765162,
+        "alpha_pct_per_year": 8.379159119611549,
+        "alpha_t": 1.4863600407688902
+      },
+      "test": {
+        "return_pct": 23.684222061240057,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.730989043837794,
+        "max_dd_pct": -8.264932598349406,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 7.139598540145986,
+        "beta": 0.05182935353023678,
+        "alpha_pct_per_year": 4.865057949221506,
+        "alpha_t": 0.9114782122818759
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 9.841684670149764,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 13.229927007299269
+        },
+        "ETH-USD": {
+          "return_pct": 26.0849796608571,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 10.127737226277372
+        },
+        "ADA-USD": {
+          "return_pct": 36.582097528324844,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 2.737226277372263
+        },
+        "SOL-USD": {
+          "return_pct": 13.154914046166933,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 2.4635036496350367
+        }
+      }
+    },
+    {
+      "variant": "swing_structure",
+      "family": "swing_structure",
+      "train": {
+        "return_pct": 9321.952933288196,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 1.6138074902266677,
+        "max_dd_pct": -39.30731263768664,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 27.851083883129125,
+        "beta": 0.23466112754616145,
+        "alpha_pct_per_year": 33.71727481883651,
+        "alpha_t": 2.9990271098299535
+      },
+      "test": {
+        "return_pct": 56.204512714636536,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.7217269278632648,
+        "max_dd_pct": -28.54598039825825,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 23.813868613138688,
+        "beta": 0.21093099887020347,
+        "alpha_pct_per_year": 6.683991556281615,
+        "alpha_t": 0.5836946862374469
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": 36.58577106495906,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 28.740875912408757
+        },
+        "ETH-USD": {
+          "return_pct": 99.70878689712046,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 28.102189781021895
+        },
+        "ADA-USD": {
+          "return_pct": -14.555358875450109,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 13.138686131386862
+        },
+        "SOL-USD": {
+          "return_pct": 75.73184386480824,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 25.27372262773723
+        }
+      }
+    },
+    {
+      "variant": "failed_breakdown_reversal",
+      "family": "failed_breakdown_reversal",
+      "train": {
+        "return_pct": 8.478162358599285,
+        "buy_hold_pct": 52383.26506207943,
+        "sharpe": 0.1377868970541907,
+        "max_dd_pct": -43.23548085236517,
+        "bh_max_dd_pct": -91.98218367765868,
+        "exposure_pct": 5.775473871609593,
+        "beta": 0.06647844874884246,
+        "alpha_pct_per_year": -4.894945454349915,
+        "alpha_t": -1.0232447268648888
+      },
+      "test": {
+        "return_pct": 2.093847723373665,
+        "buy_hold_pct": 167.83904032556532,
+        "sharpe": 0.12355267837441557,
+        "max_dd_pct": -21.259168406658446,
+        "bh_max_dd_pct": -70.07968473882963,
+        "exposure_pct": 8.00638686131387,
+        "beta": 0.12583317360732335,
+        "alpha_pct_per_year": -4.520635126541649,
+        "alpha_t": -0.5243257309636976
+      },
+      "test_per_asset": {
+        "BTC-USD": {
+          "return_pct": -3.1006214533668808,
+          "buy_hold_pct": 202.2223461335346,
+          "exposure_pct": 10.857664233576642
+        },
+        "ETH-USD": {
+          "return_pct": -5.033671883423551,
+          "buy_hold_pct": 59.475607737649106,
+          "exposure_pct": 5.656934306569343
+        },
+        "ADA-USD": {
+          "return_pct": -30.935309346236462,
+          "buy_hold_pct": -10.812864788151666,
+          "exposure_pct": 7.116788321167883
+        },
+        "SOL-USD": {
+          "return_pct": 31.44464176532511,
+          "buy_hold_pct": 472.87744607033125,
+          "exposure_pct": 8.394160583941606
+        }
+      }
+    }
+  ]
+}

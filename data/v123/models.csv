@@ -1,0 +1,9 @@
+﻿model,label,reserve,retry,swap
+base,בסיס V12 · ליבה ומשקל יתר,False,False,False
+reserve,שמירת מזומן,True,False,False
+retry,תור חוזר,False,True,False
+swap,החלפה מבוקרת,False,False,True
+reserve_retry,שמירת מזומן + תור חוזר,True,True,False
+reserve_swap,שמירת מזומן + החלפה מבוקרת,True,False,True
+retry_swap,תור חוזר + החלפה מבוקרת,False,True,True
+full,V12.3 מלאה,True,True,True

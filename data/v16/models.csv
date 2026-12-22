@@ -1,0 +1,17 @@
+﻿model,label,stable,budget,guard,plan
+base,בסיס V15,False,False,False,False
+stable,יציבות בחירה,True,False,False,False
+budget,תקציב לפוזיציה,False,True,False,False
+guard,הגנת הגדלות,False,False,True,False
+plan,תוכנית לפי האות,False,False,False,True
+stable_budget,יציבות בחירה + תקציב לפוזיציה,True,True,False,False
+stable_guard,יציבות בחירה + הגנת הגדלות,True,False,True,False
+budget_guard,תקציב לפוזיציה + הגנת הגדלות,False,True,True,False
+stable_plan,יציבות בחירה + תוכנית לפי האות,True,False,False,True
+budget_plan,תקציב לפוזיציה + תוכנית לפי האות,False,True,False,True
+guard_plan,הגנת הגדלות + תוכנית לפי האות,False,False,True,True
+stable_budget_guard,יציבות בחירה + תקציב לפוזיציה + הגנת הגדלות,True,True,True,False
+stable_budget_plan,יציבות בחירה + תקציב לפוזיציה + תוכנית לפי האות,True,True,False,True
+stable_guard_plan,יציבות בחירה + הגנת הגדלות + תוכנית לפי האות,True,False,True,True
+budget_guard_plan,תקציב לפוזיציה + הגנת הגדלות + תוכנית לפי האות,False,True,True,True
+full,V16 מלאה,True,True,True,True
